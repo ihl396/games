@@ -43,12 +43,15 @@ function npmMentions(source) {
     .map(match => ({ name: match[1].replace(/\.$/, ''), offset: match.index }));
 }
 
+// These inline examples are created locally. Links still need real targets.
+const localPaths = new Set(['.env', 'playtest-review/ui/index.html', 'playtest-review/ui/scores.json']);
+
 function repositoryPaths(source) {
   const found = [];
   for (const span of withoutFences(source).matchAll(/(?<!`)(`+)([^`\n]+)\1(?!`)/g)) {
     for (const token of span[2].split(/\s+/)) {
       const candidate = token.replace(/^[('"<]+|[)'",;>]+$/g, '');
-      if (!candidate || /[:=$*{}|]/.test(candidate) || candidate.includes('://')) continue;
+      if (!candidate || localPaths.has(candidate) || /[:=$*{}|]/.test(candidate) || candidate.includes('://')) continue;
       // Absolute URLs/routes and runtime destinations are not repository paths;
       // an absolute path inside this checkout is still checked.
       if (candidate.startsWith(`${root}/`)) { found.push({ value: candidate, offset: span.index }); continue; }
@@ -82,6 +85,9 @@ function markdownLinks(source) {
   const links = [];
   const definitions = new Map();
   const normalise = label => label.trim().replace(/\s+/g, ' ').toLowerCase();
+  for (const match of plain.matchAll(/<img\b[^>]*?\ssrc\s*=\s*["']([^"']+)["']/gi)) {
+    links.push({ target: match[1], offset: match.index });
+  }
   for (const match of plain.matchAll(/^ {0,3}\[([^\]\n]+)\]:\s*(?:<([^>\n]+)>|(\S+))/gm)) {
     const target = match[2] ?? match[3];
     definitions.set(normalise(match[1]), target);
@@ -104,6 +110,11 @@ function markdownLinks(source) {
 
 function environmentReads(source, file) {
   const found = new Set();
+  if (file.endsWith('.py')) {
+    // Ignore assignments made by the worker itself.
+    for (const match of source.matchAll(/\bos\.environ\s*\[\s*["']([A-Z][A-Z0-9_]*)["']\s*\](?!\s*=(?!=))/g)) found.add(match[1]);
+    return found;
+  }
   // readConfig validates a schema rather than accessing each process.env key.
   if (file === 'server/src/config.ts') {
     const schema = /\b(?:const|let)\s+envSchema\s*=\s*z\.object\(\{([\s\S]*?)\}\);/.exec(source)?.[1];
@@ -152,6 +163,9 @@ function selfCheck() {
   assert.equal(repositoryPaths('Run `node docs/missing.mjs`.')[0]?.value, 'docs/missing.mjs');
   assert.equal(repositoryPaths('Read `missing.txt`.')[0]?.value, 'missing.txt');
   assert.equal(repositoryPaths('```sh\n`docs/missing.md`\n```').length, 0);
+  assert.deepEqual(repositoryPaths('`.env` `playtest-review/ui/index.html` `.env.example`').map(item => item.value), ['.env.example']);
+  assert.equal(markdownLinks('![TV](docs/screenshots/tv.png)')[0]?.target, 'docs/screenshots/tv.png');
+  assert.equal(markdownLinks('<img width="220" src="docs/screenshots/phone.png">')[0]?.target, 'docs/screenshots/phone.png');
   assert.equal(markdownLinks('[guide](missing.md#part)')[0]?.target, 'missing.md#part');
   assert.equal(markdownLinks('[guide][lost]')[0]?.target, undefined);
   assert.equal(markdownLinks('[guide][ref]\n[ref]: missing.md')[1]?.target, 'missing.md');
@@ -160,6 +174,7 @@ function selfCheck() {
   assert(environmentReads(source, 'scripts/example.mjs').has('NEW_SETTING'));
   assert(environmentReads("const { OTHER_SETTING } = process.env; process.env['BRACKET_SETTING'];", 'scripts/example.mjs').has('BRACKET_SETTING'));
   assert(environmentReads('directory="${TMPDIR:-/tmp}"', 'scripts/example.sh').has('TMPDIR'));
+  assert.deepEqual(environmentReads('os.environ["LOCAL"] = os.environ["INPUT"]', 'worker.py'), new Set(['INPUT']));
   assert(documentedEnvironment('`UNKNOWN_SETTING`', 'NEW_SETTING=1').has('UNKNOWN_SETTING'));
   assert(documentedEnvironment('| WRONG | unset |', '# OPTIONAL_SETTING=').has('WRONG'));
   assert(documentedEnvironment('Set UNKNOWN_SETTING before starting.', '').has('UNKNOWN_SETTING'));
@@ -167,7 +182,7 @@ function selfCheck() {
 
 try {
   selfCheck();
-  const files = ['README.md', ...walk('docs')];
+  const files = ['README.md', ...walk('docs').filter(file => /\.(?:md|[cm]?[jt]s|sh)$/.test(file))];
   const scripts = JSON.parse(read('package.json')).scripts ?? {};
   for (const file of files) {
     const source = read(file);
@@ -196,7 +211,7 @@ try {
       }
     }
   }
-  const inputs = ['server/src/config.ts', ...walk('scripts').filter(file => /\.(?:[cm]?[jt]s|sh)$/.test(file)), 'simulator/cli.ts'];
+  const inputs = ['server/src/config.ts', ...walk('scripts').filter(file => /\.(?:[cm]?[jt]s|sh|py)$/.test(file)), 'simulator/cli.ts'];
   const consumed = new Map();
   for (const file of inputs) for (const name of environmentReads(read(file), file)) {
     const locations = consumed.get(name) ?? [];

@@ -1,6 +1,53 @@
 # The Price Is Right: Christmas Edition
 
-A host-paced price-guessing game for a Christmas party: guests use phone browsers, a TV shows the questions, and one host controls the show. Designed for 22 guests in six teams, with three prize places. Run these three lines from the repository root on a laptop with Node 22 installed:
+Guess the retail price without going over. Guests send suggestions from their phones, captains lock in a bid, and the host reveals the price on the TV. The game is designed for 22 guests in six teams, with prizes for the top three.
+
+[Quick start](#quick-start) · [Set up with Codex](#set-up-with-codex) · [Host manual](docs/host-manual.md)
+
+## Screenshots
+
+Four teams have locked in. With 25 seconds left, the Sleighers’ captain can still review three teammates’ guesses.
+
+<p align="center">
+  <a href="docs/screenshots/tv-bidding.png"><img src="docs/screenshots/tv-bidding.png" width="77%" alt="TV showing the Santa jar, countdown and bid status for all six teams"></a>
+  <a href="docs/screenshots/phone-bid.png"><img src="docs/screenshots/phone-bid.png" width="20%" alt="Captain’s phone showing three private suggestions and a bid ready for review"></a>
+</p>
+
+<details>
+<summary><strong>Price reveal and standings</strong></summary>
+
+The Sleighers lock in $19.99. It’s an exact match, worth 200 points and the lead.
+
+<p align="center">
+  <a href="docs/screenshots/tv-price.png"><img src="docs/screenshots/tv-price.png" width="77%" alt="TV revealing the $19.99 price alongside all six bids"></a>
+  <a href="docs/screenshots/phone-locked.png"><img src="docs/screenshots/phone-locked.png" width="20%" alt="Phone confirming the Sleighers’ locked bid of $19.99"></a>
+</p>
+<p align="center">
+  <a href="docs/screenshots/tv-results.png"><img src="docs/screenshots/tv-results.png" width="77%" alt="TV showing how many points each team earned for its bid"></a>
+  <a href="docs/screenshots/phone-standings.png"><img src="docs/screenshots/phone-standings.png" width="20%" alt="Phone leaderboard with the Sleighers ahead of Pine Patrol by 70 points"></a>
+</p>
+
+</details>
+
+<details>
+<summary><strong>Host console, questions and sound</strong></summary>
+
+The host can shuffle the lineup before the show, then watch bids arrive and extend the timer.
+
+<p align="center">
+  <a href="docs/screenshots/questions.png"><img src="docs/screenshots/questions.png" width="49%" alt="Question editor with 66 products, 15 questions in play and shuffle controls"></a>
+  <a href="docs/screenshots/host.png"><img src="docs/screenshots/host.png" width="49%" alt="Private host console with live bids, product notes, timer and standings"></a>
+</p>
+
+Turn the music down while keeping the announcer at full volume.
+
+![TV sound controls with music at 25%, voice at 100% and effects at 60%](docs/screenshots/sound.png)
+
+</details>
+
+## Quick start
+
+On a laptop with Node 22 installed, run these commands from the repository root.
 
 ```sh
 node --version
