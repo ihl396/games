@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { color-scheme: dark; }
+  body { @apply m-0 min-h-screen bg-evergreen font-body text-ivory; }
+  main { @apply mx-auto max-w-5xl p-6; }
+  h1 { @apply font-display text-5xl text-gold; }
+  a { @apply inline-flex min-h-12 items-center underline; }
+  :focus-visible { @apply outline outline-2 outline-offset-4 outline-gold; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,1992 @@
+{
+  "schemaVersion": 1,
+  "generatedOn": "2026-12-21",
+  "products": [
+    {
+      "id": "tide-original-he-158-fl-oz-126-loads",
+      "name": "Tide Original HE Liquid Laundry Detergent — 158 fl oz, 126 loads",
+      "brand": "Tide",
+      "model": "94732379",
+      "description": "Concentrated liquid detergent.",
+      "packageSize": "158 fl oz; 126 loads",
+      "specs": [
+        "Concentrated liquid detergent",
+        "Original scent",
+        "Compatible with cold and quick wash cycles"
+      ],
+      "priceCents": 2499,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-94732379",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "tide-original-he-158-fl-oz-126-loads.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "household",
+      "difficulty": 2
+    },
+    {
+      "id": "dawn-powerwash-fresh-16-fl-oz",
+      "name": "Dawn Platinum Powerwash Fresh Dish Spray — 16 fl oz",
+      "brand": "Dawn",
+      "model": "77789611",
+      "description": "Spray-activated dishwashing suds.",
+      "packageSize": "16 fl oz; 1 spray bottle",
+      "specs": [
+        "Spray-activated dishwashing suds",
+        "Fresh scent",
+        "Reusable sprayer"
+      ],
+      "priceCents": 499,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-95008976",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "dawn-powerwash-fresh-16-fl-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "household",
+      "difficulty": 1
+    },
+    {
+      "id": "kerrygold-salted-foil-8-oz",
+      "name": "Kerrygold Pure Irish Salted Butter — 8 oz foil block",
+      "brand": "Kerrygold",
+      "model": "78687514",
+      "description": "Salted butter made from grass-fed cows' milk.",
+      "packageSize": "8 oz; 1 foil-wrapped block",
+      "specs": [
+        "Salted butter made from grass-fed cows' milk",
+        "Made in Ireland"
+      ],
+      "priceCents": 499,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-78687514",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "kerrygold-salted-foil-8-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 2
+    },
+    {
+      "id": "purina-one-chicken-rice-31-1-lb",
+      "name": "Purina ONE SmartBlend Chicken & Rice Dry Dog Food — 31.1 lb",
+      "brand": "Purina ONE",
+      "model": "14327639",
+      "description": "Dry food for adult dogs.",
+      "packageSize": "31.1 lb; 1 bag",
+      "specs": [
+        "Dry food for adult dogs",
+        "Chicken is the first ingredient",
+        "Chicken and rice formula"
+      ],
+      "priceCents": 4899,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-14327639",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Displayed unit price; multi-buy gift-card offer excluded.",
+      "needsRecheck": false,
+      "image": "purina-one-chicken-rice-31-1-lb.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "pet",
+      "difficulty": 3
+    },
+    {
+      "id": "cascade-platinum-plus-fresh-19-count",
+      "name": "Cascade Platinum Plus Fresh Dishwasher Pods — 19 count",
+      "brand": "Cascade",
+      "model": null,
+      "description": "Single-dose dishwasher detergent capsules.",
+      "packageSize": "19 pods",
+      "specs": [
+        "Single-dose dishwasher detergent capsules",
+        "Fresh scent"
+      ],
+      "priceCents": 1029,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-94472295",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "cascade-platinum-plus-fresh-19-count.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "household",
+      "difficulty": 2
+    },
+    {
+      "id": "oral-b-pro-1000-black",
+      "name": "Oral-B Pro 1000 Rechargeable Electric Toothbrush — Black",
+      "brand": "Oral-B",
+      "model": "Pro 1000",
+      "description": "Rechargeable electric toothbrush.",
+      "packageSize": "1 toothbrush, 1 CrossAction head and 1 charger",
+      "specs": [
+        "Rechargeable electric toothbrush",
+        "Three brushing modes",
+        "Pressure sensor and in-handle timer"
+      ],
+      "priceCents": 4999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-16458558",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "oral-b-pro-1000-black.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "personal_care",
+      "difficulty": 2
+    },
+    {
+      "id": "graza-drizzle-finishing-500-ml",
+      "name": "Graza Drizzle Extra Virgin Finishing Olive Oil — 500 mL",
+      "brand": "Graza",
+      "model": "88686390",
+      "description": "Cold-pressed extra virgin finishing oil.",
+      "packageSize": "500 mL; 1 squeeze bottle",
+      "specs": [
+        "Cold-pressed extra virgin finishing oil",
+        "Single origin and single olive variety",
+        "Made with early-harvest olives"
+      ],
+      "priceCents": 1899,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-88686390",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "graza-drizzle-finishing-500-ml.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 3
+    },
+    {
+      "id": "simplehuman-step-45-l-brushed",
+      "name": "simplehuman Rectangular Step Can — 45 L, Brushed",
+      "brand": "simplehuman",
+      "model": "CW2024",
+      "description": "Foot-operated steel trash can.",
+      "packageSize": "1 can; 45 L",
+      "specs": [
+        "Foot-operated steel trash can",
+        "Integrated liner pocket and liner rim",
+        "Brushed stainless steel finish"
+      ],
+      "priceCents": 15000,
+      "retailer": "simplehuman",
+      "sourceUrl": "https://www.simplehuman.com/products/rectangular-liner-pocket-step-can-45l",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "simplehuman-step-45-l-brushed.jpg",
+      "imageCredit": "www.simplehuman.com",
+      "category": "luxury_home",
+      "difficulty": 4
+    },
+    {
+      "id": "yeti-tundra-45-white",
+      "name": "YETI Tundra 45 Hard Cooler — White",
+      "brand": "YETI",
+      "model": "Tundra 45",
+      "description": "Rotomolded hard cooler.",
+      "packageSize": "1 cooler",
+      "specs": [
+        "Rotomolded hard cooler",
+        "Holds 54 cans without ice",
+        "Removable dry-goods basket included"
+      ],
+      "priceCents": 32500,
+      "retailer": "YETI",
+      "sourceUrl": "https://www.yeti.com/coolers/hard-coolers/tundra-45.html?cgid=hard-coolers&dwvar_YT45_color=white",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "yeti-tundra-45-white.jpg",
+      "imageCredit": "yeti-webmedia.imgix.net",
+      "category": "surprisingly_expensive",
+      "difficulty": 4
+    },
+    {
+      "id": "le-creuset-dutch-5-5-qt-cerise",
+      "name": "Le Creuset Signature Round Dutch Oven — 5.5 qt, Cerise",
+      "brand": "Le Creuset",
+      "model": "21177026060511",
+      "description": "Enameled cast-iron Dutch oven.",
+      "packageSize": "1 Dutch oven with lid; 5.5 qt",
+      "specs": [
+        "Enameled cast-iron Dutch oven",
+        "Cerise exterior",
+        "No seasoning required"
+      ],
+      "priceCents": 45500,
+      "retailer": "Le Creuset",
+      "sourceUrl": "https://www.lecreuset.com/round-dutch-oven/21177US.html?bvstate=pg%3A17%2Fct%3Ar&dwvar_21177US_color=Cerise&dwvar_21177US_size=5+1%2F2+qt.&quantity=undefined",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "le-creuset-dutch-5-5-qt-cerise.jpg",
+      "imageCredit": "www.lecreuset.com",
+      "category": "luxury_home",
+      "difficulty": 4
+    },
+    {
+      "id": "marie-callenders-dutch-apple-38-oz",
+      "name": "Marie Callender's Dutch Apple Pie — 38 oz",
+      "brand": "Marie Callender's",
+      "model": "13409445",
+      "description": "Frozen apple pie with cinnamon and streusel topping.",
+      "packageSize": "38 oz; 1 frozen pie",
+      "specs": [
+        "Frozen apple pie with cinnamon and streusel topping",
+        "Bake from frozen"
+      ],
+      "priceCents": 799,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-13409445",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed price; sale price of $6.49 ignored.",
+      "needsRecheck": false,
+      "image": "marie-callenders-dutch-apple-38-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 2
+    },
+    {
+      "id": "ocean-spray-jellied-cranberry-14-oz",
+      "name": "Ocean Spray Jellied Cranberry Sauce — 14 oz",
+      "brand": "Ocean Spray",
+      "model": "12936143",
+      "description": "Jellied sauce made with North American cranberries.",
+      "packageSize": "14 oz; 1 can",
+      "specs": [
+        "Jellied sauce made with North American cranberries",
+        "About six servings per can"
+      ],
+      "priceCents": 249,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-12936143",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "ocean-spray-jellied-cranberry-14-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 1
+    },
+    {
+      "id": "stove-top-turkey-stuffing-6-oz",
+      "name": "Stove Top Stuffing Mix for Turkey — 6 oz",
+      "brand": "Stove Top",
+      "model": "12953828",
+      "description": "Turkey stuffing mix prepared with water and butter.",
+      "packageSize": "6 oz; 1 box",
+      "specs": [
+        "Turkey stuffing mix prepared with water and butter",
+        "Six servings per box",
+        "Cooks in five minutes"
+      ],
+      "priceCents": 329,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-12953828",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "stove-top-turkey-stuffing-6-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 1
+    },
+    {
+      "id": "butterball-breast-roast-gravy-3-lb",
+      "name": "Butterball Boneless Turkey Breast Roast — 3 lb package",
+      "brand": "Butterball",
+      "model": "1011720895",
+      "description": "Frozen boneless turkey breast roast.",
+      "packageSize": "38 oz turkey roast plus 10 oz gravy packet",
+      "specs": [
+        "Frozen boneless turkey breast roast",
+        "Includes a separate gravy packet"
+      ],
+      "priceCents": 1499,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-1011720895",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed price; sale price of $10.99 ignored. The advertised 3 lb includes the gravy packet.",
+      "needsRecheck": false,
+      "image": "butterball-breast-roast-gravy-3-lb.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 3
+    },
+    {
+      "id": "heinz-turkey-gravy-12-oz",
+      "name": "Heinz HomeStyle Roasted Turkey Gravy — 12 oz",
+      "brand": "Heinz",
+      "model": "13601362",
+      "description": "Ready-to-heat gravy made with turkey broth.",
+      "packageSize": "12 oz; 1 jar",
+      "specs": [
+        "Ready-to-heat gravy made with turkey broth",
+        "Resealable jar; about six servings"
+      ],
+      "priceCents": 299,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-13601362",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "heinz-turkey-gravy-12-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 1
+    },
+    {
+      "id": "good-gather-yukon-mash-24-oz",
+      "name": "Good & Gather Yukon Gold Mashed Potatoes — 24 oz",
+      "brand": "Good & Gather",
+      "model": "54550522",
+      "description": "Prepared mashed potatoes with milk and butter.",
+      "packageSize": "24 oz; 1 package",
+      "specs": [
+        "Prepared mashed potatoes with milk and butter",
+        "Ready in minutes"
+      ],
+      "priceCents": 399,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-54550522",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "good-gather-yukon-mash-24-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 2
+    },
+    {
+      "id": "spritz-merry-lunch-napkins-thirty-count",
+      "name": "Spritz Merry Christmas Lunch Napkins — 30 count",
+      "brand": "Spritz",
+      "model": "95154240",
+      "description": "Disposable Christmas lunch napkins.",
+      "packageSize": "30 napkins",
+      "specs": [
+        "Disposable Christmas lunch napkins",
+        "Merry Christmas design"
+      ],
+      "priceCents": 300,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-95154240",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "spritz-merry-lunch-napkins-thirty-count.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "party_supplies",
+      "difficulty": 1
+    },
+    {
+      "id": "wondershop-norfolk-bow-garland-6-ft",
+      "name": "Wondershop Unlit Norfolk Pine Garland with Red Bows — 6 ft",
+      "brand": "Wondershop",
+      "model": "93462592",
+      "description": "Artificial Norfolk pine garland with red bows.",
+      "packageSize": "1 garland; 72 inches long",
+      "specs": [
+        "Artificial Norfolk pine garland with red bows",
+        "Unlit",
+        "For indoor or sheltered outdoor use"
+      ],
+      "priceCents": 3000,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-93462592",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "wondershop-norfolk-bow-garland-6-ft.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "christmas_decor",
+      "difficulty": 3
+    },
+    {
+      "id": "alessi-merdolino-brown",
+      "name": "Alessi Merdolino Toilet Brush — Brown",
+      "brand": "Alessi",
+      "model": "ASG04",
+      "description": "Thermoplastic-resin toilet brush with plant-shaped design.",
+      "packageSize": "1 brush and holder; 18.91 inches high",
+      "specs": [
+        "Thermoplastic-resin toilet brush with plant-shaped design",
+        "Designed by Stefano Giovannoni",
+        "Made in Italy"
+      ],
+      "priceCents": 12500,
+      "retailer": "Alessi US",
+      "sourceUrl": "https://us.alessi.com/products/merdolino-toilet-brush",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "alessi-merdolino-brown.jpg",
+      "imageCredit": "us.alessi.com",
+      "category": "luxury_home",
+      "difficulty": 5
+    },
+    {
+      "id": "plufl-human-bed-blush-xl",
+      "name": "Plufl Human Dog Bed — X-Large, Blush",
+      "brand": "Plufl",
+      "model": "PL-OG-BU-XL-B",
+      "description": "Human-sized bed with orthopedic foam mattress.",
+      "packageSize": "1 bed; 6 ft 6 in × 4 ft",
+      "specs": [
+        "Human-sized bed with orthopedic foam mattress",
+        "Plush polyester cover",
+        "Foldable design"
+      ],
+      "priceCents": 49900,
+      "retailer": "Plufl",
+      "sourceUrl": "https://weareplufl.com/products/plufl-the-dog-bed-for-humans?variant=46904439996642",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed price; sale price of $399 ignored. X-Large Blush variant; no add-ons.",
+      "needsRecheck": false,
+      "image": "plufl-human-bed-blush-xl.jpg",
+      "imageCredit": "weareplufl.com",
+      "category": "novelty",
+      "difficulty": 5
+    },
+    {
+      "id": "kirkland-paper-towels-12-rolls-160-sheets",
+      "name": "Kirkland Signature Paper Towels — 12 Individually Wrapped Rolls",
+      "brand": "Kirkland Signature",
+      "model": "512599",
+      "description": "Two-ply Create-a-Size paper towels.",
+      "packageSize": "12 rolls; 160 sheets per roll",
+      "specs": [
+        "Two-ply Create-a-Size paper towels",
+        "11 × 7 inch sheets",
+        "1,026 total square feet"
+      ],
+      "priceCents": 2382,
+      "retailer": "Costco Same-Day",
+      "sourceUrl": "https://sameday.costco.com/store/costco/products/557754-kirkland-signature-create-a-size-premium-big-roll-towel-each",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": true,
+      "priceNote": "Costco Same-Day displayed item price, fulfilled through Instacart; not an in-warehouse price. Tax, delivery and service fees excluded.",
+      "needsRecheck": false,
+      "image": "kirkland-paper-towels-12-rolls-160-sheets.jpg",
+      "imageCredit": "www.instacart.com",
+      "category": "household",
+      "difficulty": 3
+    },
+    {
+      "id": "kirkland-bath-tissue-30-rolls-380-sheets",
+      "name": "Kirkland Signature Bath Tissue — 30 Rolls",
+      "brand": "Kirkland Signature",
+      "model": "6262016",
+      "description": "Two-ply toilet tissue.",
+      "packageSize": "30 rolls; 380 sheets per roll",
+      "specs": [
+        "Two-ply toilet tissue",
+        "4.5 × 4 inch sheets",
+        "1,425 total square feet"
+      ],
+      "priceCents": 2382,
+      "retailer": "Costco Same-Day",
+      "sourceUrl": "https://sameday.costco.com/store/costco/products/20243446-kirkland-signature-2-ply-380-sheets-bath-tissue-rolls-30-ct",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": true,
+      "priceNote": "Costco Same-Day displayed item price, fulfilled through Instacart; not an in-warehouse price. Tax, delivery and service fees excluded.",
+      "needsRecheck": false,
+      "image": "kirkland-bath-tissue-30-rolls-380-sheets.jpg",
+      "imageCredit": "www.instacart.com",
+      "category": "household",
+      "difficulty": 2
+    },
+    {
+      "id": "kirkland-cashews-sea-salt-2-5-lb",
+      "name": "Kirkland Signature Fancy Whole Cashews with Sea Salt — 2.5 lb",
+      "brand": "Kirkland Signature",
+      "model": "1390413",
+      "description": "Whole cashews seasoned with sea salt.",
+      "packageSize": "40 oz; 1 package",
+      "specs": [
+        "Whole cashews seasoned with sea salt",
+        "Kosher"
+      ],
+      "priceCents": 1735,
+      "retailer": "Costco Same-Day",
+      "sourceUrl": "https://sameday.costco.com/store/costco/products/24363758-kirkland-signature-cashews-2-5-lb",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": true,
+      "priceNote": "Costco Same-Day displayed item price, fulfilled through Instacart; not an in-warehouse price. Tax, delivery and service fees excluded.",
+      "needsRecheck": false,
+      "image": "kirkland-cashews-sea-salt-2-5-lb.jpg",
+      "imageCredit": "www.instacart.com",
+      "category": "grocery",
+      "difficulty": 3
+    },
+    {
+      "id": "kirkland-napkins-4-packs-280-count",
+      "name": "Kirkland Signature Napkins — Four 280-Count Packs",
+      "brand": "Kirkland Signature",
+      "model": "1585373",
+      "description": "One-ply paper napkins.",
+      "packageSize": "4 packs of 280; 1,120 napkins total",
+      "specs": [
+        "One-ply paper napkins",
+        "11.4 × 12.5 inches"
+      ],
+      "priceCents": 1361,
+      "retailer": "Costco Same-Day",
+      "sourceUrl": "https://sameday.costco.com/store/costco/products/26398358-kirkland-signature-1-ply-casual-dining-napkins-280-ct",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": true,
+      "priceNote": "Costco Same-Day displayed item price, fulfilled through Instacart; not an in-warehouse price. Tax, delivery and service fees excluded.",
+      "needsRecheck": false,
+      "image": "kirkland-napkins-4-packs-280-count.jpg",
+      "imageCredit": "www.instacart.com",
+      "category": "party_supplies",
+      "difficulty": 2
+    },
+    {
+      "id": "upup-red-party-cups-18-fl-oz-72-count",
+      "name": "up&up Red Disposable Plastic Cups — 18 fl oz, 72 count",
+      "brand": "up&up",
+      "model": "14736272",
+      "description": "Disposable red plastic cups.",
+      "packageSize": "72 cups; 18 fl oz each",
+      "specs": [
+        "Disposable red plastic cups",
+        "For cold beverages"
+      ],
+      "priceCents": 629,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-79620967",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "upup-red-party-cups-18-fl-oz-72-count.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "party_supplies",
+      "difficulty": 2
+    },
+    {
+      "id": "revolution-r180-connect-toastie-black",
+      "name": "Revolution R180 Connect Toaster + Toastie Press — Matte Black",
+      "brand": "Revolution Cooking",
+      "model": "R180 Connect",
+      "description": "Two-slice smart toaster with 7-inch touchscreen.",
+      "packageSize": "1 two-slice toaster and 1 Toastie Press",
+      "specs": [
+        "Two-slice smart toaster with 7-inch touchscreen",
+        "Six bread settings and seven toast shades",
+        "Toastie Press accessory included"
+      ],
+      "priceCents": 47990,
+      "retailer": "Revolution Cooking",
+      "sourceUrl": "https://revcook.com/products/r180-connect-matte-black-toastie-press",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed bundle price; sale price of $449.95 ignored.",
+      "needsRecheck": false,
+      "image": "revolution-r180-connect-toastie-black.jpg",
+      "imageCredit": "revcook.com",
+      "category": "kitchen_appliance",
+      "difficulty": 5
+    },
+    {
+      "id": "ninja-pro-air-fryer-5-qt-bone",
+      "name": "Ninja Pro Air Fryer — 5 qt, Bone",
+      "brand": "Ninja",
+      "model": "AF141SD",
+      "description": "Nonstick basket and crisper plate.",
+      "packageSize": "1 air fryer; 5 qt basket",
+      "specs": [
+        "Nonstick basket and crisper plate",
+        "Air fry, roast, reheat and dehydrate functions",
+        "Up to 400°F"
+      ],
+      "priceCents": 12999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-1014309567",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed price; sale price of $79.99 ignored.",
+      "needsRecheck": false,
+      "image": "ninja-pro-air-fryer-5-qt-bone.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "kitchen_appliance",
+      "difficulty": 3
+    },
+    {
+      "id": "spritz-red-dinner-plates-8-75-in-20-count",
+      "name": "Spritz Red Dinner Paper Plates — 8.75 inches, 20 count",
+      "brand": "Spritz",
+      "model": "89280722",
+      "description": "Disposable solid-red paper dinner plates.",
+      "packageSize": "20 plates; 8.75 inches diameter",
+      "specs": [
+        "Disposable solid-red paper dinner plates",
+        "Microwave safe"
+      ],
+      "priceCents": 300,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-89280722",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "spritz-red-dinner-plates-8-75-in-20-count.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "party_supplies",
+      "difficulty": 1
+    },
+    {
+      "id": "shun-classic-chef-knife-8-in-ebony",
+      "name": "Shun Classic Chef's Knife — 8-inch Blade, Ebony Pakkawood",
+      "brand": "Shun",
+      "model": null,
+      "description": "VG-MAX steel cutting core with Damascus cladding.",
+      "packageSize": "1 knife; 8-inch blade",
+      "specs": [
+        "VG-MAX steel cutting core with Damascus cladding",
+        "D-shaped ebony-finished Pakkawood handle",
+        "Handcrafted in Japan"
+      ],
+      "priceCents": 23700,
+      "retailer": "Shun Cutlery",
+      "sourceUrl": "https://shun.kaiusa.com/classic-chef-s-8.html",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed price; sale price of $149.95 ignored.",
+      "needsRecheck": false,
+      "image": "shun-classic-chef-knife-8-in-ebony.jpg",
+      "imageCredit": "shun.stage.kaiusa.com",
+      "category": "surprisingly_expensive",
+      "difficulty": 4
+    },
+    {
+      "id": "melissa-doug-giant-lion",
+      "name": "Melissa & Doug Giant Lion Plush",
+      "brand": "Melissa & Doug",
+      "model": "50831381",
+      "description": "Lifelike stuffed lion with flowing mane.",
+      "packageSize": "1 giant plush lion",
+      "specs": [
+        "Lifelike stuffed lion with flowing mane",
+        "Polyester fabric with a supportive internal structure"
+      ],
+      "priceCents": 9999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-50831381",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed price; sale price of $69.99 ignored.",
+      "needsRecheck": false,
+      "image": "melissa-doug-giant-lion.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "novelty",
+      "difficulty": 4
+    },
+    {
+      "id": "swiss-miss-milk-chocolate-8-packets",
+      "name": "Swiss Miss Milk Chocolate Hot Cocoa Mix — 8 Packets",
+      "brand": "Swiss Miss",
+      "model": "53440168",
+      "description": "Milk-chocolate-flavored hot cocoa mix.",
+      "packageSize": "8 individual packets",
+      "specs": [
+        "Milk-chocolate-flavored hot cocoa mix",
+        "Made with cocoa and nonfat milk"
+      ],
+      "priceCents": 329,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-53440168",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Current regular price labeled New lower price; historical $3.49 is not a temporary-sale regular price.",
+      "needsRecheck": false,
+      "image": "swiss-miss-milk-chocolate-8-packets.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 1
+    },
+    {
+      "id": "tcl-q6-qled-google-tv-65-in",
+      "name": "TCL Q6-Series QLED Google TV — 65-inch Class",
+      "brand": "TCL",
+      "model": "65Q651G",
+      "description": "4K QLED television with Google TV.",
+      "packageSize": "1 TV; 65-inch class",
+      "specs": [
+        "4K QLED television with Google TV",
+        "Three HDMI inputs, including eARC",
+        "Dolby Vision HDR support"
+      ],
+      "priceCents": 39999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-90381693",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "tcl-q6-qled-google-tv-65-in.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "electronics",
+      "difficulty": 3
+    },
+    {
+      "id": "kitchenaid-artisan-5-qt-red",
+      "name": "KitchenAid Artisan Tilt-Head Stand Mixer — 5 qt, Red",
+      "brand": "KitchenAid",
+      "model": "KSM150PS",
+      "description": "Ten-speed tilt-head stand mixer.",
+      "packageSize": "1 mixer with 5 qt bowl, beater, dough hook, whip and pouring shield",
+      "specs": [
+        "Ten-speed tilt-head stand mixer",
+        "Stainless-steel bowl with handle",
+        "Metal construction"
+      ],
+      "priceCents": 49999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-10154630",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed price; sale price of $349.99 ignored.",
+      "needsRecheck": false,
+      "image": "kitchenaid-artisan-5-qt-red.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "kitchen_appliance",
+      "difficulty": 3
+    },
+    {
+      "id": "dyson-v8-origin-red",
+      "name": "Dyson V8 Origin Cordless Stick Vacuum — Red",
+      "brand": "Dyson",
+      "model": "V8 Origin",
+      "description": "Cordless stick vacuum that converts to a handheld.",
+      "packageSize": "1 vacuum with Motorbar cleaner head and combination tool",
+      "specs": [
+        "Cordless stick vacuum that converts to a handheld",
+        "Up to 40 minutes runtime, depending on mode and attachments",
+        "Combination tool included; crevice tool not included"
+      ],
+      "priceCents": 43999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-85269288",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed price; sale price of $279.99 ignored.",
+      "needsRecheck": false,
+      "image": "dyson-v8-origin-red.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "household",
+      "difficulty": 4
+    },
+    {
+      "id": "kirkland-ultrashine-fresh-pacs-105-count",
+      "name": "Kirkland Signature UltraShine Fresh Dishwasher Pacs — 105 count",
+      "brand": "Kirkland Signature",
+      "model": "1982447",
+      "description": "Fresh-scent dishwasher detergent pacs.",
+      "packageSize": "105 dishwasher detergent pacs",
+      "specs": [
+        "Fresh-scent dishwasher detergent pacs",
+        "Phosphate-free and chlorine-free",
+        "Safe for septic systems"
+      ],
+      "priceCents": 1474,
+      "retailer": "Costco Same-Day",
+      "sourceUrl": "https://sameday.costco.com/store/costco/products/131034684-kirkland-signature-ultrashine-dishwasher-detergent-pacs-105count-105-ct",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": true,
+      "priceNote": "Costco Same-Day displayed item price, fulfilled through Instacart; not an in-warehouse price. Tax, delivery and service fees excluded.",
+      "needsRecheck": false,
+      "image": "kirkland-ultrashine-fresh-pacs-105-count.jpg",
+      "imageCredit": "www.instacart.com",
+      "category": "household",
+      "difficulty": 2
+    },
+    {
+      "id": "jet-puffed-mini-marshmallows-10-oz",
+      "name": "Jet-Puffed Mini Marshmallows — 10 oz",
+      "brand": "Jet-Puffed",
+      "model": "12968785",
+      "description": "Mini marshmallows for cocoa or dessert toppings.",
+      "packageSize": "10 oz; 1 bag",
+      "specs": [
+        "Mini marshmallows for cocoa or dessert toppings"
+      ],
+      "priceCents": 119,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-12968785",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Current regular price labeled New lower price; historical $1.89 is not a temporary-sale regular price.",
+      "needsRecheck": false,
+      "image": "jet-puffed-mini-marshmallows-10-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 1
+    },
+    {
+      "id": "lesserevil-himalayan-pink-popcorn-4-6-oz",
+      "name": "LesserEvil Organic Himalayan Pink Popcorn — 4.6 oz",
+      "brand": "LesserEvil",
+      "model": "84932204",
+      "description": "Air-popped popcorn with coconut oil and Himalayan pink salt.",
+      "packageSize": "4.6 oz; 1 bag",
+      "specs": [
+        "Air-popped popcorn with coconut oil and Himalayan pink salt",
+        "Organic and gluten-free"
+      ],
+      "priceCents": 349,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-84932204",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "lesserevil-himalayan-pink-popcorn-4-6-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 2
+    },
+    {
+      "id": "biscoff-classic-cookies-8-8-oz",
+      "name": "Lotus Biscoff Classic Cookies — 8.8 oz",
+      "brand": "Biscoff",
+      "model": "15123635",
+      "description": "Crunchy caramelized cookies with approximately 32 cookies per pack.",
+      "packageSize": "8.8 oz; 1 package",
+      "specs": [
+        "Caramelized crunchy cookies",
+        "Approximately 32 cookies per pack",
+        "Vegan"
+      ],
+      "priceCents": 319,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-15123635",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "biscoff-classic-cookies-8-8-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 2
+    },
+    {
+      "id": "martinellis-sparkling-cider-25-4-fl-oz",
+      "name": "Martinelli's Gold Medal Sparkling Cider — 25.4 fl oz",
+      "brand": "Martinelli's",
+      "model": "14753150",
+      "description": "Nonalcoholic sparkling apple juice.",
+      "packageSize": "25.4 fl oz; 1 glass bottle",
+      "specs": [
+        "Nonalcoholic sparkling apple juice",
+        "Made from US-grown apples",
+        "No added sweeteners"
+      ],
+      "priceCents": 459,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-14753150",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular unit price; buy-two offer excluded even when cart quantity is two.",
+      "needsRecheck": false,
+      "image": "martinellis-sparkling-cider-25-4-fl-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 2
+    },
+    {
+      "id": "breville-barista-express-steel",
+      "name": "Breville Barista Express Espresso Machine — Brushed Stainless Steel",
+      "brand": "Breville",
+      "model": "BES870XL",
+      "description": "Integrated conical burr grinder with 16 settings.",
+      "packageSize": "1 espresso machine with integrated grinder",
+      "specs": [
+        "Integrated conical burr grinder with 16 settings",
+        "54 mm stainless-steel portafilter",
+        "Manual steam wand for milk texturing"
+      ],
+      "priceCents": 69995,
+      "retailer": "Breville US",
+      "sourceUrl": "https://www.breville.com/en-us/product/bes870?sku=BES870XL",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed price; sale price of $549.95 and conditional coffee offers excluded.",
+      "needsRecheck": false,
+      "image": "breville-barista-express-steel.jpg",
+      "imageCredit": "assets.breville.com",
+      "category": "kitchen_appliance",
+      "difficulty": 4
+    },
+    {
+      "id": "simplehuman-pet-can-medium-brushed",
+      "name": "simplehuman Pet Food Can — Medium, Brushed",
+      "brand": "simplehuman",
+      "model": "CW1887",
+      "description": "Pet food storage can with silicone-gasket lid.",
+      "packageSize": "1 medium pet food can with scoop",
+      "specs": [
+        "Pet food storage can with silicone-gasket lid",
+        "Magnetic lid-mounted scoop",
+        "Removable inner bucket"
+      ],
+      "priceCents": 12000,
+      "retailer": "simplehuman",
+      "sourceUrl": "https://www.simplehuman.com/products/pet-food-can-medium",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "simplehuman-pet-can-medium-brushed.jpg",
+      "imageCredit": "www.simplehuman.com",
+      "category": "pet",
+      "difficulty": 5
+    },
+    {
+      "id": "alessi-juicy-salif-polished",
+      "name": "Alessi Juicy Salif Citrus Squeezer — Mirror-Polished Aluminium",
+      "brand": "Alessi",
+      "model": "PSJS",
+      "description": "Cast-aluminium citrus squeezer.",
+      "packageSize": "1 squeezer; 11.42 inches high",
+      "specs": [
+        "Cast-aluminium citrus squeezer",
+        "Mirror-polished finish",
+        "Designed by Philippe Starck"
+      ],
+      "priceCents": 15000,
+      "retailer": "Alessi US",
+      "sourceUrl": "https://us.alessi.com/products/juicy-salif-citrus-squeezer",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "alessi-juicy-salif-polished.jpg",
+      "imageCredit": "us.alessi.com",
+      "category": "luxury_home",
+      "difficulty": 5
+    },
+    {
+      "id": "dyson-nural-plum-copper",
+      "name": "Dyson Supersonic Nural Hair Dryer — Limited Edition Plum/Copper",
+      "brand": "Dyson",
+      "model": "1013355705",
+      "description": "Sensor-equipped hair dryer.",
+      "packageSize": "1 dryer, 5 styling attachments and presentation case",
+      "specs": [
+        "Sensor-equipped hair dryer",
+        "Three airflow settings and four heat settings",
+        "Attachments and presentation case included"
+      ],
+      "priceCents": 44999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-1013355705",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed price; sale price of $369.99 ignored.",
+      "needsRecheck": false,
+      "image": "dyson-nural-plum-copper.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "personal_care",
+      "difficulty": 5
+    },
+    {
+      "id": "lego-botanical-wreath-10340",
+      "name": "LEGO Icons Wreath and Holiday Garland — Set 10340",
+      "brand": "LEGO",
+      "model": "10340",
+      "description": "Build a decorative wreath or holiday garland.",
+      "packageSize": "1,194-piece building set",
+      "specs": [
+        "Build a decorative wreath or holiday garland",
+        "Includes foliage, berries, orange slices and pine cones",
+        "Designed for adults"
+      ],
+      "priceCents": 9999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-90573721",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed price; sale price of $69.99 ignored.",
+      "needsRecheck": false,
+      "image": "lego-botanical-wreath-10340.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "christmas_decor",
+      "difficulty": 4
+    },
+    {
+      "id": "ember-mug-3-black-14-oz",
+      "name": "Ember Mug 3 — Black, 14 oz",
+      "brand": "Ember",
+      "model": "Mug 3",
+      "description": "Temperature-controlled drinking mug.",
+      "packageSize": "1 mug; 14 fl oz (414 mL), charging coaster and sliding lid",
+      "specs": [
+        "Temperature-controlled drinking mug",
+        "Temperature can be set on the mug or in the app",
+        "Charging coaster included"
+      ],
+      "priceCents": 14995,
+      "retailer": "Ember",
+      "sourceUrl": "https://ember.com/products/ember-mug-3?variant=47905282162873",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": "Regular displayed price; sale price of $99.99 ignored. Included sliding lid has no additional charge.",
+      "needsRecheck": false,
+      "image": "ember-mug-3-black-14-oz.jpg",
+      "imageCredit": "ember.com",
+      "category": "electronics",
+      "difficulty": 5
+    },
+    {
+      "id": "wondershop-mini-red-bow-wreaths-14-in-2-pack",
+      "name": "Wondershop Mini Christmas Wreaths with Red Bows — 14 inches, 2 Pack",
+      "brand": "Wondershop",
+      "model": "93465825",
+      "description": "Pair of miniature Christmas wreaths with red bows.",
+      "packageSize": "2 wreaths; 14 inches diameter each",
+      "specs": [
+        "Faux cedar leaves with red bows",
+        "Hanging loops",
+        "Unlit; indoor or sheltered outdoor use"
+      ],
+      "priceCents": 1000,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-93465825",
+      "verifiedOn": "2026-12-05",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "wondershop-mini-red-bow-wreaths-14-in-2-pack.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "christmas_decor",
+      "difficulty": 2
+    },
+    {
+      "id": "ikea-upphetta-french-press-off-white-34-oz",
+      "name": "IKEA French Press — UPPHETTA, 34 oz",
+      "brand": "IKEA",
+      "model": "805.837.39",
+      "description": "A glass press for coffee or loose-leaf tea.",
+      "packageSize": "34 fl oz",
+      "specs": [
+        "Stainless steel strainer",
+        "Off-white handle and lid"
+      ],
+      "priceCents": 1699,
+      "retailer": "IKEA",
+      "sourceUrl": "https://www.ikea.com/us/en/p/upphetta-french-press-coffee-maker-glass-stainless-steel-off-white-80583739/",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "ikea-upphetta-french-press-off-white-34-oz.jpg",
+      "imageCredit": "www.ikea.com",
+      "category": "kitchen_appliance",
+      "difficulty": 2
+    },
+    {
+      "id": "ikea-produkt-milk-frother-black",
+      "name": "IKEA Milk Frother — PRODUKT, Black",
+      "brand": "IKEA",
+      "model": "303.011.67",
+      "description": "A handheld whisk for hot or cold milk.",
+      "packageSize": "1 frother",
+      "specs": [
+        "Stainless steel whisk",
+        "Requires two AA batteries, sold separately"
+      ],
+      "priceCents": 399,
+      "retailer": "IKEA",
+      "sourceUrl": "https://www.ikea.com/us/en/p/produkt-milk-frother-black-30301167/",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "ikea-produkt-milk-frother-black.jpg",
+      "imageCredit": "www.ikea.com",
+      "category": "kitchen_appliance",
+      "difficulty": 2
+    },
+    {
+      "id": "ikea-poang-armchair-birch-knisa-light-beige",
+      "name": "IKEA Armchair — POÄNG, Birch and Light Beige",
+      "brand": "IKEA",
+      "model": "593.059.28",
+      "description": "A bentwood lounge chair with a padded seat and back.",
+      "packageSize": "1 armchair",
+      "specs": [
+        "Birch veneer frame",
+        "Knisa light beige cushion"
+      ],
+      "priceCents": 14900,
+      "retailer": "IKEA",
+      "sourceUrl": "https://www.ikea.com/us/en/p/poaeng-armchair-birch-veneer-knisa-light-beige-s59305928/",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "ikea-poang-armchair-birch-knisa-light-beige.jpg",
+      "imageCredit": "www.ikea.com",
+      "category": "household",
+      "difficulty": 3
+    },
+    {
+      "id": "ikea-ps-pendant-lamp-white-copper-14-in",
+      "name": "IKEA Pendant Lamp — PS 2014, White and Copper, 14 in",
+      "brand": "IKEA",
+      "model": "303.114.92",
+      "description": "Pull the cords to open or close the spherical shade.",
+      "packageSize": "14 in diameter",
+      "specs": [
+        "White panels with a copper-colored interior",
+        "E26 bulb sold separately"
+      ],
+      "priceCents": 7999,
+      "retailer": "IKEA",
+      "sourceUrl": "https://www.ikea.com/us/en/p/ikea-ps-2014-pendant-lamp-white-copper-color-30311492/",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "ikea-ps-pendant-lamp-white-copper-14-in.jpg",
+      "imageCredit": "www.ikea.com",
+      "category": "household",
+      "difficulty": 4
+    },
+    {
+      "id": "ikea-billy-bookcase-white-31-half-in-wide",
+      "name": "IKEA Bookcase — BILLY, White, 31½ in Wide",
+      "brand": "IKEA",
+      "model": "205.220.46",
+      "description": "A tall white bookcase with open shelves.",
+      "packageSize": "31½ × 11 × 79½ in",
+      "specs": [
+        "Six open compartments",
+        "Particleboard frame"
+      ],
+      "priceCents": 7900,
+      "retailer": "IKEA",
+      "sourceUrl": "https://www.ikea.com/us/en/p/billy-bookcase-white-20522046/",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": "Regular price $79.00. Excludes the $65.00 IKEA Family offer.",
+      "needsRecheck": false,
+      "image": "ikea-billy-bookcase-white-31-half-in-wide.jpg",
+      "imageCredit": "www.ikea.com",
+      "category": "household",
+      "difficulty": 3
+    },
+    {
+      "id": "ikea-vinterfint-santa-jar-red-34-oz",
+      "name": "IKEA Santa Jar — VINTERFINT, Red, 34 oz",
+      "brand": "IKEA",
+      "model": "906.463.26",
+      "description": "A Santa on skis with a removable hat for a lid.",
+      "packageSize": "34 oz",
+      "specs": [
+        "Glazed earthenware",
+        "Hand wash only"
+      ],
+      "priceCents": 1999,
+      "retailer": "IKEA",
+      "sourceUrl": "https://www.ikea.com/us/en/p/vinterfint-jar-with-lid-santa-claus-red-90646326/",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "ikea-vinterfint-santa-jar-red-34-oz.jpg",
+      "imageCredit": "www.ikea.com",
+      "category": "christmas_decor",
+      "difficulty": 3
+    },
+    {
+      "id": "ikea-vinterfint-santa-decoration-red-29-in",
+      "name": "IKEA Santa Decoration — VINTERFINT, Red, 29⅛ in",
+      "brand": "IKEA",
+      "model": "506.333.35",
+      "description": "A soft Santa with a tall red hat and a long white beard.",
+      "packageSize": "29⅛ in tall",
+      "specs": [
+        "Recycled polyester",
+        "Machine washable on a delicate cycle"
+      ],
+      "priceCents": 1499,
+      "retailer": "IKEA",
+      "sourceUrl": "https://www.ikea.com/us/en/p/vinterfint-decoration-santa-claus-red-50633335/",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "ikea-vinterfint-santa-decoration-red-29-in.jpg",
+      "imageCredit": "www.ikea.com",
+      "category": "christmas_decor",
+      "difficulty": 3
+    },
+    {
+      "id": "ikea-frakta-large-blue-bag-19-gal",
+      "name": "IKEA Blue Shopping Bag — FRAKTA, Large, 19 gal",
+      "brand": "IKEA",
+      "model": "206.111.08",
+      "description": "A reusable tote with long and short handles.",
+      "packageSize": "19 gal",
+      "specs": [
+        "Folds flat",
+        "At least 90% recycled polypropylene"
+      ],
+      "priceCents": 99,
+      "retailer": "IKEA",
+      "sourceUrl": "https://www.ikea.com/us/en/p/frakta-shopping-bag-large-blue-20611108/",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "ikea-frakta-large-blue-bag-19-gal.jpg",
+      "imageCredit": "www.ikea.com",
+      "category": "household",
+      "difficulty": 1
+    },
+    {
+      "id": "ikea-raskog-cart-beige-yellow-24-in",
+      "name": "IKEA Utility Cart — RÅSKOG, Beige-Yellow, 24 in",
+      "brand": "IKEA",
+      "model": "905.917.67",
+      "description": "A compact rolling cart with three open trays.",
+      "packageSize": "11 × 15 × 24 in",
+      "specs": [
+        "Lockable casters",
+        "Beige-yellow finish"
+      ],
+      "priceCents": 2999,
+      "retailer": "IKEA",
+      "sourceUrl": "https://www.ikea.com/us/en/p/raskog-utility-cart-beige-yellow-90591767/",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "ikea-raskog-cart-beige-yellow-24-in.jpg",
+      "imageCredit": "www.ikea.com",
+      "category": "household",
+      "difficulty": 3
+    },
+    {
+      "id": "ikea-vappeby-speaker-waterproof-pink",
+      "name": "IKEA Bluetooth Speaker — VAPPEBY, Pink",
+      "brand": "IKEA",
+      "model": "205.926.14",
+      "description": "A waterproof portable speaker with a carrying loop.",
+      "packageSize": "1 speaker",
+      "specs": [
+        "Bluetooth audio",
+        "USB-C cable and power adapter sold separately"
+      ],
+      "priceCents": 1599,
+      "retailer": "IKEA",
+      "sourceUrl": "https://www.ikea.com/us/en/p/vappeby-portable-bluetooth-speaker-waterproof-pink-20592614/",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "ikea-vappeby-speaker-waterproof-pink.jpg",
+      "imageCredit": "www.ikea.com",
+      "category": "electronics",
+      "difficulty": 3
+    },
+    {
+      "id": "lego-bonsai-tree-10281",
+      "name": "LEGO Icons Bonsai Tree — Set 10281",
+      "brand": "LEGO",
+      "model": "10281",
+      "description": "Build a miniature bonsai with two seasonal looks.",
+      "packageSize": "878 pieces",
+      "specs": [
+        "Green leaves or pink blossoms",
+        "Includes pot and slatted stand"
+      ],
+      "priceCents": 3999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-80130323",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "lego-bonsai-tree-10281.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "novelty",
+      "difficulty": 3
+    },
+    {
+      "id": "sony-wh-ch520-black",
+      "name": "Sony Wireless Headphones — WH-CH520, Black",
+      "brand": "Sony",
+      "model": "WHCH520/B",
+      "description": "On-ear headphones with a built-in microphone.",
+      "packageSize": "1 pair",
+      "specs": [
+        "Bluetooth connection",
+        "Up to 50 hours per charge"
+      ],
+      "priceCents": 6999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-88533065",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "sony-wh-ch520-black.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "electronics",
+      "difficulty": 3
+    },
+    {
+      "id": "fujifilm-instax-mini-12-mint",
+      "name": "Fujifilm Instax Mini 12 Camera — Mint Green",
+      "brand": "Fujifilm",
+      "model": "Instax Mini 12",
+      "description": "A mint green instant camera with a selfie mirror.",
+      "packageSize": "1 camera",
+      "specs": [
+        "Automatic exposure and flash",
+        "Twist the lens for close-ups"
+      ],
+      "priceCents": 9399,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-88075516",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "fujifilm-instax-mini-12-mint.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "electronics",
+      "difficulty": 3
+    },
+    {
+      "id": "ferrero-rocher-christmas-tree-12-count",
+      "name": "Ferrero Rocher Chocolate Christmas Tree — 12 count",
+      "brand": "Ferrero Rocher",
+      "model": "80116671",
+      "description": "A tree-shaped box of milk chocolate hazelnut treats.",
+      "packageSize": "12 chocolates, 5.3 oz",
+      "specs": [
+        "Whole hazelnut centers",
+        "Individually wrapped in gold foil"
+      ],
+      "priceCents": 1149,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-80116671",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "ferrero-rocher-christmas-tree-12-count.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 2
+    },
+    {
+      "id": "lindt-lindor-milk-assortment-5-1-oz",
+      "name": "Lindt Lindor Milk Chocolate Assortment — 5.1 oz",
+      "brand": "Lindt",
+      "model": "93437977",
+      "description": "A bag of individually wrapped milk chocolate truffles.",
+      "packageSize": "5.1 oz bag",
+      "specs": [
+        "Three flavors",
+        "Milk, double chocolate and fudge swirl"
+      ],
+      "priceCents": 699,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-93437977",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "lindt-lindor-milk-assortment-5-1-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 2
+    },
+    {
+      "id": "burts-bees-beeswax-lip-balm-4-pack",
+      "name": "Burt’s Bees Beeswax Lip Balm — 4 pack",
+      "brand": "Burt’s Bees",
+      "model": "13587010",
+      "description": "Four tubes of the original minty lip balm.",
+      "packageSize": "4 × 0.15 oz",
+      "specs": [
+        "Beeswax and peppermint oil",
+        "Untinted matte finish"
+      ],
+      "priceCents": 1049,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-13587010",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "burts-bees-beeswax-lip-balm-4-pack.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "personal_care",
+      "difficulty": 2
+    },
+    {
+      "id": "jbl-flip-7-black",
+      "name": "JBL Flip 7 Portable Speaker — Black",
+      "brand": "JBL",
+      "model": "Flip 7",
+      "description": "A portable wireless speaker in black.",
+      "packageSize": "1 speaker",
+      "specs": [
+        "Bluetooth audio",
+        "IP68 water and dust resistance"
+      ],
+      "priceCents": 14999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-94602815",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": "Target listed $149.99 as regular and $99.99 on sale.",
+      "needsRecheck": false,
+      "image": "jbl-flip-7-black.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "electronics",
+      "difficulty": 4
+    },
+    {
+      "id": "crayola-crayons-64-pack",
+      "name": "Crayola Crayons — 64 colors",
+      "brand": "Crayola",
+      "model": "14151825",
+      "description": "A classic flip-top box with a built-in sharpener.",
+      "packageSize": "64 crayons",
+      "specs": [
+        "64 colors",
+        "Double-wrapped crayons"
+      ],
+      "priceCents": 399,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-14151825",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "crayola-crayons-64-pack.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "novelty",
+      "difficulty": 1
+    },
+    {
+      "id": "theragun-mini-gen-3-black",
+      "name": "Therabody Theragun Mini — 3rd Generation, Black",
+      "brand": "Therabody",
+      "model": "Theragun Mini Gen 3",
+      "description": "A portable percussion massager with interchangeable heads.",
+      "packageSize": "1 massager, 3 attachments",
+      "specs": [
+        "Three speeds",
+        "Optional Bluetooth app control"
+      ],
+      "priceCents": 21999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-1003878584",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": "Target listed $219.99 as regular and $159.99 on sale. The pictured phone illustrates the app.",
+      "needsRecheck": false,
+      "image": "theragun-mini-gen-3-black.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "personal_care",
+      "difficulty": 4
+    },
+    {
+      "id": "wondershop-clear-mini-lights-100-count",
+      "name": "Wondershop Mini Christmas Lights — 100 clear bulbs",
+      "brand": "Wondershop",
+      "model": "84273324",
+      "description": "A string of clear incandescent lights on white wire.",
+      "packageSize": "1 strand, 100 lights",
+      "specs": [
+        "21.12 feet overall",
+        "Indoor or outdoor use"
+      ],
+      "priceCents": 300,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-84273324",
+      "verifiedOn": "2026-12-21",
+      "membershipPricing": false,
+      "priceNote": "Target listed $3.00 as regular and $2.10 on sale.",
+      "needsRecheck": false,
+      "image": "wondershop-clear-mini-lights-100-count.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "christmas_decor",
+      "difficulty": 2
+    }
+  ],
+  "questions": [
+    {
+      "id": "single-tide-original-he-158-fl-oz-126-loads",
+      "type": "single",
+      "productId": "tide-original-he-158-fl-oz-126-loads"
+    },
+    {
+      "id": "single-dawn-powerwash-fresh-16-fl-oz",
+      "type": "single",
+      "productId": "dawn-powerwash-fresh-16-fl-oz"
+    },
+    {
+      "id": "single-kerrygold-salted-foil-8-oz",
+      "type": "single",
+      "productId": "kerrygold-salted-foil-8-oz"
+    },
+    {
+      "id": "single-purina-one-chicken-rice-31-1-lb",
+      "type": "single",
+      "productId": "purina-one-chicken-rice-31-1-lb"
+    },
+    {
+      "id": "single-oral-b-pro-1000-black",
+      "type": "single",
+      "productId": "oral-b-pro-1000-black"
+    },
+    {
+      "id": "single-cascade-platinum-plus-fresh-19-count",
+      "type": "single",
+      "productId": "cascade-platinum-plus-fresh-19-count"
+    },
+    {
+      "id": "single-graza-drizzle-finishing-500-ml",
+      "type": "single",
+      "productId": "graza-drizzle-finishing-500-ml"
+    },
+    {
+      "id": "single-ninja-pro-air-fryer-5-qt-bone",
+      "type": "single",
+      "productId": "ninja-pro-air-fryer-5-qt-bone"
+    },
+    {
+      "id": "cart-christmas-dinner",
+      "type": "cart",
+      "title": "Christmas Dinner",
+      "subtitle": "Six packaged ingredients for a festive dinner. Quantities are full retail packages.",
+      "items": [
+        {
+          "productId": "butterball-breast-roast-gravy-3-lb",
+          "quantity": 2
+        },
+        {
+          "productId": "stove-top-turkey-stuffing-6-oz",
+          "quantity": 2
+        },
+        {
+          "productId": "ocean-spray-jellied-cranberry-14-oz",
+          "quantity": 1
+        },
+        {
+          "productId": "heinz-turkey-gravy-12-oz",
+          "quantity": 2
+        },
+        {
+          "productId": "good-gather-yukon-mash-24-oz",
+          "quantity": 2
+        },
+        {
+          "productId": "marie-callenders-dutch-apple-38-oz",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "cart-party-supplies",
+      "type": "cart",
+      "title": "Christmas Party Supplies",
+      "subtitle": "Tableware for the guests, plus festive decorations. Each quantity means one full retail pack.",
+      "items": [
+        {
+          "productId": "spritz-merry-lunch-napkins-thirty-count",
+          "quantity": 1
+        },
+        {
+          "productId": "spritz-red-dinner-plates-8-75-in-20-count",
+          "quantity": 2
+        },
+        {
+          "productId": "upup-red-party-cups-18-fl-oz-72-count",
+          "quantity": 1
+        },
+        {
+          "productId": "wondershop-norfolk-bow-garland-6-ft",
+          "quantity": 1
+        },
+        {
+          "productId": "wondershop-mini-red-bow-wreaths-14-in-2-pack",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "cart-costco-haul",
+      "type": "cart",
+      "title": "The Costco Haul",
+      "subtitle": "Costco Same-Day item prices, with membership. Delivery/service fees excluded; these are not warehouse shelf prices.",
+      "items": [
+        {
+          "productId": "kirkland-bath-tissue-30-rolls-380-sheets",
+          "quantity": 1
+        },
+        {
+          "productId": "kirkland-paper-towels-12-rolls-160-sheets",
+          "quantity": 1
+        },
+        {
+          "productId": "kirkland-cashews-sea-salt-2-5-lb",
+          "quantity": 1
+        },
+        {
+          "productId": "kirkland-napkins-4-packs-280-count",
+          "quantity": 1
+        },
+        {
+          "productId": "kirkland-ultrashine-fresh-pacs-105-count",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "cart-christmas-movie-night",
+      "type": "cart",
+      "title": "Christmas Movie Night",
+      "subtitle": "Cocoa, cookies and snacks. Use the regular unit price even for multiple packages.",
+      "items": [
+        {
+          "productId": "swiss-miss-milk-chocolate-8-packets",
+          "quantity": 2
+        },
+        {
+          "productId": "jet-puffed-mini-marshmallows-10-oz",
+          "quantity": 1
+        },
+        {
+          "productId": "lesserevil-himalayan-pink-popcorn-4-6-oz",
+          "quantity": 2
+        },
+        {
+          "productId": "biscoff-classic-cookies-8-8-oz",
+          "quantity": 2
+        },
+        {
+          "productId": "martinellis-sparkling-cider-25-4-fl-oz",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "higher-lower-le-creuset-dutch-5-5-qt-cerise",
+      "type": "higher_lower",
+      "productId": "le-creuset-dutch-5-5-qt-cerise",
+      "proposedPriceCents": 34900
+    },
+    {
+      "id": "higher-lower-simplehuman-step-45-l-brushed",
+      "type": "higher_lower",
+      "productId": "simplehuman-step-45-l-brushed",
+      "proposedPriceCents": 19500
+    },
+    {
+      "id": "higher-lower-yeti-tundra-45-white",
+      "type": "higher_lower",
+      "productId": "yeti-tundra-45-white",
+      "proposedPriceCents": 24900
+    },
+    {
+      "id": "higher-lower-plufl-human-bed-blush-xl",
+      "type": "higher_lower",
+      "productId": "plufl-human-bed-blush-xl",
+      "proposedPriceCents": 64900
+    },
+    {
+      "id": "higher-lower-revolution-r180-connect-toastie-black",
+      "type": "higher_lower",
+      "productId": "revolution-r180-connect-toastie-black",
+      "proposedPriceCents": 34900
+    },
+    {
+      "id": "higher-lower-melissa-doug-giant-lion",
+      "type": "higher_lower",
+      "productId": "melissa-doug-giant-lion",
+      "proposedPriceCents": 12900
+    },
+    {
+      "id": "higher-lower-alessi-merdolino-brown",
+      "type": "higher_lower",
+      "productId": "alessi-merdolino-brown",
+      "proposedPriceCents": 9500
+    },
+    {
+      "id": "higher-lower-shun-classic-chef-knife-8-in-ebony",
+      "type": "higher_lower",
+      "productId": "shun-classic-chef-knife-8-in-ebony",
+      "proposedPriceCents": 29900
+    },
+    {
+      "id": "showcase-christmas-home-upgrade",
+      "type": "showcase",
+      "title": "The Ultimate Christmas Home Upgrade",
+      "subtitle": "Four upgrades: a 65-inch TV, espresso machine, cordless vacuum and stand mixer. One of each, at regular prices.",
+      "items": [
+        {
+          "productId": "tcl-q6-qled-google-tv-65-in",
+          "quantity": 1
+        },
+        {
+          "productId": "breville-barista-express-steel",
+          "quantity": 1
+        },
+        {
+          "productId": "dyson-v8-origin-red",
+          "quantity": 1
+        },
+        {
+          "productId": "kitchenaid-artisan-5-qt-red",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "tiebreaker-simplehuman-pet-can-medium-brushed",
+      "type": "tiebreaker",
+      "productId": "simplehuman-pet-can-medium-brushed"
+    },
+    {
+      "id": "tiebreaker-alessi-juicy-salif-polished",
+      "type": "tiebreaker",
+      "productId": "alessi-juicy-salif-polished"
+    },
+    {
+      "id": "tiebreaker-dyson-nural-plum-copper",
+      "type": "tiebreaker",
+      "productId": "dyson-nural-plum-copper"
+    },
+    {
+      "id": "tiebreaker-lego-botanical-wreath-10340",
+      "type": "tiebreaker",
+      "productId": "lego-botanical-wreath-10340"
+    },
+    {
+      "id": "tiebreaker-ember-mug-3-black-14-oz",
+      "type": "tiebreaker",
+      "productId": "ember-mug-3-black-14-oz"
+    },
+    {
+      "id": "single-ikea-frakta-large-blue-bag-19-gal",
+      "type": "single",
+      "productId": "ikea-frakta-large-blue-bag-19-gal"
+    },
+    {
+      "id": "single-fujifilm-instax-mini-12-mint",
+      "type": "single",
+      "productId": "fujifilm-instax-mini-12-mint"
+    },
+    {
+      "id": "single-ikea-vinterfint-santa-jar-red-34-oz",
+      "type": "single",
+      "productId": "ikea-vinterfint-santa-jar-red-34-oz"
+    },
+    {
+      "id": "single-theragun-mini-gen-3-black",
+      "type": "single",
+      "productId": "theragun-mini-gen-3-black"
+    },
+    {
+      "id": "single-ikea-raskog-cart-beige-yellow-24-in",
+      "type": "single",
+      "productId": "ikea-raskog-cart-beige-yellow-24-in"
+    },
+    {
+      "id": "cart-stocking-stuffers",
+      "type": "cart",
+      "title": "Stocking Stuffers",
+      "subtitle": "Treats, trimmings and tiny gifts from Target",
+      "items": [
+        {
+          "productId": "ferrero-rocher-christmas-tree-12-count",
+          "quantity": 1
+        },
+        {
+          "productId": "lindt-lindor-milk-assortment-5-1-oz",
+          "quantity": 2
+        },
+        {
+          "productId": "burts-bees-beeswax-lip-balm-4-pack",
+          "quantity": 1
+        },
+        {
+          "productId": "crayola-crayons-64-pack",
+          "quantity": 2
+        },
+        {
+          "productId": "wondershop-clear-mini-lights-100-count",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "higher-lower-ikea-upphetta-french-press-off-white-34-oz",
+      "type": "higher_lower",
+      "productId": "ikea-upphetta-french-press-off-white-34-oz",
+      "proposedPriceCents": 2199
+    },
+    {
+      "id": "higher-lower-ikea-produkt-milk-frother-black",
+      "type": "higher_lower",
+      "productId": "ikea-produkt-milk-frother-black",
+      "proposedPriceCents": 299
+    },
+    {
+      "id": "higher-lower-ikea-vinterfint-santa-decoration-red-29-in",
+      "type": "higher_lower",
+      "productId": "ikea-vinterfint-santa-decoration-red-29-in",
+      "proposedPriceCents": 1199
+    },
+    {
+      "id": "higher-lower-ikea-vappeby-speaker-waterproof-pink",
+      "type": "higher_lower",
+      "productId": "ikea-vappeby-speaker-waterproof-pink",
+      "proposedPriceCents": 1999
+    },
+    {
+      "id": "higher-lower-sony-wh-ch520-black",
+      "type": "higher_lower",
+      "productId": "sony-wh-ch520-black",
+      "proposedPriceCents": 8999
+    },
+    {
+      "id": "higher-lower-jbl-flip-7-black",
+      "type": "higher_lower",
+      "productId": "jbl-flip-7-black",
+      "proposedPriceCents": 11999
+    },
+    {
+      "id": "showcase-reading-nook",
+      "type": "showcase",
+      "title": "The Cozy Reading Nook",
+      "subtitle": "An armchair, a pendant lamp, a bookcase and a LEGO bonsai",
+      "items": [
+        {
+          "productId": "ikea-poang-armchair-birch-knisa-light-beige",
+          "quantity": 1
+        },
+        {
+          "productId": "ikea-ps-pendant-lamp-white-copper-14-in",
+          "quantity": 1
+        },
+        {
+          "productId": "ikea-billy-bookcase-white-31-half-in-wide",
+          "quantity": 1
+        },
+        {
+          "productId": "lego-bonsai-tree-10281",
+          "quantity": 1
+        }
+      ]
+    }
+  ],
+  "lineup": {
+    "rounds": [
+      {
+        "id": "round1",
+        "type": "single",
+        "questionIds": [
+          "single-tide-original-he-158-fl-oz-126-loads",
+          "single-dawn-powerwash-fresh-16-fl-oz",
+          "single-kerrygold-salted-foil-8-oz",
+          "single-purina-one-chicken-rice-31-1-lb",
+          "single-oral-b-pro-1000-black"
+        ]
+      },
+      {
+        "id": "round2",
+        "type": "cart",
+        "questionIds": [
+          "cart-christmas-dinner",
+          "cart-party-supplies",
+          "cart-costco-haul"
+        ]
+      },
+      {
+        "id": "round3",
+        "type": "higher_lower",
+        "questionIds": [
+          "higher-lower-le-creuset-dutch-5-5-qt-cerise",
+          "higher-lower-simplehuman-step-45-l-brushed",
+          "higher-lower-yeti-tundra-45-white",
+          "higher-lower-plufl-human-bed-blush-xl",
+          "higher-lower-revolution-r180-connect-toastie-black",
+          "higher-lower-melissa-doug-giant-lion"
+        ]
+      },
+      {
+        "id": "round4",
+        "type": "showcase",
+        "questionIds": [
+          "showcase-christmas-home-upgrade"
+        ]
+      }
+    ],
+    "backups": [
+      "single-cascade-platinum-plus-fresh-19-count",
+      "single-graza-drizzle-finishing-500-ml",
+      "single-ninja-pro-air-fryer-5-qt-bone",
+      "cart-christmas-movie-night",
+      "higher-lower-alessi-merdolino-brown",
+      "higher-lower-shun-classic-chef-knife-8-in-ebony",
+      "single-ikea-frakta-large-blue-bag-19-gal",
+      "single-fujifilm-instax-mini-12-mint",
+      "single-ikea-vinterfint-santa-jar-red-34-oz",
+      "single-theragun-mini-gen-3-black",
+      "single-ikea-raskog-cart-beige-yellow-24-in",
+      "cart-stocking-stuffers",
+      "higher-lower-ikea-upphetta-french-press-off-white-34-oz",
+      "higher-lower-ikea-produkt-milk-frother-black",
+      "higher-lower-ikea-vinterfint-santa-decoration-red-29-in",
+      "higher-lower-ikea-vappeby-speaker-waterproof-pink",
+      "higher-lower-sony-wh-ch520-black",
+      "higher-lower-jbl-flip-7-black",
+      "showcase-reading-nook"
+    ],
+    "tiebreakers": [
+      "tiebreaker-simplehuman-pet-can-medium-brushed",
+      "tiebreaker-alessi-juicy-salif-polished",
+      "tiebreaker-dyson-nural-plum-copper",
+      "tiebreaker-lego-botanical-wreath-10340",
+      "tiebreaker-ember-mug-3-black-14-oz"
+    ]
+  }
+}

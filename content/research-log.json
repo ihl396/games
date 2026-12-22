@@ -1,0 +1,596 @@
+[
+  {
+    "productId": "tide-original-he-158-fl-oz-126-loads",
+    "sourceUrl": "https://www.target.com/p/-/A-94732379",
+    "observedPriceText": "$24.99 ($0.16/fluid ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price, selected size and stock status observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_34fe8674-a637-4975-9ddf-cf05138468e3?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 155368 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "dawn-powerwash-fresh-16-fl-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-95008976",
+    "observedPriceText": "$4.99 ($0.31/fluid ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price, selected size and stock status observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_b6765a1f-01a6-459b-8461-7b8c7a93c5a4?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 121639 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "kerrygold-salted-foil-8-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-78687514",
+    "observedPriceText": "$4.99 ($0.62/ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price, selected size and stock status observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_b8382f51-4e1a-4d1a-a86a-6682c4ee667f?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 50392 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "purina-one-chicken-rice-31-1-lb",
+    "sourceUrl": "https://www.target.com/p/-/A-14327639",
+    "observedPriceText": "$48.99 ($0.10/ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price, selected size and stock status observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_34ac2c67-1326-4956-ad65-dc7bd1ad0cd3?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 195968 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "cascade-platinum-plus-fresh-19-count",
+    "sourceUrl": "https://www.target.com/p/-/A-94472295",
+    "observedPriceText": "$10.29 ($0.96/ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price, selected size and stock status observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_dc8cefc3-ce57-443e-bbed-4eb34f131d61?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 192456 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "oral-b-pro-1000-black",
+    "sourceUrl": "https://www.target.com/p/-/A-16458558",
+    "observedPriceText": "$49.99",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price, selected size and stock status observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_e99d2128-3d3b-4c7f-b714-eb5b07013977?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 113088 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "graza-drizzle-finishing-500-ml",
+    "sourceUrl": "https://www.target.com/p/-/A-88686390",
+    "observedPriceText": "$18.99 ($1.12/fluid ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price, selected size and stock status observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_1f7b7ccb-5a3f-4334-823d-85c7a5c5f470?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 104856 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "simplehuman-step-45-l-brushed",
+    "sourceUrl": "https://www.simplehuman.com/products/rectangular-liner-pocket-step-can-45l",
+    "observedPriceText": "$150",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on the linked product page. Photo downloaded from https://www.simplehuman.com/cdn/shop/files/CW2024_Gallery_1.png?v=1787377681; source 2400x2400, local 1400x1400, 79534 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "yeti-tundra-45-white",
+    "sourceUrl": "https://www.yeti.com/coolers/hard-coolers/tundra-45.html?cgid=hard-coolers&dwvar_YT45_color=white",
+    "observedPriceText": "$325.00",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on the linked product page. Photo downloaded from https://yeti-webmedia.imgix.net/asset/6158b771-7d6f-4793-b6b9-faa0ebb5c325/W/Tundra_45_White_Front_3347_B.png?bg=0fff&auto=format,compress&w=846&h=846; source 846x846, local 846x846, 24353 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "le-creuset-dutch-5-5-qt-cerise",
+    "sourceUrl": "https://www.lecreuset.com/round-dutch-oven/21177US.html?bvstate=pg%3A17%2Fct%3Ar&dwvar_21177US_color=Cerise&dwvar_21177US_size=5+1%2F2+qt.&quantity=undefined",
+    "observedPriceText": "$455.00",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on the linked product page. Photo downloaded from https://www.lecreuset.com/dw/image/v2/BDRT_PRD/on/demandware.static/-/Sites-le-creuset-master/default/dw018ca5fc/images/cat_crucible_dutch_ovens/Cerise/Cerise_RDO_5.5qt_21177026060511_01.png?sw=1200&sh=1200&sm=fit; local 1200x1200, 59972 bytes. Exact Cerise 5.5 qt SKU appears in the source image filename; local filename excludes identifiers that could leak prices.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "marie-callenders-dutch-apple-38-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-13409445",
+    "observedPriceText": "$6.49 reg $7.99",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on the linked product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_02ddb0c8-32f6-48da-8781-4a137e8bffa0?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 363900 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "ocean-spray-jellied-cranberry-14-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-12936143",
+    "observedPriceText": "$2.49 ($0.18/ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on the linked product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_0895de8d-2db1-4f76-8aba-afc10b4d8d1b?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 155720 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "stove-top-turkey-stuffing-6-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-12953828",
+    "observedPriceText": "$3.29 ($0.55/ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on the linked product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_40ee928e-bc38-4bbc-a653-41677a37d52f?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 235136 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "butterball-breast-roast-gravy-3-lb",
+    "sourceUrl": "https://www.target.com/p/-/A-1011720895",
+    "observedPriceText": "$10.99 reg $14.99",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on the linked product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_ddfe5f53-f191-44d0-9268-f12da81023f0?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 120639 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "heinz-turkey-gravy-12-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-13601362",
+    "observedPriceText": "$2.99 ($0.25/ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on the linked product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_1b8e5dea-f382-4dcf-a5e4-d3a583da6269?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 125979 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "good-gather-yukon-mash-24-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-54550522",
+    "observedPriceText": "$3.99 ($0.17/ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on the linked product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_80c6e441-d0b9-48dc-b79f-dc56351d3751?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 192900 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "spritz-merry-lunch-napkins-thirty-count",
+    "sourceUrl": "https://www.target.com/p/-/A-95154240",
+    "observedPriceText": "$3.00",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on the linked product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_fe6820c1-ef71-434a-8694-fb2ff4e29ce2?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 219804 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "wondershop-norfolk-bow-garland-6-ft",
+    "sourceUrl": "https://www.target.com/p/-/A-93462592",
+    "observedPriceText": "$30.00",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on the linked product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_63609555-bcc2-4934-9337-3cc94edb9ebc?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 184415 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "alessi-merdolino-brown",
+    "sourceUrl": "https://us.alessi.com/products/merdolino-toilet-brush",
+    "observedPriceText": "$125.00",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on the linked product page. Photo downloaded from https://us.alessi.com/cdn/shop/products/03_ASG04.jpg?v=1653388964; source 1648x2062, local 1119x1400, 22024 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "plufl-human-bed-blush-xl",
+    "sourceUrl": "https://weareplufl.com/products/plufl-the-dog-bed-for-humans?variant=46904439996642",
+    "observedPriceText": "$399 $499; save $100",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Variant and regular price confirmed in product-page display and embedded selected-variant data. Photo downloaded from https://weareplufl.com/cdn/shop/files/Blush_1.jpg?v=1782756360; source 2000x2000, local 1400x1400, 436926 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "kirkland-paper-towels-12-rolls-160-sheets",
+    "sourceUrl": "https://sameday.costco.com/store/costco/products/557754-kirkland-signature-create-a-size-premium-big-roll-towel-each",
+    "observedPriceText": "$23.82 each",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price on Costco's own Same-Day product page. Location-dependent channel price; no delivery location was supplied. Recheck for the host's warehouse if changing the pricing channel. Photo downloaded from https://www.instacart.com/assets/domains/product-image/file/large_2af4693e-ab93-490a-ae25-a64c8ee56a50.jpg; source 600x600, local 600x600, 75091 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "kirkland-bath-tissue-30-rolls-380-sheets",
+    "sourceUrl": "https://sameday.costco.com/store/costco/products/20243446-kirkland-signature-2-ply-380-sheets-bath-tissue-rolls-30-ct",
+    "observedPriceText": "$23.82 each",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price on Costco's own Same-Day product page. Location-dependent channel price; no delivery location was supplied. Recheck for the host's warehouse if changing the pricing channel. Photo downloaded from https://www.instacart.com/assets/domains/product-image/file/large_eed9577f-9909-45ca-b456-65b8c20dcbec.jpg; source 600x600, local 600x600, 60453 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "kirkland-cashews-sea-salt-2-5-lb",
+    "sourceUrl": "https://sameday.costco.com/store/costco/products/24363758-kirkland-signature-cashews-2-5-lb",
+    "observedPriceText": "$17.35 each",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price on Costco's own Same-Day product page. Location-dependent channel price; no delivery location was supplied. Recheck for the host's warehouse if changing the pricing channel. Photo downloaded from https://www.instacart.com/assets/domains/product-image/file/large_a2504625-6c05-4651-af51-83d9c52b4dfe.jpg; source 600x600, local 600x600, 80894 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "kirkland-napkins-4-packs-280-count",
+    "sourceUrl": "https://sameday.costco.com/store/costco/products/26398358-kirkland-signature-1-ply-casual-dining-napkins-280-ct",
+    "observedPriceText": "$13.61 each",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price on Costco's own Same-Day product page. Location-dependent channel price; no delivery location was supplied. Recheck for the host's warehouse if changing the pricing channel. Photo downloaded from https://www.instacart.com/assets/domains/product-image/file/large_617882d0-1085-45eb-8ce9-b7b7514a533a.jpg; source 600x600, local 600x600, 94369 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "upup-red-party-cups-18-fl-oz-72-count",
+    "sourceUrl": "https://www.target.com/p/-/A-79620967",
+    "observedPriceText": "$6.29 ($0.09/count)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_807c2930-5ff1-422c-8976-b8701eb1bbb7?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 121714 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "revolution-r180-connect-toastie-black",
+    "sourceUrl": "https://revcook.com/products/r180-connect-matte-black-toastie-press",
+    "observedPriceText": "Sale price$449.95 Regular price$479.90",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on product page. Photo downloaded from https://revcook.com/cdn/shop/files/REVCOOK_R180C-B_BUNDLE.jpg?v=1767828289&width=2048; source 2048x2048, local 1400x1400, 149192 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "ninja-pro-air-fryer-5-qt-bone",
+    "sourceUrl": "https://www.target.com/p/-/A-1014309567",
+    "observedPriceText": "$79.99 reg $129.99",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and exact variant observed on the product page.  Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_4f5a9e94-e778-469b-9597-c52a46183033?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 117196 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "spritz-red-dinner-plates-8-75-in-20-count",
+    "sourceUrl": "https://www.target.com/p/-/A-89280722",
+    "observedPriceText": "$3.00 ($0.15/count)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and exact variant observed on the product page.  Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_cce68cdc-ae9e-473d-9733-eccd3f6d57df?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 109709 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "shun-classic-chef-knife-8-in-ebony",
+    "sourceUrl": "https://shun.kaiusa.com/classic-chef-s-8.html",
+    "observedPriceText": "<s>$237.00</s> $149.95",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and exact variant observed on the product page.  Photo downloaded from https://shun.stage.kaiusa.com/media/catalog/product/d/m/dm0706_1_1.png?format=png&auto=webp&width=1200&height=630&fit=bounds&canvas=1200,630; source 1200x630, local 1200x630, 31724 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "melissa-doug-giant-lion",
+    "sourceUrl": "https://www.target.com/p/-/A-50831381",
+    "observedPriceText": "$69.99 reg $99.99",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and exact variant observed on the product page. Retailer dimensions conflict, so dimension claims are omitted. Exact variant is Target item 50831381. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_76fdbfcd-b5b6-43ec-b1a3-5fdf0fe590eb?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 171072 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "swiss-miss-milk-chocolate-8-packets",
+    "sourceUrl": "https://www.target.com/p/-/A-53440168",
+    "observedPriceText": "$3.29 was $3.49; New lower price",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and exact variant observed on the product page.  Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_28b1864e-b250-41bd-97ad-fdd6f77ea0c1?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 244343 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "tcl-q6-qled-google-tv-65-in",
+    "sourceUrl": "https://www.target.com/p/-/A-90381693",
+    "observedPriceText": "$399.99",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and exact variant observed on the product page.  Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_7e5ce61c-7329-4a9d-a54d-4bf023c20f8b?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 135767 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "kitchenaid-artisan-5-qt-red",
+    "sourceUrl": "https://www.target.com/p/-/A-10154630",
+    "observedPriceText": "$349.99 reg $499.99",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and exact variant observed on the product page.  Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_831369f8-b342-4b2c-b9fc-eec98ce6de24?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 157394 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "dyson-v8-origin-red",
+    "sourceUrl": "https://www.target.com/p/-/A-85269288",
+    "observedPriceText": "$279.99 reg $439.99",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and exact variant observed on the product page.  Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_d209f5d0-0185-4799-9cee-8ed80f27a8d7?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 56719 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "kirkland-ultrashine-fresh-pacs-105-count",
+    "sourceUrl": "https://sameday.costco.com/store/costco/products/131034684-kirkland-signature-ultrashine-dishwasher-detergent-pacs-105count-105-ct",
+    "observedPriceText": "$14.74 105 ct",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and exact variant observed on the product page.  Photo downloaded from https://www.instacart.com/assets/domains/product-image/file/large_4060f4b3-3109-4883-8ad5-c1ed42fee9f4.jpg; source 600x600, local 600x600, 62082 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "jet-puffed-mini-marshmallows-10-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-12968785",
+    "observedPriceText": "$1.19 was $1.89; New lower price",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_38f7814d-8064-4833-8d8e-e53ae3258539?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 149318 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "lesserevil-himalayan-pink-popcorn-4-6-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-84932204",
+    "observedPriceText": "$3.49 ($0.76/ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_614e4c02-d53f-4f3e-995e-ed18b398a15b?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 141454 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "biscoff-classic-cookies-8-8-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-15123635",
+    "observedPriceText": "$3.19 ($0.36/ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price, 8.8 oz package and approximately 32 cookies confirmed on product page. Replaced a different cookie candidate whose page title and package photo disagreed on size. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_4b2ced9d-6655-40c7-b1e9-5ba46ccce294?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 92496 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "martinellis-sparkling-cider-25-4-fl-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-14753150",
+    "observedPriceText": "$4.59 ($0.18/fluid ounce)",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_e2ced824-fea4-4be2-853b-497ab87739c8?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 72073 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "breville-barista-express-steel",
+    "sourceUrl": "https://www.breville.com/en-us/product/bes870?sku=BES870XL",
+    "observedPriceText": "~~$699.95~~ $549.95",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on product page. Photo downloaded from https://assets.breville.com/cdn-cgi/image/width=1300,format=auto/Dynamic_Bundle/US/BES870XL_Transparent_1300x1300.png?pdp; source 1300x1300, local 1300x1300, 168119 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "simplehuman-pet-can-medium-brushed",
+    "sourceUrl": "https://www.simplehuman.com/products/pet-food-can-medium",
+    "observedPriceText": "$120",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on product page. Photo downloaded from https://www.simplehuman.com/cdn/shop/products/CW1887_1_kitchen-M_pet.jpg?v=1787295409; source 1200x1200, local 1200x1200, 45720 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "alessi-juicy-salif-polished",
+    "sourceUrl": "https://us.alessi.com/products/juicy-salif-citrus-squeezer",
+    "observedPriceText": "$150.00",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on product page. Photo downloaded from https://us.alessi.com/cdn/shop/products/01_PSJS_aaf8c62d-b352-4aa9-b63a-2a52c9ae15aa.jpg?v=1652871135; source 1648x2062, local 1119x1400, 39734 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "dyson-nural-plum-copper",
+    "sourceUrl": "https://www.target.com/p/-/A-1013355705",
+    "observedPriceText": "$369.99 reg $449.99",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_ee7d7639-ea1d-4587-ac2f-16c95b6da0a1?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 77689 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "lego-botanical-wreath-10340",
+    "sourceUrl": "https://www.target.com/p/-/A-90573721",
+    "observedPriceText": "$69.99 reg $99.99",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on product page. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_00849212-acf0-4195-963e-3ba0cef770a2?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 64418 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "ember-mug-3-black-14-oz",
+    "sourceUrl": "https://ember.com/products/ember-mug-3?variant=47905282162873",
+    "observedPriceText": "~~ $149.95 USD ~~ $99.99 USD",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Price and variant observed on product page. Photo downloaded from https://ember.com/cdn/shop/files/Ember_Ortho_F_Black.png?v=1788104822&width=1200; source 1200x1200, local 1200x1200, 39700 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "wondershop-mini-red-bow-wreaths-14-in-2-pack",
+    "sourceUrl": "https://www.target.com/p/-/A-93465825",
+    "observedPriceText": "$10.00",
+    "observedAt": "2026-12-05",
+    "method": "product_page",
+    "notes": "Product page price and two-pack variant observed. Photo downloaded from https://target.scene7.com/is/image/Target/GUEST_85ba4f5a-f9a8-4dd2-8855-1ac7b8c54077?wid=1200&hei=1200&fmt=jpeg; source 1200x1200, local 1200x1200, 288745 bytes.",
+    "frozenOn": "2026-12-05"
+  },
+  {
+    "productId": "ikea-upphetta-french-press-off-white-34-oz",
+    "sourceUrl": "https://www.ikea.com/us/en/p/upphetta-french-press-coffee-maker-glass-stainless-steel-off-white-80583739/",
+    "observedPriceText": "$16.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "Off-white 34 oz press. Photo downloaded from https://www.ikea.com/us/en/images/products/upphetta-french-press-coffee-maker-glass-stainless-steel-off-white__1335396_pe947040_s5.jpg?f=xl, source and local 900x900, 42113 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "ikea-produkt-milk-frother-black",
+    "sourceUrl": "https://www.ikea.com/us/en/p/produkt-milk-frother-black-30301167/",
+    "observedPriceText": "$3.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "Black frother only. Batteries excluded. Photo downloaded from https://www.ikea.com/us/en/images/products/produkt-milk-frother-black__0713449_pe729532_s5.jpg?f=xl, source and local 900x900, 11528 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "ikea-poang-armchair-birch-knisa-light-beige",
+    "sourceUrl": "https://www.ikea.com/us/en/p/poaeng-armchair-birch-veneer-knisa-light-beige-s59305928/",
+    "observedPriceText": "$149.00",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "Frame and cushion included. Excludes optional ottoman and any in-store member savings. Photo downloaded from https://www.ikea.com/us/en/images/products/poaeng-armchair-birch-veneer-knisa-light-beige__0571500_pe666933_s5.jpg?f=xl, source and local 900x900, 48114 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "ikea-ps-pendant-lamp-white-copper-14-in",
+    "sourceUrl": "https://www.ikea.com/us/en/p/ikea-ps-2014-pendant-lamp-white-copper-color-30311492/",
+    "observedPriceText": "$79.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "White and copper-color 14-inch model. Bulb excluded. Photo downloaded from https://www.ikea.com/us/en/images/products/ikea-ps-2014-pendant-lamp-white-copper-color__0607399_pe682949_s5.jpg?f=xl, source and local 900x900, 30248 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "ikea-billy-bookcase-white-31-half-in-wide",
+    "sourceUrl": "https://www.ikea.com/us/en/p/billy-bookcase-white-20522046/",
+    "observedPriceText": "Regular price: $79.00",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "IKEA Family offer of $65.00 valid November 16, 2026 through January 10, 2027. Recorded the stated regular price. Photo downloaded from https://www.ikea.com/us/en/images/products/billy-bookcase-white__1590272_pe1038911_s5.jpg?f=xl, source and local 900x900, 18915 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "ikea-vinterfint-santa-jar-red-34-oz",
+    "sourceUrl": "https://www.ikea.com/us/en/p/vinterfint-jar-with-lid-santa-claus-red-90646326/",
+    "observedPriceText": "$19.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "Red 34 oz jar with lid. Listed as last chance at the displayed price. Photo downloaded from https://www.ikea.com/us/en/images/products/vinterfint-jar-with-lid-santa-claus-red__1439280_pe985237_s5.jpg?f=xl, source and local 900x900, 37299 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "ikea-vinterfint-santa-decoration-red-29-in",
+    "sourceUrl": "https://www.ikea.com/us/en/p/vinterfint-decoration-santa-claus-red-50633335/",
+    "observedPriceText": "$14.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "Soft red Santa decoration in the 29⅛-inch size. Photo downloaded from https://www.ikea.com/us/en/images/products/vinterfint-decoration-santa-claus-red__1561610_pe1025637_s5.jpg?f=xl, source and local 900x900, 28678 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "ikea-frakta-large-blue-bag-19-gal",
+    "sourceUrl": "https://www.ikea.com/us/en/p/frakta-shopping-bag-large-blue-20611108/",
+    "observedPriceText": "$0.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "Large 19-gallon bag, sold individually. Photo downloaded from https://www.ikea.com/us/en/images/products/frakta-shopping-bag-large-blue__1409200_pe972162_s5.jpg?f=xl, source and local 900x900, 113887 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "ikea-raskog-cart-beige-yellow-24-in",
+    "sourceUrl": "https://www.ikea.com/us/en/p/raskog-utility-cart-beige-yellow-90591767/",
+    "observedPriceText": "$29.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "Smaller cart in beige-yellow. Listed as last chance at the displayed price. Photo downloaded from https://www.ikea.com/us/en/images/products/raskog-utility-cart-beige-yellow__1366900_pe957189_s5.jpg?f=xl, source and local 900x900, 40769 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "ikea-vappeby-speaker-waterproof-pink",
+    "sourceUrl": "https://www.ikea.com/us/en/p/vappeby-portable-bluetooth-speaker-waterproof-pink-20592614/",
+    "observedPriceText": "$15.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "Pink waterproof speaker only. Listed as last chance at the displayed price. Photo downloaded from https://www.ikea.com/us/en/images/products/vappeby-portable-bluetooth-speaker-waterproof-pink__1320825_pe941384_s5.jpg?f=xl, source and local 900x900, 61059 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "lego-bonsai-tree-10281",
+    "sourceUrl": "https://www.target.com/p/-/A-80130323",
+    "observedPriceText": "$39.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Photo from https://target.scene7.com/is/image/Target/GUEST_dc765a9f-e8b1-4018-b8b4-6db66f0518da?wid=1200&hei=1200&fmt=jpeg. Source and local JPEG 1200 × 1200, 207033 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "sony-wh-ch520-black",
+    "sourceUrl": "https://www.target.com/p/-/A-88533065",
+    "observedPriceText": "$69.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Photo from https://target.scene7.com/is/image/Target/GUEST_3718305a-34b2-4da6-aaee-237205125fc0?wid=1200&hei=1200&fmt=jpeg. Source and local JPEG 1200 × 1200, 44993 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "fujifilm-instax-mini-12-mint",
+    "sourceUrl": "https://www.target.com/p/-/A-88075516",
+    "observedPriceText": "$93.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Photo from https://target.scene7.com/is/image/Target/GUEST_ae243f0e-af4b-44cb-ac34-9217c8604444?wid=1200&hei=1200&fmt=jpeg. Source and local JPEG 1200 × 1200, 95738 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "ferrero-rocher-christmas-tree-12-count",
+    "sourceUrl": "https://www.target.com/p/-/A-80116671",
+    "observedPriceText": "$11.49 ($2.17/ounce)",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Photo from https://target.scene7.com/is/image/Target/GUEST_f3f6a9e6-8d0c-4996-ad86-49bc632f6126?wid=1200&hei=1200&fmt=jpeg. Source and local JPEG 1200 × 1200, 208123 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "lindt-lindor-milk-assortment-5-1-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-93437977",
+    "observedPriceText": "$6.99 ($1.37/ounce)",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Photo from https://target.scene7.com/is/image/Target/GUEST_5a7f690f-800c-4b30-bf18-49b248a0ae55?wid=1200&hei=1200&fmt=jpeg. Source and local JPEG 1200 × 1200, 155996 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "burts-bees-beeswax-lip-balm-4-pack",
+    "sourceUrl": "https://www.target.com/p/-/A-13587010",
+    "observedPriceText": "$10.49",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Photo from https://target.scene7.com/is/image/Target/GUEST_19ded1a7-c6ca-4204-83dd-d20f79b4335b?wid=1200&hei=1200&fmt=jpeg. Source and local JPEG 1200 × 1200, 232373 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "jbl-flip-7-black",
+    "sourceUrl": "https://www.target.com/p/-/A-94602815",
+    "observedPriceText": "$99.99 reg $149.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Target listed $149.99 as regular and $99.99 on sale. Photo from https://target.scene7.com/is/image/Target/GUEST_44263c05-f1d1-41d2-a4f0-0e875b30f50a?wid=1200&hei=1200&fmt=jpeg. Source and local JPEG 1200 × 1200, 169572 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "crayola-crayons-64-pack",
+    "sourceUrl": "https://www.target.com/p/-/A-14151825",
+    "observedPriceText": "$3.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Photo from https://target.scene7.com/is/image/Target/GUEST_6e7bb9f2-8b5c-4e40-8bf0-5684928b1885?wid=1200&hei=1200&fmt=jpeg. Source and local JPEG 1200 × 1200, 198295 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "theragun-mini-gen-3-black",
+    "sourceUrl": "https://www.target.com/p/-/A-1003878584",
+    "observedPriceText": "$159.99 reg $219.99",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Selected black variant, TCIN 94415823. Target listed $219.99 as regular and $159.99 on sale. The pictured phone illustrates the app. Photo from https://target.scene7.com/is/image/Target/GUEST_9d8e850a-ad98-4340-b425-9bf945cba534?wid=1200&hei=1200&fmt=jpeg. Source and local JPEG 1200 × 1200, 62285 bytes.",
+    "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "wondershop-clear-mini-lights-100-count",
+    "sourceUrl": "https://www.target.com/p/-/A-84273324",
+    "observedPriceText": "$2.10 reg $3.00",
+    "observedAt": "2026-12-21",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Target listed $3.00 as regular and $2.10 on sale. Photo from https://target.scene7.com/is/image/Target/GUEST_f0fd41b6-fe20-45bf-b559-927f943349ff?wid=1200&hei=1200&fmt=jpeg. Source and local JPEG 1200 × 1200, 85590 bytes.",
+    "frozenOn": "2026-12-21"
+  }
+]

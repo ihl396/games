@@ -1,0 +1,4 @@
+interface:
+  display_name: "Set Up Christmas Price Party"
+  short_description: "Launch and verify a local Christmas Price Party game"
+  default_prompt: "Use $setup-price-party to prepare this checkout, start the host, and verify it without exposing credentials."

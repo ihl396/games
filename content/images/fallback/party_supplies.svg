@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+<title id="title">Party Supplies category illustration</title>
+<desc id="desc">Original festive fallback artwork. This is a category symbol, not a photograph of the product.</desc>
+<rect width="1280" height="800" rx="40" fill="#102E24"/>
+<rect x="22" y="22" width="1236" height="756" rx="30" fill="none" stroke="#D4AF37" stroke-width="8"/>
+<ellipse cx="640" cy="375" rx="410" ry="310" fill="#FFF6E5"/>
+<g fill="#FFF6E5"><circle cx="125" cy="155" r="9"/><circle cx="1120" cy="240" r="11"/><circle cx="175" cy="540" r="10"/><circle cx="1095" cy="565" r="8"/></g>
+<path d="m430 380 30 220h150l30-220Z" fill="#B8202E"/><path d="m610 415 25 185h150l25-185Z" fill="#D4AF37"/><path d="M540 380v-80m170 115 30-125" stroke="#102E24" stroke-width="15"/><ellipse cx="820" cy="210" rx="75" ry="100" fill="#B8202E"/><path d="m820 310-10 25h20Zm0 25q-50 35 0 70" fill="none" stroke="#151515" stroke-width="9"/><path d="m410 190 20 40m200-90 25 35m-155 50 35 10" stroke="#D4AF37" stroke-width="17"/>
+<text x="640" y="740" fill="#FFF6E5" font-family="Arial, sans-serif" font-size="48" font-weight="700" text-anchor="middle">PARTY SUPPLIES</text>
+</svg>

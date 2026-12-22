@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screen rankings · Christmas Price Party</title>
+<style>
+  :root { color-scheme: dark; --gold: #f7d783; --ink: #fff9e9; --muted: #b4cabe; --line: #304b40; --panel: #11291f; }
+  * { box-sizing: border-box; }
+  body { margin: auto; padding: clamp(16px, 3vw, 52px); max-width: 1760px; background: #091a14; color: var(--ink); font: 15px/1.45 system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+  h1, h2, p, ol, ul { margin: 0; padding: 0; }
+  h1 { font: 500 clamp(30px, 3vw, 44px)/1.2 Georgia, serif; letter-spacing: -.025em; }
+  h2 { font-size: 20px; }
+  .row { display: flex; align-items: center; gap: 12px; }
+  .spread { justify-content: space-between; flex-wrap: wrap; }
+  header { padding-bottom: 22px; margin-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .kicker { text-transform: uppercase; font-size: 11px; font-weight: 700; letter-spacing: .14em; }
+  a, .kicker, svg, strong { color: var(--gold); }
+  p, small, label, #position { color: var(--muted); font-size: 14px; }
+  #summary { gap: clamp(18px, 3vw, 44px); }
+  #summary strong { display: block; font: 28px/1.2 Georgia, serif; }
+  button, select { color: inherit; font: 600 14px system-ui, sans-serif; cursor: pointer; background: var(--panel); border-radius: 8px; padding: 10px 14px; border: 1px solid var(--line); }
+  button:hover, select:hover { border-color: var(--gold); }
+  button:disabled { opacity: .42; cursor: default; }
+  :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .toolbar { margin: 22px 0 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 4px; background: #142f25; padding: 4px; border-radius: 10px; }
+  .tabs button { flex: auto; border: none; background: transparent; border-radius: 7px; padding: 9px 14px; }
+  .tabs button:hover { background: var(--line); }
+  .tabs button[aria-pressed=true] { color: #11291e; background: var(--gold); }
+  select { margin-left: 8px; color: var(--ink); }
+  #gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 20px; list-style: none; }
+  .card { display: flex; flex-direction: column; width: 100%; height: 100%; overflow: hidden; padding: 0; text-align: left; border-radius: 14px; }
+  .card img { width: 100%; aspect-ratio: 16/9; object-fit: contain; background: radial-gradient(ellipse, #244336, #07140f); border-bottom: 1px solid var(--line); }
+  .info { padding: 16px; display: grid; width: 100%; grid-template-columns: 1fr auto; gap: 5px 12px; align-items: center; }
+  .title { font-size: 18px; line-height: 1.25; overflow-wrap: anywhere; }
+  .score { grid-area: 1/2/3/3; font-size: 26px; letter-spacing: -.04em; }
+  .score small { font-size: 13px; letter-spacing: 0; font-weight: 400; }
+  .info > small { grid-column: 1/-1; font-weight: 400; font-size: 13px; }
+  .deduction { color: #ffb29e; }
+  html:has(dialog[open]) { overflow: hidden; }
+  dialog { background: var(--panel); color: var(--ink); width: min(1520px, 96vw); max-width: none; max-height: 95dvh; padding: clamp(12px, 2vw, 28px); border: 1px solid #476558; border-radius: 16px; }
+  dialog::backdrop { background: #020a07dd; }
+  #shots { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 12px; margin-bottom: 16px; background: #06130e; border-radius: 8px; }
+  #shots a { color: var(--gold); text-align: center; padding: 8px; font-size: 13px; text-underline-offset: 3px; }
+  #shots img { display: block; width: 100%; height: min(60dvh, 54vw); object-fit: contain; margin-top: 8px; }
+  #shots.portrait img { height: 60dvh; }
+  #findings { list-style: none; margin-top: 10px; }
+  #findings li { display: flex; gap: 12px; border-top: 1px solid var(--line); padding: 10px 0; overflow-wrap: anywhere; }
+  #findings b { min-width: 125px; }
+  @media (max-width: 670px) {
+    header { gap: 18px; }
+    svg { width: 36px; }
+    #summary, .toolbar > *, select { flex: auto; }
+    #summary, .toolbar label { display: flex; align-items: center; justify-content: space-between; }
+    #summary strong { font-size: 23px; }
+    .tabs button, dialog button { padding-inline: 10px; }
+    .toolbar { margin-top: 14px; }
+    #shots { grid-auto-flow: row; }
+    #shots.portrait { grid-auto-flow: column; gap: 0; }
+    #shots.portrait:has(a + a) img { height: auto; }
+    #findings li { flex-direction: column; gap: 3px; }
+    #gallery { gap: 14px; }
+  }
+</style>
+</head>
+<body>
+<header class="row spread">
+  <div class="row">
+    <svg aria-hidden="true" width="48" height="48" viewBox="0 0 48 48" fill="currentColor">
+      <path d="m23 1 3 16 11-7-7 11 16 3-16 3 7 11-11-7-3 16-3-16-11 7 7-11-16-3 16-3-7-11 11 7z"/>
+      <circle cx="40" cy="7" r="3" fill="#ec8373"/><circle cx="6" cy="41" r="2" fill="#ec8373"/>
+    </svg>
+    <div><p class="kicker">Christmas Price Party</p><h1>Screen rankings</h1></div>
+  </div>
+  <div id="summary" class="row" role="status"></div>
+</header>
+<div class="row spread">
+  <details>
+    <summary style="cursor:pointer">Scoring guide</summary>
+    <p>Each screen starts at 100. Local browser checks deduct up to 40 points for layout issues, 20 for small text, 15 for undersized or unnamed controls, 15 for hiding the main task below the fold and 10 for lengthy copy.</p>
+    <p>Word counts cover the whole page, including team names and scores. Use the rankings to guide a visual review.</p>
+  </details>
+  <!--PLAYTEST-->
+</div>
+<main>
+  <div class="toolbar row spread">
+    <div class="tabs" id="surfaces" role="group" aria-label="Filter by surface"></div>
+    <label>Sort by <select id="sort"><option value="low">Needs attention</option><option value="high">Best first</option></select></label>
+  </div>
+  <ol id="gallery" aria-label="Ranked screenshots"></ol>
+</main>
+<dialog id="viewer" aria-labelledby="name">
+  <div class="row spread">
+    <div><p class="kicker" id="meta"></p><h2 id="name"></h2></div>
+    <div class="row">
+      <button type="button" id="prev" aria-label="Previous screen">←</button>
+      <span id="position" role="status"></span>
+      <button type="button" id="next" aria-label="Next screen">→</button>
+      <button type="button" id="close" autofocus>Close</button>
+    </div>
+  </div>
+  <div class="toolbar row spread">
+    <div id="modes" class="tabs" role="group" aria-label="Screenshot comparison"></div>
+    <p id="words"></p>
+  </div>
+  <div id="shots"></div>
+  <h2 id="result"></h2>
+  <ul id="findings"></ul>
+</dialog>
+<script>
+  const screens = /*REPORT*/[];
+  const $ = id => document.getElementById(id);
+  function el(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text !== undefined) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+  const titleCase = s => s === 'display' ? 'TV' : s.charAt(0).toUpperCase() + s.slice(1);
+  const meta = s => '#' + s.rank + ' · ' + titleCase(s.surface) + ' · ' + s.width + ' × ' + s.height;
+  const saved = s => (s.beforeWords ?? s.words) - s.words;
+  const change = n => Math.abs(n) + (Math.abs(n) === 1 ? ' word' : ' words') + (n < 0 ? ' added' : ' saved');
+  const words = s => s.beforeWords === undefined ? s.words + ' words' : s.beforeWords + ' → ' + s.words + ' · ' + change(saved(s));
+  const path = (s, before) => (before ? 'before/' : '') + encodeURIComponent(s.id) + '.png';
+  const viewer = $('viewer');
+  let visible = [], index = 0, surface = 'all', mode = 'After';
+
+  function tabs(group, values, selected, action) {
+    group.replaceChildren();
+    for (const value of values) {
+      const button = el('button', titleCase(value));
+      button.setAttribute('aria-pressed', value === selected);
+      button.onclick = () => {
+        for (const other of group.children) other.setAttribute('aria-pressed', other === button);
+        action(value);
+      };
+      group.append(button);
+    }
+  }
+
+  function render() {
+    visible = screens.filter(s => surface === 'all' || s.surface === surface);
+    const order = $('sort').value === 'low' ? 1 : -1;
+    visible.sort((a, b) => order * (a.score - b.score) || a.rank - b.rank);
+    const summary = $('summary');
+    summary.replaceChildren();
+    function metric(value, label) {
+      const p = el('p');
+      p.append(el('strong', value), label);
+      summary.append(p);
+    }
+    metric(visible.length, visible.length === 1 ? 'Screen' : 'Screens');
+    if (visible.length) metric((visible.reduce((n, s) => n + s.score, 0) / visible.length).toFixed(1), 'Avg. score');
+    if (visible.some(s => s.beforeWords !== undefined)) {
+      const total = visible.reduce((n, s) => n + saved(s), 0);
+      metric(Math.abs(total), total < 0 ? 'Words added' : 'Words saved');
+    }
+    $('gallery').replaceChildren(...visible.map((s, i) => {
+      const item = el('li'), button = el('button', undefined, 'card');
+      const img = el('img'), info = el('span', undefined, 'info');
+      img.loading = 'lazy';
+      img.alt = '';
+      img.src = path(s);
+      const score = el('strong', s.score, 'score');
+      score.append(el('small', '/100'));
+      const categories = [...new Set(s.findings.map(f => f.category))];
+      info.append(el('span', meta(s), 'kicker'), el('span', s.title, 'title'), score, el('small', words(s)),
+        categories.length ? el('small', categories.join(' · '), 'deduction') : el('small', 'No deductions'));
+      button.append(img, info);
+      button.setAttribute('aria-haspopup', 'dialog');
+      button.onclick = () => { inspect(i); viewer.showModal(); viewer.scrollTop = 0; };
+      item.append(button);
+      return item;
+    }));
+  }
+
+  function showShots(selected) {
+    const s = visible[index];
+    $('shots').classList.toggle('portrait', s.height > s.width);
+    $('shots').replaceChildren(...(selected === 'Compare' ? ['Before', 'After'] : [selected]).map(label => {
+      const a = el('a', label + ' ↗'), img = el('img');
+      a.href = img.src = path(s, label === 'Before');
+      a.target = '_blank';
+      a.rel = 'noopener';
+      img.alt = s.state + ' at full size';
+      a.append(img);
+      return a;
+    }));
+  }
+
+  function inspect(i) {
+    if (!visible[i]) return;
+    index = i;
+    const s = visible[i], hasBefore = s.beforeWords !== undefined;
+    $('name').textContent = s.title;
+    $('meta').textContent = meta(s);
+    $('position').textContent = (i + 1) + ' / ' + visible.length;
+    $('prev').disabled = i === 0;
+    $('next').disabled = i === visible.length - 1;
+    $('words').textContent = words(s);
+    $('modes').style.display = hasBefore ? '' : 'none';
+    tabs($('modes'), ['Before', 'After', 'Compare'], mode, value => { mode = value; showShots(mode); });
+    showShots(hasBefore ? mode : 'Screenshot');
+    $('result').textContent = (hasBefore ? 'After' : 'Score') + ' · ' + s.score + '/100' + (s.findings.length ? '' : ' · No deductions');
+    $('findings').replaceChildren(...s.findings.map(f => {
+      const li = el('li');
+      li.append(el('b', '−' + f.points + '  ' + f.category, 'deduction'), el('span', f.detail));
+      return li;
+    }));
+    viewer.scrollTop = 0;
+  }
+  tabs($('surfaces'), ['all', ...new Set(screens.map(s => s.surface))], surface, value => { surface = value; render(); });
+  $('sort').onchange = render;
+  $('prev').onclick = () => inspect(index - 1);
+  $('next').onclick = () => inspect(index + 1);
+  $('close').onclick = () => viewer.close();
+  viewer.onkeydown = event => {
+    if (event.key === 'ArrowLeft') inspect(index - 1);
+    if (event.key === 'ArrowRight') inspect(index + 1);
+  };
+  render();
+</script>
+</body>
+</html>

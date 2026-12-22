@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+<title id="title">Kitchen Appliances category illustration</title>
+<desc id="desc">Original festive fallback artwork. This is a category symbol, not a photograph of the product.</desc>
+<rect width="1280" height="800" rx="40" fill="#102E24"/>
+<rect x="22" y="22" width="1236" height="756" rx="30" fill="none" stroke="#D4AF37" stroke-width="8"/>
+<ellipse cx="640" cy="375" rx="410" ry="310" fill="#FFF6E5"/>
+<g fill="#FFF6E5"><circle cx="125" cy="155" r="9"/><circle cx="1120" cy="240" r="11"/><circle cx="175" cy="540" r="10"/><circle cx="1095" cy="565" r="8"/></g>
+<path d="M465 260q0-80 80-80h180q75 0 75 75v40H465Z" fill="#B8202E"/><path d="M710 295h90v255H675V420h35Z" fill="#B8202E"/><path d="M430 390h270q-10 160-135 160T430 390Z" fill="#D4AF37"/><rect x="425" y="550" width="420" height="55" rx="25" fill="#B8202E"/><path d="M565 295v140m-35-20 35 55 35-55" stroke="#151515" stroke-width="17" fill="none"/><circle cx="745" cy="252" r="22" fill="#FFF6E5"/>
+<text x="640" y="740" fill="#FFF6E5" font-family="Arial, sans-serif" font-size="48" font-weight="700" text-anchor="middle">KITCHEN APPLIANCES</text>
+</svg>

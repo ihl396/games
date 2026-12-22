@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+<title id="title">Personal Care category illustration</title>
+<desc id="desc">Original festive fallback artwork. This is a category symbol, not a photograph of the product.</desc>
+<rect width="1280" height="800" rx="40" fill="#102E24"/>
+<rect x="22" y="22" width="1236" height="756" rx="30" fill="none" stroke="#D4AF37" stroke-width="8"/>
+<ellipse cx="640" cy="375" rx="410" ry="310" fill="#FFF6E5"/>
+<g fill="#FFF6E5"><circle cx="125" cy="155" r="9"/><circle cx="1120" cy="240" r="11"/><circle cx="175" cy="540" r="10"/><circle cx="1095" cy="565" r="8"/></g>
+<rect x="560" y="320" width="100" height="300" rx="48" fill="#B8202E"/><path d="M590 320V170h55v150" fill="#D4AF37"/><rect x="550" y="125" width="135" height="100" rx="30" fill="#FFF6E5" stroke="#151515" stroke-width="12"/><path d="M570 145v55m30-55v55m30-55v55m30-55v55" stroke="#102E24" stroke-width="10"/><circle cx="610" cy="420" r="22" fill="#D4AF37"/><path d="M765 265v90m-45-45h90" stroke="#D4AF37" stroke-width="16"/>
+<text x="640" y="740" fill="#FFF6E5" font-family="Arial, sans-serif" font-size="48" font-weight="700" text-anchor="middle">PERSONAL CARE</text>
+</svg>

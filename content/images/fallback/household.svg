@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+<title id="title">Household category illustration</title>
+<desc id="desc">Original festive fallback artwork. This is a category symbol, not a photograph of the product.</desc>
+<rect width="1280" height="800" rx="40" fill="#102E24"/>
+<rect x="22" y="22" width="1236" height="756" rx="30" fill="none" stroke="#D4AF37" stroke-width="8"/>
+<ellipse cx="640" cy="375" rx="410" ry="310" fill="#FFF6E5"/>
+<g fill="#FFF6E5"><circle cx="125" cy="155" r="9"/><circle cx="1120" cy="240" r="11"/><circle cx="175" cy="540" r="10"/><circle cx="1095" cy="565" r="8"/></g>
+<path d="M480 230h230v330H450V280q0-50 30-50Z" fill="#B8202E"/><rect x="490" y="170" width="150" height="65" rx="15" fill="#D4AF37"/><path d="M710 285h90v160h-90" fill="none" stroke="#FFF6E5" stroke-width="28"/><path d="m580 330 22 58 58 22-58 22-22 58-22-58-58-22 58-22Z" fill="#FFF6E5"/>
+<text x="640" y="740" fill="#FFF6E5" font-family="Arial, sans-serif" font-size="48" font-weight="700" text-anchor="middle">HOUSEHOLD</text>
+</svg>

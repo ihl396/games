@@ -1,0 +1,86 @@
+.player-viewport { position: fixed; inset-inline: 0; top: var(--phone-top, 0); height: var(--phone-height, 100dvh); overflow: hidden; }
+.player-screen { box-sizing: border-box; height: 100%; min-height: 0; display: flex; flex-direction: column; width: 100%; max-width: 560px; margin-inline: auto; padding-top: env(safe-area-inset-top); padding-inline: env(safe-area-inset-left) env(safe-area-inset-right); --show-radius: 16px; }
+.player-header { flex: 0 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; font-size: 13px; color: var(--show-gold); border-bottom: 1px solid #426353; }
+.player-header > :last-child { white-space: nowrap; font-weight: 700; letter-spacing: .06em; }
+.player-connection { flex: none; overflow-y: auto; max-height: 34%; font-size: 14px; }
+.player-feedback { flex: none; overflow-y: auto; max-height: 25%; padding: 8px 16px; font-size: 14px; }
+.player-feedback p { margin: 0; }
+.player-content { flex: 1 1 0; min-height: 0; width: 100%; max-width: none; margin: 0; padding: 12px 16px; overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 16px; overflow-wrap: anywhere; scroll-padding-block: 16px max(24px, env(safe-area-inset-bottom)); }
+.player-content > * { flex-shrink: 0; }
+.player-content::after { content: ''; flex: 0 0 env(safe-area-inset-bottom); }
+.player-stack { display: grid; gap: 12px; min-width: 0; }
+.player-stack p, .player-content p, .player-stack > .show-title { margin: 0; }
+.player-roster { display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; }
+.player-details > summary { cursor: pointer; display: flex; align-items: center; gap: 8px; min-height: 48px; list-style: none; }
+.player-details > summary::-webkit-details-marker { display: none; }
+.player-details > summary > svg { flex: none; }
+.player-details[open] > summary > svg { transform: rotate(180deg); }
+.player-team { padding-bottom: 6px; border-bottom: 1px solid #426353; }
+.player-team .player-roster { margin-block: 8px 12px; }
+.player-team .player-details[open] { padding-bottom: 8px; }
+.player-team-choice { display: grid; align-items: center; grid-template-columns: minmax(0, 1fr) auto; gap: 10px; padding: 12px; }
+.player-team-choice .player-roster { grid-column: 1 / -1; }
+.player-team-choice .show-hint { display: flex; align-items: center; gap: 5px; }
+.player-role { display: flex; align-items: center; gap: 5px; margin-left: auto; color: #efcf6d; font-size: 14px; }
+.player-default-names { display: grid; gap: 8px; max-height: 220px; overflow-y: auto; padding: 4px; }
+.player-round, .player-suggestions > div { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.player-round > span, .player-suggestions h2, .player-suggestions span.show-hint { display: flex; align-items: center; gap: 6px; }
+.player-round > span { flex-shrink: 0; font-size: 13px; }
+.player-round svg, .player-suggestions h2 svg { color: #efcf6d; }
+.player-product { display: grid; grid-template-columns: min(33%, 128px) minmax(0, 1fr); align-items: center; overflow: hidden; background: #173c2e; border: 1px solid #426353; border-radius: 14px; }
+.player-product .show-product-image { height: 100%; aspect-ratio: auto; min-height: 108px; grid-template-rows: minmax(0, 1fr); padding: 6px; }
+.player-product .show-product-image > * { max-height: 146px; }
+.player-product > div:nth-child(2) { padding: 12px; }
+.player-product h3 { margin: 0 0 4px; font-size: 17px; font-weight: 600; line-height: 1.3; }
+.player-product h3 span { color: #efcf6d; }
+.player-product .player-details { grid-column: 1 / -1; border-top: 1px solid #426353; padding-inline: 12px; font-size: 14px; }
+.player-product .player-details summary { color: #efcf6d; font-weight: 600; justify-content: space-between; }
+.player-product .player-details[open] { padding-bottom: 14px; }
+.player-product .player-details ul { list-style: disc; padding-inline-start: 18px; }
+.player-suggestions h2 { font-size: 16px; font-weight: 600; }
+.player-suggestions > p { margin-top: 8px; }
+.player-locks { margin: 0; padding: 0; list-style: none; }
+.player-locks li { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-block: 6px; border-bottom: 1px solid #426353; font-size: 14px; }
+.player-locks li > svg { flex: none; color: #b6c6bc; }
+.player-locks li > svg[aria-label='Locked'] { color: #efcf6d; }
+.player-question-summary { flex: none; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 12px; row-gap: 10px; padding: 12px 16px max(12px, env(safe-area-inset-bottom)); border-top: 1px solid #426353; font-size: 14px; line-height: 1.35; overflow-wrap: anywhere; }
+.player-screen:has(.player-dock) .player-question-summary { padding-bottom: 0; }
+.player-question-summary .show-countdown { grid-column: 1 / -1; }
+.player-question-summary .show-countdown-track { height: 6px; border: none; }
+.player-question-summary p { margin: 2px 0 0; color: #dfdecc; }
+.player-question-summary .player-comparison { font-size: 18px; font-weight: 700; color: #efcf6d; }
+.player-clock { display: flex; align-items: center; gap: 4px; font-family: 'Bebas Neue', sans-serif; font-size: 28px; font-variant-numeric: tabular-nums; color: #efcf6d; }
+.player-question-summary[data-urgent='true'] .player-clock { color: #ffb1b8; }
+.player-question-summary[data-urgent='true'] .show-countdown-track span { background: #ff8b92; }
+.player-dock { flex: none; padding: 10px 16px max(14px, env(safe-area-inset-bottom)); }
+.player-bid-form { display: grid; gap: 10px; }
+.player-bid-form:has(input) { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+.player-bid-form input { font-variant-numeric: tabular-nums; padding-inline: 12px; }
+.player-bid-form .show-field label { font-size: 14px; }
+.player-choice-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.player-lock-footer { text-align: center; color: #9ae6bc; font-size: 20px; overflow-wrap: anywhere; }
+.player-answer-list, .player-standings { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 4px; }
+.player-answer-list > li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; padding-block: 8px; border-bottom: 1px solid #426353; }
+.player-answer-list > li > p { flex-basis: 100%; font-size: 14px; }
+.player-standings > li { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto; align-items: center; gap: 8px; padding: 8px; border: 2px solid transparent; border-radius: 12px; font-size: 14px; }
+.player-standings .player-own-standing { border-color: var(--show-gold); }
+.player-standings .show-score { font-size: 24px; }
+.player-standings .show-score small { font-size: 13px; }
+.player-rank { font-family: 'Bebas Neue', sans-serif; font-size: 24px; color: var(--show-gold); }
+.player-result, .player-wrap > div { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.player-result .show-title { margin: 0; }
+.player-result .show-score { font-size: 32px; }
+.player-wrap > div > strong, .player-prize { display: flex; align-items: center; gap: 8px; }
+.player-prize svg, .player-wrap svg { flex: none; color: #efcf6d; }
+.player-item-price, .player-prize { font-weight: 600; color: #efcf6d; }
+.player-screen .show-price-label { font-size: max(13px, .65em); }
+.player-screen .show-chip-label { font-size: max(13px, .75em); }
+.player-screen .show-eyebrow { font-size: max(13px, .8em); }
+.player-screen .show-input { font-size: max(16px, 1em); }
+@media (min-width: 375px) {
+  .player-screen .show-hint, .player-header, .player-round > span, .player-screen .show-eyebrow,
+  .player-screen .show-chip-label, .player-screen .show-price-label, .player-screen .show-score small { font-size: 14px; }
+}
+@media (max-height: 450px) { .player-header { padding-block: 4px; } .player-dock { padding-top: 8px; } .player-bid-form { gap: 8px; } }
+.player-screen:has(.player-dock input:focus) .player-header, .player-viewport[data-compact='true'] .player-header { display: none; }
+.player-viewport[data-compact='true'] .player-question-summary { max-height: 35%; overflow-y: auto; }

@@ -1,0 +1,11 @@
+.join-page { min-height: 100svh; padding: max(20px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
+.join-main { width: 100%; max-width: 430px; margin: 0 auto; padding: 0; display: grid; gap: 24px; }
+.join-form { display: grid; gap: 20px; }
+.join-message { display: grid; gap: 8px; }
+.join-message p { margin: 0; }
+.join-page .show-hint, .join-page .show-eyebrow { font-size: 14px; }
+.join-page .show-input { font-size: max(16px, 1em); }
+@media (min-height: 700px) { .join-main { padding-top: 8svh; } }
+.join-page .show-marquee { text-align: center; }
+.join-page .show-title { font-size: clamp(2.3rem, 11vw, 3rem); margin: 8px 0; }
+.join-page .show-input { text-transform: uppercase; letter-spacing: .18em; font-weight: 600; font-size: 1.5rem; text-align: center; }

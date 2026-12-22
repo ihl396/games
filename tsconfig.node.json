@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "types": ["node"] },
+  "include": ["*.config.ts", "*.config.js", "scripts", "e2e"]
+}

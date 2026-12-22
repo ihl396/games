@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+<title id="title">Grocery category illustration</title>
+<desc id="desc">Original festive fallback artwork. This is a category symbol, not a photograph of the product.</desc>
+<rect width="1280" height="800" rx="40" fill="#102E24"/>
+<rect x="22" y="22" width="1236" height="756" rx="30" fill="none" stroke="#D4AF37" stroke-width="8"/>
+<ellipse cx="640" cy="375" rx="410" ry="310" fill="#FFF6E5"/>
+<g fill="#FFF6E5"><circle cx="125" cy="155" r="9"/><circle cx="1120" cy="240" r="11"/><circle cx="175" cy="540" r="10"/><circle cx="1095" cy="565" r="8"/></g>
+<path d="M440 325h400l-35 270H475Z" fill="#B8202E"/><path d="M515 330v-70a125 125 0 0 1 250 0v70" fill="none" stroke="#D4AF37" stroke-width="22"/><path d="m510 300 15-130q10-55 65-50 50 10 40 65l-15 130" fill="#D4AF37"/><path d="m535 195 55 25m-60 30 55 25" stroke="#102E24" stroke-width="12"/><circle cx="715" cy="275" r="75" fill="#FFF6E5"/><path d="M715 200q25-70 80-30-25 50-80 30" fill="#102E24"/><path d="m590 430 40 40 70-85" fill="none" stroke="#FFF6E5" stroke-width="22"/>
+<text x="640" y="740" fill="#FFF6E5" font-family="Arial, sans-serif" font-size="48" font-weight="700" text-anchor="middle">GROCERY</text>
+</svg>

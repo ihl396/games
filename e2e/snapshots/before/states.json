@@ -1,0 +1,135 @@
+{
+  "host-bid": {
+    "surface": "host",
+    "state": "single \u00b7 bidding",
+    "width": 1440,
+    "height": 900,
+    "words": 182
+  },
+  "host-lobby": {
+    "surface": "host",
+    "state": "Lobby pre-flight ready to start",
+    "width": 1440,
+    "height": 900,
+    "words": 198
+  },
+  "host-signin": {
+    "surface": "host",
+    "state": "Signed out",
+    "width": 1440,
+    "height": 900,
+    "words": 40
+  },
+  "join": {
+    "surface": "join",
+    "state": "Enter room code",
+    "width": 390,
+    "height": 844,
+    "words": 45
+  },
+  "phone-bid": {
+    "surface": "player",
+    "state": "single / bidding / captain / before lock",
+    "width": 390,
+    "height": 844,
+    "words": 119
+  },
+  "phone-cart": {
+    "surface": "player",
+    "state": "cart / price_reveal / captain",
+    "width": 390,
+    "height": 844,
+    "words": 142
+  },
+  "phone-lobby": {
+    "surface": "player",
+    "state": "Lobby / captain",
+    "width": 390,
+    "height": 844,
+    "words": 39
+  },
+  "phone-locked": {
+    "surface": "player",
+    "state": "single / bidding / captain / locked",
+    "width": 390,
+    "height": 844,
+    "words": 128
+  },
+  "phone-reconnect": {
+    "surface": "player",
+    "state": "Reconnecting / retained screen",
+    "width": 390,
+    "height": 844,
+    "words": 128
+  },
+  "phone-teams": {
+    "surface": "player",
+    "state": "Choose a team / some full",
+    "width": 390,
+    "height": 844,
+    "words": 115
+  },
+  "settings-mobile": {
+    "surface": "host",
+    "state": "Settings",
+    "width": 390,
+    "height": 844,
+    "words": 196
+  },
+  "settings": {
+    "surface": "host",
+    "state": "Settings",
+    "width": 1440,
+    "height": 900,
+    "words": 196
+  },
+  "tv-bid": {
+    "surface": "display",
+    "state": "single / bidding",
+    "width": 1600,
+    "height": 900,
+    "words": 104
+  },
+  "tv-cart": {
+    "surface": "display",
+    "state": "cart / price_reveal",
+    "width": 1600,
+    "height": 900,
+    "words": 87
+  },
+  "tv-lobby": {
+    "surface": "display",
+    "state": "sound / needs a tap",
+    "width": 1600,
+    "height": 900,
+    "words": 128
+  },
+  "tv-results": {
+    "surface": "display",
+    "state": "single / results",
+    "width": 1600,
+    "height": 900,
+    "words": 107
+  },
+  "tv-winner": {
+    "surface": "display",
+    "state": "final / first",
+    "width": 1600,
+    "height": 900,
+    "words": 88
+  },
+  "questions": {
+    "surface": "host",
+    "state": "Question editor with bank and Costco Same-Day re-checks",
+    "width": 1440,
+    "words": 2012,
+    "height": 900
+  },
+  "questions-mobile": {
+    "surface": "host",
+    "state": "Question editor with bank and Costco Same-Day re-checks",
+    "width": 390,
+    "words": 2012,
+    "height": 844
+  }
+}

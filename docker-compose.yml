@@ -1,0 +1,22 @@
+services:
+  party:
+    build: .
+    init: true
+    env_file: .env
+    environment:
+      # Docker Desktop sees its VM interfaces, not the Mac's Wi-Fi address.
+      PUBLIC_URL: ${PUBLIC_URL:?Set PUBLIC_URL in .env to http://<laptop-LAN-IP>:3000 (use the published PORT); containers cannot detect your laptop LAN address}
+      HOST_PASSWORD: ${HOST_PASSWORD:-}
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: "3000"
+      DATA_DIR: /app/data
+    ports:
+      - "${PORT:-3000}:3000"
+    volumes:
+      - party-data:/app/data
+    restart: unless-stopped
+    stop_grace_period: 15s
+
+volumes:
+  party-data:
