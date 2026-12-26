@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { centsSchema } from './money';
 
-export const PRODUCT_CATEGORIES = ['household', 'grocery', 'christmas_decor', 'kitchen_appliance', 'electronics', 'luxury_home', 'novelty', 'surprisingly_expensive', 'pet', 'personal_care', 'party_supplies'] as const;
+export const PRODUCT_CATEGORIES = ['household', 'grocery', 'christmas_decor', 'kitchen_appliance', 'electronics', 'luxury_home', 'novelty', 'surprisingly_expensive', 'pet', 'personal_care', 'party_supplies', 'cars', 'golf', 'clothing'] as const;
 export const productCategorySchema = z.enum(PRODUCT_CATEGORIES);
 export type ProductCategory = z.infer<typeof productCategorySchema>;
 export const slugSchema = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, 'Expected a kebab-case slug');
@@ -35,7 +35,7 @@ export const questionBankSchema = z.object({
   lineup: z.object({
     rounds: z.tuple([
       z.object({ id: z.literal('round1'), type: z.literal('single'), questionIds: z.array(slugSchema).length(5) }).strict(),
-      z.object({ id: z.literal('round2'), type: z.literal('cart'), questionIds: z.array(slugSchema).length(3) }).strict(),
+      z.object({ id: z.literal('round2'), type: z.literal('cart'), questionIds: z.array(slugSchema).length(5) }).strict(),
       z.object({ id: z.literal('round3'), type: z.literal('higher_lower'), questionIds: z.array(slugSchema).length(6) }).strict(),
       z.object({ id: z.literal('round4'), type: z.literal('showcase'), questionIds: z.array(slugSchema).length(1) }).strict(),
     ]),

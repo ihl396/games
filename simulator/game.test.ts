@@ -54,7 +54,7 @@ describe('real protocol simulated games', () => {
     expect(first.room.players).toHaveLength(22);
     expect(first.room.teams.map(team => team.memberIds.length)).toEqual([4, 4, 4, 4, 3, 3]);
     const official = first.room.history.filter(history => history.question.type !== 'tiebreaker');
-    expect(official).toHaveLength(15);
+    expect(official).toHaveLength(17);
     expect(official.every(history => history.results?.length === 6)).toBe(true);
     expect(new Set(official.map(history => history.question.type))).toEqual(new Set(['single', 'cart', 'higher_lower', 'showcase']));
     const outcomes: Record<string, number> = {};
@@ -67,7 +67,7 @@ describe('real protocol simulated games', () => {
     expect(snapshots).toBeGreaterThan(1000); expect(leaks).toEqual([]);
     expect(decisions(games[1]!)).toEqual(decisions(first));
     const scoredIds = new Set(first.scoreLedger.filter(event => !event.void && event.questionId).map(event => event.questionId));
-    expect(scoredIds.size).toBe(15);
+    expect(scoredIds.size).toBe(17);
   }, 90_000);
 
   it.concurrent('reconnects stored player tokens after a server restart and stops when the host removes external bots', async ({ expect, onTestFinished }) => {

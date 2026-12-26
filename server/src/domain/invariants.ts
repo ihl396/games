@@ -39,6 +39,9 @@ function checkQuestion(question: ResolvedQuestion): void {
     requireInvariant(question.proposedPriceCents !== question.product.priceCents, `${question.id} proposed price equals actual price`);
   }
 }
+export function savedCartSlots(state: RoomState): 3 | 5 {
+  return state.cartSlots ?? (state.lineup.rounds[1].questions.length <= 3 ? 3 : ROUNDS[1].count);
+}
 /** Pure diagnostic checker. It validates structure/accounting, never computes awards or transitions. */
 export function assertRoomStateInvariants(state: RoomState): void {
   jsonOnly(state);
@@ -102,7 +105,10 @@ export function assertRoomStateInvariants(state: RoomState): void {
   const lineupQuestions: ResolvedQuestion[] = [];
   state.lineup.rounds.forEach((round, index) => {
     requireInvariant(round.id === ROUNDS[index]?.id && round.type === ROUNDS[index]?.type, `round ${index} identity/type is invalid`);
-    if (state.phase === 'lobby') requireInvariant(round.questions.length === ROUNDS[index]?.count, `lobby round ${round.id} has wrong question count`);
+    if (state.phase === 'lobby') {
+      const count = round.type === 'cart' ? savedCartSlots(state) : ROUNDS[index]!.count;
+      requireInvariant(round.questions.length === count, `lobby round ${round.id} has wrong question count`);
+    }
     for (const question of round.questions) requireInvariant(question.type === round.type, `question ${question.id} does not match round ${round.id}`);
     lineupQuestions.push(...round.questions);
   });

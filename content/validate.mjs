@@ -6,7 +6,7 @@ import path from 'node:path';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const errors = [];
-const categories = ['household', 'grocery', 'christmas_decor', 'kitchen_appliance', 'electronics', 'luxury_home', 'novelty', 'surprisingly_expensive', 'pet', 'personal_care', 'party_supplies'];
+const categories = ['household', 'grocery', 'christmas_decor', 'kitchen_appliance', 'electronics', 'luxury_home', 'novelty', 'surprisingly_expensive', 'pet', 'personal_care', 'party_supplies', 'cars', 'golf', 'clothing'];
 const types = ['single', 'cart', 'higher_lower', 'showcase', 'tiebreaker'];
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const fail = (where, message) => errors.push(`${where}: ${message}`);
@@ -81,7 +81,7 @@ if (fields(bank, ['schemaVersion', 'generatedOn', 'products', 'questions', 'line
   productRows = array(bank.products, 'bank.products');
   questionRows = array(bank.questions, 'bank.questions');
 }
-if (productRows.length < 66) fail('bank.products', `need at least 66 products; found ${productRows.length}`);
+if (productRows.length < 100) fail('bank.products', `need at least 100 products; found ${productRows.length}`);
 const productFields = ['id', 'name', 'brand', 'model', 'description', 'packageSize', 'specs', 'priceCents', 'retailer', 'sourceUrl', 'verifiedOn', 'membershipPricing', 'priceNote', 'needsRecheck', 'image', 'imageCredit', 'category', 'difficulty'];
 for (const [index, product] of productRows.entries()) {
   const at = `products[${index}]`;
@@ -219,7 +219,7 @@ if (fields(bank?.lineup, ['rounds', 'backups', 'tiebreakers'], 'lineup')) {
   const rounds = array(bank.lineup.rounds, 'lineup.rounds');
   if (rounds.length !== 4) fail('lineup.rounds', 'must contain exactly four rounds');
   const official = { higher: 0, lower: 0 };
-  const expected = [['round1', 'single', 5], ['round2', 'cart', 3], ['round3', 'higher_lower', 6], ['round4', 'showcase', 1]];
+  const expected = [['round1', 'single', 5], ['round2', 'cart', 5], ['round3', 'higher_lower', 6], ['round4', 'showcase', 1]];
   rounds.forEach((round, index) => {
     const at = `lineup.rounds[${index}]`;
     if (!fields(round, ['id', 'type', 'questionIds'], at)) return;

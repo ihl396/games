@@ -21,7 +21,7 @@ export function dependencies(): ViewsDependencies {
     awards: {
       computeAwards: (): Award[] => [{ key: 'pricing_psychic', title: 'Pricing Psychic', teamIds: ['team-1'], value: 7, metric: 'count' }],
       computeGameStats: (): GameStats => ({
-        questionsPlayed: 15, bidsPlaced: 75, exactBids: 9, overbids: 9,
+        questionsPlayed: 17, bidsPlaced: 85, exactBids: 11, overbids: 11,
         closestBids: [{ teamId: 'team-1', questionId: 'test-question-single-1', productName: 'Test Widget single-1', amountCents: 0 }],
         biggestOverbids: [{ teamId: 'team-5', questionId: 'test-question-single-1', productName: 'Test Widget single-1', amountCents: 100 }],
         higherLower: { correct: 18, submitted: 30, possible: 36, accuracy: 0.6 },

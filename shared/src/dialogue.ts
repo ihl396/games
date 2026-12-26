@@ -1,3 +1,4 @@
+import type { BidValue } from './commands';
 import type { QuestionType } from './content';
 import type { DisplayView, PublicQuestion } from './views';
 
@@ -26,7 +27,7 @@ function money(cents: number): string {
   ].filter(Boolean).join(' and ');
 }
 
-function spokenTeam(name: string): string {
+function spokenTeam(name: string, expandDigits = true): string {
   return name.normalize('NFKC')
     .replace(/[&+]/g, ' and ')
     .replace(/\p{Variation_Selector}/gu, '')
@@ -34,6 +35,7 @@ function spokenTeam(name: string): string {
     .replace(/(\p{Ll})(?=\p{Lu})/gu, '$1 ')
     .replace(/(\p{Lu})(?=\p{Lu}\p{Ll})/gu, '$1 ')
     .replace(/\d+/g, digits => {
+      if (!expandDigits) return ' ' + digits + ' ';
       const number = digits.length > 3 || digits.startsWith('0')
         ? [...digits].map(d => words(Number(d))).join(' ') : words(Number(digits));
       return ' ' + number + ' ';
@@ -45,6 +47,8 @@ function spokenTeam(name: string): string {
 
 function productName(title: string): string {
   const name = title.split(/\s+[–—]\s+/, 1)[0]!
+    .replace(/\bMazda3 Sedan 2\.5 S\b/g, 'Mazda three sedan, two point five S')
+    .replace(/\bMX-5\b/g, 'M X five').replace(/\bCX-90 3\.3\b/g, 'C X ninety, three point three')
     .replace(/\b(?:[A-Z]{1,4}\d+[A-Z\d]*(?:-Series)?|\d{2,}|HE|SmartBlend)\b/g, '')
     .replace(/\bLe Creuset\b/gi, 'Luh Kroo Zay').replace(/\bsimplehuman\b/gi, 'Simple Human')
     .replace(/\bKitchenAid\b/gi, 'Kitchen Aid').replace(/\bYETI\b/g, 'Yeti')
@@ -79,53 +83,99 @@ export function priceLine(type: QuestionType, cents: number, direction: 'higher'
 }
 
 const teamList = new Intl.ListFormat('en-US');
-function namesForSpeech(names: string[]): string {
-  return teamList.format(names.map(spokenTeam));
+function namesForSpeech(names: string[], compact = false): string {
+  const spoken = teamList.format(names.map(name => spokenTeam(name)));
+  // Leave room for the bid in a long tie. Let the voice read digits directly.
+  return compact && spoken.length > 200 ? teamList.format(names.map(name => spokenTeam(name, false))) : spoken;
 }
 
-export function winnerLine(names: string[], type: QuestionType): string {
+/** Each optional bid belongs to the name at the same index. */
+export function winnerLine(names: string[], type: QuestionType, bids?: readonly (BidValue | undefined)[]): string {
   if (!names.length) return type === 'higher_lower' ? 'Nobody got that one!' : 'No winning bid this time.';
-  const winners = namesForSpeech(names);
-  if (type === 'higher_lower') return `You got it, ${winners}!`;
-  if (type === 'tiebreaker') return names.length > 1 ? `Still tied! ${winners}!` : `The tiebreaker goes to ${winners}!`;
-  if (names.length > 1) return `It's a tie! ${winners}!`;
+  const winners = namesForSpeech(names, !!bids);
+  if (type === 'higher_lower') {
+    const answer = bids?.find(bid => bid?.kind === 'choice');
+    return answer ? `${winners} picked ${answer.choice} and nailed it!` : `You got it, ${winners}!`;
+  }
+  const amounts = bids?.map(bid => bid?.kind === 'price' ? bid.amountCents : undefined);
+  const first = amounts?.[0];
+  if (names.length > 1) {
+    const intro = type === 'tiebreaker' ? 'Still tied!' : "It's a tie!";
+    if (!amounts || amounts.every(amount => amount === undefined)) return `${intro} ${winners}!`;
+    if (first !== undefined && amounts.length === names.length && amounts.every(amount => amount === first)) {
+      return `${intro} ${winners} each bid ${money(first)}!`;
+    }
+
+    // A tiebreak can have equally close bids on opposite sides of the price.
+    const groups = new Map<number, string[]>();
+    let missing = false;
+    names.forEach((name, i) => {
+      const cents = amounts[i];
+      if (cents !== undefined) groups.set(cents, [...(groups.get(cents) ?? []), name]);
+      else missing = true;
+    });
+    const calls = Array.from(groups, ([cents, group]) => `${namesForSpeech(group, true)} bid ${money(cents)}!`);
+    return [intro, ...(missing ? [`${winners}!`] : []), ...calls].join(' ');
+  }
+  if (first !== undefined) {
+    const prize = type === 'tiebreaker' ? ' the tiebreaker' : type === 'showcase' ? ' the showcase' : '';
+    return `${winners} won${prize} with a bid of ${money(first)}!`;
+  }
+  if (type === 'tiebreaker') return `The tiebreaker goes to ${winners}!`;
   if (type === 'cart') return `Best bid on the cart, ${winners}!`;
   if (type === 'showcase') return `The showcase goes to ${winners}!`;
   return `This round goes to ${winners}!`;
 }
 
-export function podiumLine(names: string[], place: 1 | 2 | 3): string {
-  const winners = namesForSpeech(names);
+export function podiumLine(names: string[], place: 1 | 2 | 3, points?: number): string {
+  const winners = namesForSpeech(names, points !== undefined);
+  if (place === 1 && points !== undefined) {
+    const total = (points < 0 ? 'minus ' : '') + words(Math.abs(points));
+    return `With ${total} ${Math.abs(points) === 1 ? 'point' : 'points'}, give it up for our champions, ${winners}!`;
+  }
   if (place === 1) return `Give it up for our champions, ${winners}!`;
   return `In ${place === 2 ? 'second' : 'third'} place, ${winners}!`;
 }
 
-/** Speak only what has been revealed on the public display. */
-export function dialogue(view: DisplayView): string | null {
+function resultLine(view: DisplayView, includeDetails: boolean): string | null {
   const teamNames = (entries: { teamId: string }[]) => entries.map(({ teamId }) =>
     view.teams.find(team => team.id === teamId)?.name ?? 'our mystery team');
   if (view.phase === 'final') {
     const step = view.final?.step;
     const place = step === 'first' ? 1 : step === 'second' ? 2 : step === 'third' ? 3 : null;
     if (!place) return null;
-    const names = teamNames(view.leaderboard.filter(entry => entry.rank === place));
-    return names.length ? podiumLine(names, place) : null;
+    const placed = view.leaderboard.filter(entry => entry.rank === place);
+    const points = place === 1 && includeDetails ? placed[0]?.totalPoints : undefined;
+    return placed.length ? podiumLine(teamNames(placed), place, points) : null;
   }
 
   const active = view.activeQuestion;
-  if (view.phase !== 'question' || !active) return null;
-  if (active.stage === 'presenting') return presentLine(active.question, active.presentationStep);
-  if (active.stage === 'price_reveal' && active.revealedPrices.totalRevealed) {
-    return priceLine(active.type, active.revealedPrices.actualTotalCents, active.revealedPrices.higherLowerAnswer);
-  }
-  if (active.stage !== 'results') return null;
+  if (view.phase !== 'question' || active?.stage !== 'results') return null;
+  let winners: { teamId: string }[];
   if (active.type === 'tiebreaker') {
     const result = view.tiebreakResults.find(r => r.questionId === active.id && r.attempt === active.attempt);
     if (!result) return null;
-    return winnerLine(teamNames(result.entries.filter(e => e.rank === 1 && e.differenceCents !== null)), active.type);
+    winners = result.entries.filter(e => e.rank === 1 && e.differenceCents !== null);
+  } else {
+    winners = active.results.filter(r => active.type === 'higher_lower'
+      ? r.outcome === 'correct'
+      : r.rank === 1 && (r.outcome === 'qualifying' || r.outcome === 'exact'));
   }
-  const winners = active.results.filter(r => active.type === 'higher_lower'
-    ? r.outcome === 'correct'
-    : r.rank === 1 && (r.outcome === 'qualifying' || r.outcome === 'exact'));
-  return winnerLine(teamNames(winners), active.type);
+  const bids = includeDetails ? winners.map(({ teamId }) => active.answers.find(a => a.teamId === teamId)?.value) : undefined;
+  return winnerLine(teamNames(winners), active.type, bids);
+}
+
+/** Exact name-only lines available as prerecorded fallbacks when live speech is unavailable. */
+export function recordedResult(view: DisplayView): string | null {
+  return resultLine(view, false);
+}
+
+/** Speak only what has been revealed on the public display. */
+export function dialogue(view: DisplayView): string | null {
+  const active = view.activeQuestion;
+  if (view.phase === 'question' && active?.stage === 'presenting') return presentLine(active.question, active.presentationStep);
+  if (view.phase === 'question' && active?.stage === 'price_reveal' && active.revealedPrices.totalRevealed) {
+    return priceLine(active.type, active.revealedPrices.actualTotalCents, active.revealedPrices.higherLowerAnswer);
+  }
+  return resultLine(view, true);
 }

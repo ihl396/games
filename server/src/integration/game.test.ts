@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import type { DisplayView, ExportJsonResponse } from '../../../shared/src/index';
+import { ROUNDS, type DisplayView, type ExportJsonResponse } from '../../../shared/src/index';
 import { GameHarness, commandId, present, reveal, success, teams } from './harness';
 import { assertWireSecrecy } from './secrecy';
 
@@ -10,7 +10,7 @@ function ledgerTotals(exported: ExportJsonResponse) {
   }
 }
 
-it('plays all 15 questions, rebids, prize-place tiebreakers and finale over HTTP/sockets while scanning every public payload', async () => {
+it('plays every question, rebids, prize-place tiebreakers and finale over HTTP/sockets while scanning every public payload', async () => {
   const game = new GameHarness();
   try {
     await game.start();
@@ -29,11 +29,11 @@ it('plays all 15 questions, rebids, prize-place tiebreakers and finale over HTTP
     expect(game.host.view.phase).toBe('round_intro');
     const roundIds = new Set<string>();
     let questionIndex = 0;
-    for (let roundIndex = 0; roundIndex < 4; roundIndex++) {
+    const questionCount = ROUNDS.reduce((sum, round) => sum + round.count, 0);
+    for (const { count } of ROUNDS) {
       expect(game.host.view.phase).toBe('round_intro');
       roundIds.add(game.host.view.round!.id);
       await game.command({ type: 'round.begin' });
-      const count = [5, 3, 6, 1][roundIndex]!;
       for (let offset = 0; offset < count; offset++, questionIndex++) {
         await present(game);
         const active = game.host.view.activeQuestion!;
@@ -97,11 +97,11 @@ it('plays all 15 questions, rebids, prize-place tiebreakers and finale over HTTP
         for (const route of ['/api/health', '/media/novelty.svg', `/display/${game.roomCode}`, `/play/${game.roomCode}`, '/assets/client.js', '/api/host/bank', `/api/rooms/${game.roomCode}/export.json`, '/content/bank.json', '/bank.json', '/data/game.sqlite']) {
           await game.response('GET', route);
         }
-        if (questionIndex < 14) await game.command({ type: 'game.next' });
+        if (questionIndex + 1 < questionCount) await game.command({ type: 'game.next' });
       }
     }
     expect([...roundIds]).toEqual(['round1', 'round2', 'round3', 'round4']);
-    expect(game.host.view.history).toHaveLength(15);
+    expect(game.host.view.history).toHaveLength(questionCount);
     expect(game.host.view.history[1]!.attempts.map(attempt => attempt.allOver)).toEqual([true, false]);
     expect(game.host.view.history[2]!.attempts.map(attempt => attempt.allOver)).toEqual([true, true]);
     expect(await game.host.host({ type: 'game.next' })).toMatchObject({ ok: false, error: { code: 'INVALID_STATE' } });
@@ -137,7 +137,7 @@ it('plays all 15 questions, rebids, prize-place tiebreakers and finale over HTTP
       await game.command({ type: 'final.next' });
       expect(display.view.final?.step).toBe(step);
     }
-    expect(display.view.final!.stats.questionsPlayed).toBe(15);
+    expect(display.view.final!.stats.questionsPlayed).toBe(questionCount);
     expect(display.view.final!.stats.higherLower).toMatchObject({ correct: 18, submitted: 36, possible: 36, accuracy: 0.5 });
     await game.command({ type: 'game.end' });
     const exported = await game.export();

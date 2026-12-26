@@ -6,25 +6,25 @@ Guess the retail price without going over. Guests send suggestions from their ph
 
 ## Screenshots
 
-Four teams have locked in. With 25 seconds left, the Sleighers’ captain can still review three teammates’ guesses.
+In this demo game, four teams have locked in. With 25 seconds left, the Sleighers’ captain can still review three teammates’ guesses.
 
 <p align="center">
-  <a href="docs/screenshots/tv-bidding.png"><img src="docs/screenshots/tv-bidding.png" width="77%" alt="TV showing the Santa jar, countdown and bid status for all six teams"></a>
+  <a href="docs/screenshots/tv-bidding.png"><img src="docs/screenshots/tv-bidding.png" width="77%" alt="TV showing the product, countdown and bid status for all six teams"></a>
   <a href="docs/screenshots/phone-bid.png"><img src="docs/screenshots/phone-bid.png" width="20%" alt="Captain’s phone showing three private suggestions and a bid ready for review"></a>
 </p>
 
 <details>
 <summary><strong>Price reveal and standings</strong></summary>
 
-The Sleighers lock in $19.99. It’s an exact match, worth 200 points and the lead.
+Once the captains lock in their bids, the host reveals the price and awards points.
 
 <p align="center">
-  <a href="docs/screenshots/tv-price.png"><img src="docs/screenshots/tv-price.png" width="77%" alt="TV revealing the $19.99 price alongside all six bids"></a>
-  <a href="docs/screenshots/phone-locked.png"><img src="docs/screenshots/phone-locked.png" width="20%" alt="Phone confirming the Sleighers’ locked bid of $19.99"></a>
+  <a href="docs/screenshots/tv-price.png"><img src="docs/screenshots/tv-price.png" width="77%" alt="TV revealing the retail price alongside all six bids"></a>
+  <a href="docs/screenshots/phone-locked.png"><img src="docs/screenshots/phone-locked.png" width="20%" alt="Phone confirming the team’s locked bid"></a>
 </p>
 <p align="center">
   <a href="docs/screenshots/tv-results.png"><img src="docs/screenshots/tv-results.png" width="77%" alt="TV showing how many points each team earned for its bid"></a>
-  <a href="docs/screenshots/phone-standings.png"><img src="docs/screenshots/phone-standings.png" width="20%" alt="Phone leaderboard with the Sleighers ahead of Pine Patrol by 70 points"></a>
+  <a href="docs/screenshots/phone-standings.png"><img src="docs/screenshots/phone-standings.png" width="20%" alt="Phone leaderboard showing team rankings and scores"></a>
 </p>
 
 </details>
@@ -35,7 +35,7 @@ The Sleighers lock in $19.99. It’s an exact match, worth 200 points and the le
 The host can shuffle the lineup before the show, then watch bids arrive and extend the timer.
 
 <p align="center">
-  <a href="docs/screenshots/questions.png"><img src="docs/screenshots/questions.png" width="49%" alt="Question editor with 66 products, 15 questions in play and shuffle controls"></a>
+  <a href="docs/screenshots/questions.png"><img src="docs/screenshots/questions.png" width="49%" alt="Question editor with round filters, product search and shuffle controls"></a>
   <a href="docs/screenshots/host.png"><img src="docs/screenshots/host.png" width="49%" alt="Private host console with live bids, product notes, timer and standings"></a>
 </p>
 
@@ -102,7 +102,7 @@ bash scripts/start-party.sh --check
 
 Success ends with **PREFLIGHT PASS**. It requires a free port and a build prepared by the launcher; it can create the data directory. It cannot test whether your router lets phones reach the laptop. Test a real phone too. If stale, run the launcher once more. Do not update software immediately before the party.
 
-In a lobby, open **Questions** to search the 66 products. **Shuffle all** changes the order. **New lineup** picks a new set using the backups. [Review the question controls](docs/host-manual.md#pick-questions).
+Open **Questions** in the lobby to search 100 products, including cars, golf gear and clothing. The 50 questions include 17 in play, 28 backups and five tiebreakers. **Shuffle all** changes the order. **New lineup** mixes in backups. [Review the question controls](docs/host-manual.md#pick-questions).
 
 ## Configuration and saved data
 

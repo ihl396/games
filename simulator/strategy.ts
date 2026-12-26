@@ -5,6 +5,7 @@ const TYPICAL_CENTS: Record<ProductCategory, number> = {
   household: 2200, grocery: 1200, christmas_decor: 4000, kitchen_appliance: 12500,
   electronics: 18000, luxury_home: 45000, novelty: 1800, surprisingly_expensive: 35000,
   pet: 2500, personal_care: 2200, party_supplies: 1600,
+  cars: 3_500_000, golf: 6000, clothing: 4000,
 };
 
 /** Independent keyed draws keep network event order and random server IDs out of decisions. */

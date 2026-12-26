@@ -65,9 +65,9 @@ it('plays the deterministic 22-player, six-team party through four rounds, recov
       if (roundIndex < 3 || index < ROUNDS[roundIndex]!.count - 1) success(h.host({ type: 'game.next' }));
     }
   }
-  expect(expected).toEqual([2500, 660, 630, 630, 0, 0]);
-  expect(h.state.scoreLedger).toHaveLength(90);
-  expect(h.state.history).toHaveLength(16);
+  expect(expected).toEqual([2900, 780, 690, 690, 0, 0]);
+  expect(h.state.scoreLedger).toHaveLength(scored * teams.length);
+  expect(h.state.history).toHaveLength(scored + 1); // Includes the invalidated question.
   expect(h.host({ type: 'game.next' })).toMatchObject({ ok: false, error: { code: 'INVALID_STATE' } });
   success(h.host({ type: 'score.adjust', teamId: teams[1]!, deltaPoints: 10, reason: 'Host correction for the party' }));
   expected[1]! += 10;
@@ -94,5 +94,5 @@ it('plays the deterministic 22-player, six-team party through four rounds, recov
   const ended = success(h.host({ type: 'game.end' }));
   expect(ended.notices.map(notice => notice.event.type)).toContain('game.completed');
   expect(h.state.phase).toBe('ended');
-  expect(teams.map(id => h.state.teams[id]!.totalPoints)).toEqual([2500, 670, 630, 630, 0, 0]);
+  expect(teams.map(id => h.state.teams[id]!.totalPoints)).toEqual([2900, 790, 690, 690, 0, 0]);
 }, 120000);

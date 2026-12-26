@@ -102,8 +102,9 @@ describe('room snapshots and export rows', () => {
     store.saveRoom(state);
     const database = inspect(dataDir);
     const rows = snapshot(database, state.roomCode);
-    expect(rows.bids).toHaveLength(78);
-    expect(rows.scores).toHaveLength(91);
+    const bids = state.history.flatMap(history => history.attempts.flatMap(attempt => Object.values(attempt.lockedBids)));
+    expect(rows.bids).toHaveLength(bids.length);
+    expect(rows.scores).toHaveLength(state.scoreLedger.length);
     expect(rows.audit).toHaveLength(2);
     for (const history of state.history) {
       for (const attempt of history.attempts) {

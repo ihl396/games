@@ -21,7 +21,7 @@ export const TEAM_COLOURS: Record<TeamColourKey, string> = {
 };
 export const ROUNDS = [
   { id: 'round1', type: 'single', name: 'Come On Down!', count: 5, defaultTimerSeconds: 30 },
-  { id: 'round2', type: 'cart', name: "Santa's Shopping Cart", count: 3, defaultTimerSeconds: 45 },
+  { id: 'round2', type: 'cart', name: "Santa's Shopping Cart", count: 5, defaultTimerSeconds: 45 },
   { id: 'round3', type: 'higher_lower', name: 'Naughty or Pricey', count: 6, defaultTimerSeconds: 15 },
   { id: 'round4', type: 'showcase', name: 'Christmas Showcase Showdown', count: 1, defaultTimerSeconds: 90 },
 ] as const;

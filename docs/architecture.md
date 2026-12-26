@@ -106,10 +106,13 @@ Project any new safe UI state deliberately and add the real control in `client/s
 
 Only the TV plays sound. The local holiday track combines instrumental arrangements of Jingle Bells, Deck the Halls and We Wish You a Merry Christmas. The voice is the Ryan preset of Qwen3-TTS 1.7B CustomVoice. The standard round prompts are bundled with the client. The server keeps answer-bearing clips in `content/announcer` and looks them up by the SHA-256 of the exact UTF-8 line.
 
-`GET /api/rooms/:code/announcement?version=…` accepts only a room and optional snapshot version. It derives the words from the public display projection via `shared/src/dialogue.ts`. A stale request, hidden answer or unavailable line gets 204. Standard products and prices, the default team names and common results have local MP3s. Stock play works without Python. Live custom speech uses the following options in order.
+`GET /api/rooms/:code/announcement?version=…` accepts a room and optional snapshot version. The server derives the words from the public display projection via `shared/src/dialogue.ts`. The price reveal reads the actual total. Results match each winner's team ID to its public answer for that attempt. Tied bids are grouped by amount. Higher/lower winners get their choice called out, and the champions get their final point total.
 
-1. An optional worker on the server generates previously unheard lines. The worker receives one current public sentence at a time over stdin. It has no listening port. It uses a local model and FFmpeg. The server waits up to four seconds, checks that the display is still current and keeps the last generated line in memory.
-2. The TV falls back to an installed English voice using the Web Speech API, preferring enhanced voices. It skips the line if there is no local English voice. The music and effects keep working.
+The TV requests the winning bid as soon as results appear and lets the retail price finish first. Both ends check the current public words after generation. A mixer update or a move to standings with the same results can finish the call. A changed result, another question or hidden information cannot reuse it.
+
+1. The server first looks for an exact recorded line. The bundled products, retail prices and standard prompts work offline without Python.
+2. An optional Qwen worker generates new lines locally using FFmpeg. It receives public sentences over stdin and has no listening port. Up to four requests can be pending, including the one in progress. Identical requests share work. The server keeps 16 recent clips in memory, retries a failed worker once within a nine-second budget and discards late replies.
+3. If live generation fails, the server can play Ryan's original name-only result or podium recording where available. With no matching recording, the TV only uses an enhanced local English voice. If none is installed it skips the line. Music and effects remain independent.
 
 For the optional worker on Apple silicon, install FFmpeg with libmp3lame, then prepare Python and the weights once from the project root. This example uses uv and Python 3.12.
 

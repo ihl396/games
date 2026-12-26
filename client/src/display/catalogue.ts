@@ -33,8 +33,9 @@ function base(teamCount = 6): DisplayView {
     round: null, joinUrl: 'http://192.168.1.42:3000/play/XMAS24', final: null, tiebreakResults: [], activeQuestion: null,
   };
 }
+const questionsPlayed = ROUNDS.reduce((total, round) => total + round.count, 0);
 const stats: GameStats = {
-  questionsPlayed: 15, bidsPlaced: 90, exactBids: 4, overbids: 19,
+  questionsPlayed, bidsPlaced: questionsPlayed * 6, exactBids: 4, overbids: 19,
   closestBids: [{ teamId: 'team-0', questionId: 'q-single', productName: product.name, amountCents: 0 }],
   biggestOverbids: [{ teamId: 'team-3', questionId: 'q-single', productName: product.name, amountCents: 2345 }],
   higherLower: { correct: 28, submitted: 36, possible: 36, accuracy: 28 / 36 },

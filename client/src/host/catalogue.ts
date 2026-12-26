@@ -6,13 +6,14 @@ import type { HostCommandInput } from '../core';
 import { loginErrorMessage, type HostApi, type HostScreenProps } from './model';
 
 // Synthetic screen fixtures. This module is deliberately not imported by the route.
+const questionsPlayed = ROUNDS.reduce((total, round) => total + round.count, 0);
 const now = 1807200000000;
 function product(id: string, name: string, priceCents = 2499): Product {
   return { id, name, priceCents, brand: 'Winter Workshop', model: 'Party sample', description: 'A festive sample product for a warm winter gathering.', packageSize: '1 unit', specs: ['Reusable', 'Gift ready'], retailer: 'The Christmas Shop', sourceUrl: 'https://example.invalid/product', verifiedOn: '2026-12-05', membershipPricing: false, priceNote: null, needsRecheck: false, image: null, imageCredit: null, category: 'christmas_decor', difficulty: 2 };
 }
-const singles = Array.from({ length: 5 }, (_, i) => ({ id: `single-${i}`, type: 'single' as const, product: product(`ornament-${i}`, `Keepsake ornament ${i + 1}`) }));
-const carts = Array.from({ length: 3 }, (_, i) => ({ id: `cart-${i}`, type: 'cart' as const, title: `Christmas breakfast ${i + 1}`, subtitle: 'A basket for the whole family', items: [{ product: product(`mug-${i}`, 'Christmas mugs', 1299), quantity: 2 }, { product: product(`cocoa-${i}`, 'Hot cocoa tin', 899), quantity: 1 }] }));
-const choices = Array.from({ length: 6 }, (_, i) => ({ id: `choice-${i}`, type: 'higher_lower' as const, product: product(`lights-${i}`, `Twinkling lights ${i + 1}`, 3999), proposedPriceCents: 2999 }));
+const singles = Array.from({ length: ROUNDS[0].count }, (_, i) => ({ id: `single-${i}`, type: 'single' as const, product: product(`ornament-${i}`, `Keepsake ornament ${i + 1}`) }));
+const carts = Array.from({ length: ROUNDS[1].count }, (_, i) => ({ id: `cart-${i}`, type: 'cart' as const, title: `Christmas breakfast ${i + 1}`, subtitle: 'A basket for the whole family', items: [{ product: product(`mug-${i}`, 'Christmas mugs', 1299), quantity: 2 }, { product: product(`cocoa-${i}`, 'Hot cocoa tin', 899), quantity: 1 }] }));
+const choices = Array.from({ length: ROUNDS[2].count }, (_, i) => ({ id: `choice-${i}`, type: 'higher_lower' as const, product: product(`lights-${i}`, `Twinkling lights ${i + 1}`, 3999), proposedPriceCents: 2999 }));
 const showcases = [{ id: 'showcase', type: 'showcase' as const, title: 'The ultimate cozy Christmas', subtitle: 'Everything for a magical evening', items: [{ product: product('blanket', 'Christmas blanket', 5999), quantity: 1 }, { product: product('speaker', 'Party speaker', 12999), quantity: 1 }, { product: product('tree', 'Christmas tree', 24999), quantity: 1 }] }];
 const lineup: ResolvedLineup = {
   bankGeneratedOn: '2026-12-05',
@@ -142,7 +143,7 @@ export const hostStateCatalogue: HostCatalogueEntry[] = [
   { name: 'Tie at third after last question', props: hostProps(prizeTieFixture(3)) },
   { name: 'Tie remains after sudden death', props: hostProps(prizeTieFixture(1, 1)) },
   { name: 'Tiebreaker pool exhausted · shared places', props: hostProps(prizeTieFixture(1, 5)) },
-  ...FINAL_STEPS.map(step => { const view = hostFixture(); view.phase = 'final'; view.legalCommands = [...common, 'score.adjust', ...(step === 'standings' ? [] : ['final.next' as const])]; view.final = { step, awards: [{ key: 'pricing_psychic', title: 'Pricing Psychic', teamIds: ['team-0'], value: 3, metric: 'count' }], stats: { questionsPlayed: 15, bidsPlaced: 90, exactBids: 3, overbids: 12, closestBids: [], biggestOverbids: [], higherLower: { correct: 18, submitted: 36, possible: 36, accuracy: 0.5 } } }; return { name: `Finale · ${step}`, props: hostProps(view) }; }),
+  ...FINAL_STEPS.map(step => { const view = hostFixture(); view.phase = 'final'; view.legalCommands = [...common, 'score.adjust', ...(step === 'standings' ? [] : ['final.next' as const])]; view.final = { step, awards: [{ key: 'pricing_psychic', title: 'Pricing Psychic', teamIds: ['team-0'], value: 3, metric: 'count' }], stats: { questionsPlayed, bidsPlaced: questionsPlayed * view.teams.length, exactBids: 3, overbids: 12, closestBids: [], biggestOverbids: [], higherLower: { correct: 18, submitted: 36, possible: 36, accuracy: 0.5 } } }; return { name: `Finale · ${step}`, props: hostProps(view) }; }),
   { name: 'Ended', props: { ...hostProps(ended), initialPanel: 'recovery' } },
   { name: 'Reconnecting', props: { ...hostProps(offline), status: 'reconnecting' } },
   { name: 'Connection refused', props: { ...hostProps(null), selectedRoom: 'ABC234', status: 'refused', reason: { code: 'ROOM_NOT_FOUND', message: 'This room could not be found.' } } },

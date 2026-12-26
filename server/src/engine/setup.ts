@@ -1,4 +1,4 @@
-import { gameSettingsSchema, LOBBY_ONLY_SETTINGS } from '../../../shared/src/index';
+import { gameSettingsSchema, LOBBY_ONLY_SETTINGS, ROUNDS } from '../../../shared/src/index';
 import type { HostCommand, ResolvedQuestion } from '../../../shared/src/index';
 import { assertRoomStateInvariants } from '../domain/invariants';
 import type { RoomState } from '../domain/room-state';
@@ -23,6 +23,7 @@ export function editLineup(tx: Transition, command: Extract<HostCommand, { type:
     case 'lineup.reload':
       requireRule(context.reloadedLineup, 'BAD_REQUEST', 'A resolved lineup is required.');
       state.lineup = structuredClone(context.reloadedLineup);
+      state.cartSlots = ROUNDS[1].count;
       break;
     case 'lineup.reorder': {
       // Use only the room's existing questions, including their latest edits.

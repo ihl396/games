@@ -1,4 +1,4 @@
-import { DEFAULT_TEAM_NAMES, defaultGameSettings, TEAM_COLOUR_KEYS, TEAM_ICON_KEYS } from '../../../shared/src/index';
+import { DEFAULT_TEAM_NAMES, defaultGameSettings, ROUNDS, TEAM_COLOUR_KEYS, TEAM_ICON_KEYS } from '../../../shared/src/index';
 import type { BidValue, LeaderboardEntry, ResolvedLineup, ResolvedQuestion, TeamQuestionResult } from '../../../shared/src/index';
 import { createFixtureBank } from '../../../shared/src/testing/index';
 import type { ActiveQuestion, AttemptState, RoomState } from '../domain/room-state';
@@ -30,7 +30,7 @@ export function createFixtureLineup(): ResolvedLineup {
 export function createLobbyFixture(): RoomState {
   const state: RoomState = {
     schemaVersion: 1, roomCode: 'ABC234', version: 28, createdAt: FIXTURE_NOW - 5000, updatedAt: FIXTURE_NOW, lastSavedAt: FIXTURE_NOW,
-    scoreRevision: 0, settings: defaultGameSettings(), registrationOpen: true, phase: 'lobby', teams: {}, players: {}, lineup: createFixtureLineup(),
+    scoreRevision: 0, settings: defaultGameSettings(), registrationOpen: true, phase: 'lobby', teams: {}, players: {}, lineup: createFixtureLineup(), cartSlots: ROUNDS[1].count,
     cursor: null, activeQuestion: null, history: [], scoreLedger: [], tiebreakResults: [], finalStep: null, auditLog: [], commandReceipts: [],
   };
   let playerNumber = 0;
@@ -120,8 +120,11 @@ function appendKnownResult(state: RoomState, question: ResolvedQuestion, roundIn
     state.scoreLedger.push({ id: `score-${question.id}-${result.teamId}`, teamId: result.teamId, points: result.points, createdAt: FIXTURE_NOW, void: false, voidReason: null, source: { kind: 'question', questionId: question.id, attempt: active.attempt, resultSetId } });
     state.teams[result.teamId]!.totalPoints += result.points;
   }
-  // In the last two choice questions the tied teams temporarily pass team 2.
-  const leaderboardAfter: LeaderboardEntry[] = Object.keys(state.teams).map((teamId, index) => ({ teamId, totalPoints: state.teams[teamId]!.totalPoints, rank: (roundIndex === 2 && questionIndex >= 4 ? [1, 4, 2, 2, 5, 5] : [1, 2, 3, 3, 5, 5])[index]! }));
+  const teams = Object.values(state.teams);
+  const leaderboardAfter: LeaderboardEntry[] = teams.map(team => ({
+    teamId: team.id, totalPoints: team.totalPoints,
+    rank: 1 + teams.filter(other => other.totalPoints > team.totalPoints).length,
+  }));
   state.history.push({ questionId: question.id, question: structuredClone(question), roundId: state.lineup.rounds[roundIndex]!.id, eligibleTeamIds: [...active.eligibleTeamIds], attempts: structuredClone([...active.earlierAttempts, active.currentAttempt]), finalAttempt: active.attempt, invalidated: false, invalidatedAt: null, completedAt: FIXTURE_NOW, resultSetId, results, leaderboardAfter });
 }
 export function createResultsFixture(): RoomState {

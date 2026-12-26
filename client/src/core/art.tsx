@@ -28,6 +28,9 @@ const categoryArt: Record<ProductCategory, ReactNode> = {
   surprisingly_expensive: <><path d="m27 49 22-28h62l22 28-53 65ZM27 49h106M49 21l13 28 18 65 18-65 13-28M62 49l18-28 18 28"/></>,
   pet: <><path d="M58 67q22-24 44 0l16 23q5 30-38 17-43 13-38-17Z"/><ellipse cx="40" cy="51" rx="10" ry="15"/><ellipse cx="64" cy="30" rx="10" ry="15"/><ellipse cx="96" cy="30" rx="10" ry="15"/><ellipse cx="120" cy="51" rx="10" ry="15"/></>,
   personal_care: <><rect x="49" y="45" width="62" height="72" rx="12"/><path d="M70 45V27h20v18M70 27V16h45v12M63 73h34m-34 18h34"/></>,
+  cars: <path d="M30 65l13-28q2-5 9-5h56q7 0 9 5l13 28m-106 6q0-9 10-9h92q10 0 10 9v26H24ZM34 97v12h17V97m58 0v12h17V97M36 77h13m62 0h13M66 84h28"/>,
+  golf: <><ellipse cx="83" cy="98" rx="50" ry="18"/><path d="M78 97V21l43 16-43 16M67 97h22"/><circle cx="44" cy="66" r="12"/></>,
+  clothing: <path d="m61 24-23 9-18 29 22 13 9-14v53h58V61l9 14 22-13-18-29-23-9q-19 31-38 0Zm-10 79h58M32 57l15 9m66 0 15-9"/>,
   party_supplies: <><path d="m49 112 26-85 43 85Z"/><path d="m62 73 33 13m-27-35 16 6m-7-42 2-9m39 21 10-8m-83 8-10-8"/><circle cx="123" cy="60" r="5"/></>,
 };
 export function CategoryIllustration({ category, ...props }: SVGProps<SVGSVGElement> & { category: ProductCategory }) {

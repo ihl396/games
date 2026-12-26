@@ -1,24 +1,27 @@
 # Christmas price bank
 
-The bank contains **66 products and 39 questions**. A game uses 15 official questions, with 19 backups and five tiebreakers. Each product belongs to one question.
+The bank contains **100 products and 50 questions**. Each product belongs to one question. The opening lineup uses 40 products across 17 questions. Another 28 questions serve as backups and five as tiebreakers.
 
-The original 46 prices were frozen on December 5, 2026. The December 21 update adds ten products from IKEA US and ten from Target, including the [BILLY bookcase](https://www.ikea.com/us/en/p/billy-bookcase-white-20522046/), [VINTERFINT Santa jar](https://www.ikea.com/us/en/p/vinterfint-jar-with-lid-santa-claus-red-90646326/) and [LEGO Icons Bonsai Tree](https://www.target.com/p/-/A-80130323). Product and research records retain the actual verification dates. All prices use the retailer or manufacturer's product page.
+The original 46 prices were frozen on December 5, 2026. The December 21 update added ten products from IKEA US and ten from Target, including the [BILLY bookcase](https://www.ikea.com/us/en/p/billy-bookcase-white-20522046/), [VINTERFINT Santa jar](https://www.ikea.com/us/en/p/vinterfint-jar-with-lid-santa-claus-red-90646326/) and [LEGO Icons Bonsai Tree](https://www.target.com/p/-/A-80130323). The December 25 update added 34 products from Target, Costco Same-Day and Mazda USA, including cars, golf gear and clothing. Product and research records retain the verification dates for each batch.
 
-The new items supply five singles, six higher/lower questions, the **Stocking Stuffers** cart and **The Cozy Reading Nook** showcase. They start in Backups. Use **Questions → New lineup** in a lobby to mix them into the game, or **Draw** for one round. The opening lineup remains unchanged for existing rehearsals.
+The opening lineup has five singles, five carts, six higher/lower questions and one showcase. In the lobby, use **Questions → New lineup** to mix in backups across all four rounds, or **Draw** for one round.
 
 | Category | Products |
 | --- | ---: |
-| household | 12 |
-| grocery | 16 |
+| household | 17 |
+| grocery | 26 |
 | christmas_decor | 6 |
 | kitchen_appliance | 6 |
-| electronics | 6 |
+| electronics | 13 |
 | luxury_home | 4 |
 | novelty | 4 |
 | surprisingly_expensive | 2 |
 | pet | 2 |
 | personal_care | 4 |
 | party_supplies | 4 |
+| cars | 3 |
+| golf | 4 |
+| clothing | 5 |
 
 ## Research and pricing
 
@@ -38,17 +41,18 @@ lower price** for Swiss Miss and Jet-Puffed is treated as the current regular
 price, rather than the historical price shown beside it. No price was estimated
 or rounded.
 
-**The Costco Haul uses Costco Same-Day prices**, fulfilled through Instacart,
-not warehouse shelf prices. All five products say this in `priceNote`, use
-`membershipPricing: true`, and the cart subtitle identifies the channel. The
-displayed item prices were observed without setting a delivery ZIP code.
-Location and channel can change the price, so the host should read that subtitle
-aloud and use the frozen values consistently.
+**Both Costco carts** use Costco Same-Day membership prices via Instacart.
+All ten products have `membershipPricing: true`. The cart subtitles identify
+the channel. Prices can vary by location and differ from warehouse shelf
+prices, so read the subtitle aloud and use the recorded values consistently.
 
-The official higher/lower round has three higher answers and three lower
+**Cars** use Mazda USA’s starting MSRP for the listed model year and trim.
+Exclude destination charges, tax, title, license and optional equipment.
+
+The opening higher/lower round has three higher answers and three lower
 answers. Its proposed prices differ from actual prices by approximately
-23–30%; the backups contain four answers in each direction. Proposed prices are
-game prompts, not claimed retail prices. Cart and showcase totals are derived
+19–29%. The backups contain five higher and six lower answers. Proposed prices
+are game prompts. Cart and showcase totals are derived
 from package prices multiplied by the stated quantities and are never stored.
 Difficulty is an editorial 1–5 rating of guessing difficulty.
 
@@ -106,37 +110,29 @@ its own frozen copy; editing this bank does not change that room.
 
 ## Photos and fallback illustrations
 
-All 66 products have downloaded photos. Each `image` is a basename under
-`content/images/`, with the exact product ID and a `.jpg` extension. Photos were
-checked for the correct variant, resized or re-encoded locally, and kept below
-500,000 bytes. `imageCredit` names the supplying domain; the research notes
-retain the observed image URL and the downloaded and stored dimensions.
-Manufacturer and retailer photographs remain credited to their sources.
+All 100 products have local images under `content/images/`. Each `image`
+filename uses the exact product ID and a `.jpg` or `.png` extension. Files
+are at most 500,000 bytes. The `imageCredit` field identifies the source,
+with additional details in the research log.
 
-Sixty-one photos have a long side of at least 800 pixels. The following five
-Costco photos were available from the linked product gallery at 600 × 600;
-they were retained at that source resolution without artificial enlargement:
-
-- `kirkland-bath-tissue-30-rolls-380-sheets`
-- `kirkland-paper-towels-12-rolls-160-sheets`
-- `kirkland-cashews-sea-salt-2-5-lb`
-- `kirkland-napkins-4-packs-280-count`
-- `kirkland-ultrashine-fresh-pacs-105-count`
+Eighty-nine images have a long side of at least 800 pixels. The ten Costco
+Same-Day images measure 600 × 600 pixels. The Mazda CX-90 image
+(`mazda-cx-90-turbo-select-2027.png`) measures 400 × 225 pixels.
 
 To replace a photo, download the exact product's image, check the variant,
 resize/re-encode to at most 500,000 bytes, and update the credit and research
 notes. Do not hotlink or use a similar product. If a matching image is
 unavailable, set both `image` and `imageCredit` to `null`.
 
-The 11 original, self-contained SVG illustrations in `images/fallback/` use
+The 14 original, self-contained SVG illustrations in `images/fallback/` use
 the specified evergreen, red, gold, ivory and charcoal palette. They have a
 1280 × 800 viewBox, large category symbols and no external assets, scripts,
 logos or copied show artwork. A null product photo uses its category fallback.
 
 ## Products needing recheck
 
-None (0). All 66 prices have product-page evidence.
+None (0). All 100 prices have product-page evidence.
 
 ## Products without an image
 
-None (0). All 66 products have a local matching photograph.
+None (0). All 100 products have a local matching image.

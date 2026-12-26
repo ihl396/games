@@ -353,15 +353,15 @@ describe('fixtures, determinism and purity', () => {
     }
   });
 
-  it('has the expected complete-game totals and comeback from the shipped choice-question snapshots', () => {
+  it('counts all priced and choice questions without treating a temporary tie as a comeback', () => {
     const { awards, stats } = evaluate(createFinishedFixture());
     expect(awards.map(award => [award.key, award.teamIds, award.value])).toEqual([
-      ['biggest_spender', ['team-5'], 900], ['christmas_bargain_hunter', ['team-1', 'team-2', 'team-3', 'team-4'], 9],
-      ['pricing_psychic', ['team-1'], 9], ['naughty_list', ['team-5'], 9], ['comeback_claus', ['team-2'], 2],
+      ['biggest_spender', ['team-5'], 1100], ['christmas_bargain_hunter', ['team-1', 'team-2', 'team-3', 'team-4'], 11],
+      ['pricing_psychic', ['team-1'], 11], ['naughty_list', ['team-5'], 11],
     ]);
-    expect(stats).toMatchObject({ questionsPlayed: 15, bidsPlaced: 75, exactBids: 9, overbids: 9, higherLower: { correct: 18, submitted: 30, possible: 36, accuracy: 0.6 } });
-    expect(stats.closestBids).toHaveLength(9);
-    expect(stats.biggestOverbids).toHaveLength(9);
+    expect(stats).toMatchObject({ questionsPlayed: 17, bidsPlaced: 85, exactBids: 11, overbids: 11, higherLower: { correct: 18, submitted: 30, possible: 36, accuracy: 0.6 } });
+    expect(stats.closestBids).toHaveLength(11);
+    expect(stats.biggestOverbids).toHaveLength(11);
   });
 
   it('orders shared results by creation time, preserves insertion order for equal times, and returns detached results', () => {

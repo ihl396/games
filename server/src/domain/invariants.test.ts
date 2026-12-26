@@ -28,8 +28,8 @@ describe('shared RoomState fixtures', () => {
   });
   it('includes full history, all rounds, a rebid and a resolved third-place tiebreak', () => {
     const state = createFinishedFixture();
-    expect(state.history).toHaveLength(16);
-    expect(state.scoreLedger).toHaveLength(90);
+    expect(state.history).toHaveLength(18);
+    expect(state.scoreLedger).toHaveLength(17 * 6);
     expect(state.history.some(history => history.attempts.length === 2)).toBe(true);
     expect(state.tiebreakResults[0]?.place).toBe(3);
   });

@@ -150,6 +150,78 @@ describe('the TV announcer', () => {
     await engine.close();
   });
 
+  it('loads the winner immediately but finishes the retail price first, even on standings', async () => {
+    const { engine, sources, fetch } = rehearsal(async () => new Response('Ryan'));
+    await engine.unlock();
+    const price = at('price_reveal', 2);
+    engine.setDisplay(at('bids_revealed', 1), price);
+    await vi.waitFor(() => expect(sources).toHaveLength(2));
+    const results = at('results', 3);
+    engine.setDisplay(price, results);
+    engine.setDisplay(results, { ...results, phase: 'leaderboard', version: 4 });
+    expect(fetch).toHaveBeenCalledWith('/api/rooms/ABC234/announcement?version=3', expect.anything());
+    await new Promise(resolve => setTimeout(resolve, 0));
+    expect(sources[1]!.stop).not.toHaveBeenCalled();
+    expect(sources).toHaveLength(2);
+    sources[1]!.onended!();
+    await vi.waitFor(() => expect(sources).toHaveLength(3));
+    expect(sources[2]!.start).toHaveBeenCalledOnce();
+    await engine.close();
+  });
+
+  it('orders out-of-order price and winner responses, then drops the queued winner on mute', async () => {
+    let resolve!: (r: Response) => void;
+    const pending = new Promise<Response>(done => { resolve = done; });
+    const request = vi.fn(async () => new Response('winner')).mockReturnValueOnce(pending);
+    const { engine, sources, audio } = rehearsal(request);
+    await engine.unlock();
+    const price = at('price_reveal', 2);
+    engine.setDisplay(at('bids_revealed', 1), price);
+    engine.setDisplay(price, at('results', 3));
+    await vi.waitFor(() => expect((audio as unknown as AudioContext).decodeAudioData).toHaveBeenCalledTimes(3));
+    expect(sources).toHaveLength(1);
+    resolve(new Response('price'));
+    await vi.waitFor(() => expect(sources).toHaveLength(2));
+    engine.setMuted(true);
+    sources[1]!.onended!();
+    expect(sources).toHaveLength(2);
+    await engine.close();
+  });
+
+  it('retries a superseded revision for the same words without switching to system speech', async () => {
+    const speech = { getVoices: () => [], speak: vi.fn() };
+    vi.stubGlobal('speechSynthesis', speech);
+    const request = vi.fn(async () => new Response('Ryan')).mockResolvedValueOnce(new Response(null, { status: 204 }));
+    const { engine, sources, fetch } = rehearsal(request);
+    await engine.unlock();
+    const results = at('results', 3);
+    engine.setDisplay(at('price_reveal', 2), results);
+    engine.setDisplay(results, at('results', 4));
+    await vi.waitFor(() => expect(sources).toHaveLength(2));
+    expect(fetch).toHaveBeenLastCalledWith('/api/rooms/ABC234/announcement?version=4', expect.anything());
+    expect(speech.speak).not.toHaveBeenCalled();
+    await engine.close();
+  });
+
+  it('never substitutes a basic or remote system voice for an unavailable line', async () => {
+    const speech = {
+      getVoices: vi.fn(() => [
+        { name: 'English', localService: true, lang: 'en-US', default: true },
+        { name: 'Natural', localService: false, lang: 'en-US' },
+      ]),
+      speak: vi.fn(), cancel: vi.fn(),
+    };
+    vi.stubGlobal('speechSynthesis', speech);
+    vi.stubGlobal('SpeechSynthesisUtterance', class {});
+    const { engine, sources } = rehearsal(async () => new Response(null, { status: 204 }));
+    await engine.unlock();
+    engine.setDisplay(at('price_reveal', 2), at('results', 3));
+    await vi.waitFor(() => expect(speech.getVoices).toHaveBeenCalledTimes(2));
+    expect(speech.speak).not.toHaveBeenCalled();
+    expect(sources).toHaveLength(1);
+    await engine.close();
+  });
+
   it('prefers an enhanced on-device fallback voice and cancels it on disconnect', async () => {
     const local = { localService: true, name: 'English Enhanced', lang: 'en-US' };
     const speech = {

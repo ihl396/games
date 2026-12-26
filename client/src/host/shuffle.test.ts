@@ -76,7 +76,9 @@ describe('room order commands', () => {
     const onlyLower = lineup.backups.find(q => q.type === 'higher_lower')!;
     onlyLower.proposedPriceCents = onlyLower.product.priceCents + 1;
     const { questionIds } = dealOrder(lineup, 'round3', identity);
-    expect(questionIds.slice(8, 14)).toContain(onlyLower.id);
+    const [singles, carts, choices] = lineup.rounds;
+    const start = singles.questions.length + carts.questions.length;
+    expect(questionIds.slice(start, start + choices.questions.length)).toContain(onlyLower.id);
     lineup.backups = [];
     expect(dealOrder(lineup, 'all', identity)).toEqual(shuffleOrder(lineup, 'all', identity));
   });

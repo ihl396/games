@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { ROUNDS } from '../../../shared/src/index';
 import { createFinishedFixture, createLobbyFixture, createResultsFixture, createTiebreakFixture } from '../testing/fixtures';
 import type { RoomState } from '../domain/room-state';
 import { advanceToBidding, harness, revealAndScore, success } from './test-support';
@@ -65,7 +66,7 @@ describe('endgame and boundary recovery', () => {
     success(h.player('player-9', { type: 'bid.submit', value: { kind: 'price', amountCents: secondPrice + 500 } }));
     revealAndScore(h);
     expect(h.state.history.at(-1)!.leaderboardAfter.slice(0, 3).map(entry => [entry.teamId, entry.rank])).toEqual([['team-1', 1], ['team-3', 2], ['team-2', 3]]);
-    expect(h.state.scoreLedger.filter(event => event.source.kind === 'question')).toHaveLength(90);
+    expect(h.state.scoreLedger.filter(event => event.source.kind === 'question')).toHaveLength(17 * 6);
   });
 
   it('handles missing tiebreak bids and pool exhaustion without a rebid', () => {
@@ -135,7 +136,7 @@ describe('endgame and boundary recovery', () => {
   it('advances over fully invalidated rounds and implements choice bidding with no all-over path', () => {
     const h = harness(createLobbyFixture());
     success(h.host({ type: 'game.start' })); success(h.host({ type: 'round.begin' }));
-    for (let index = 0; index < 8; index++) {
+    for (let index = 0; index < ROUNDS[0].count + ROUNDS[1].count; index++) {
       success(h.host({ type: 'question.invalidate', replaceWithBackup: false }));
       success(h.host({ type: 'game.next' }));
       if (h.state.phase === 'round_intro') success(h.host({ type: 'round.begin' }));
@@ -152,6 +153,6 @@ describe('endgame and boundary recovery', () => {
     revealAndScore(h);
     expect(h.state.history.at(-1)!.results.map(result => result.points)).toEqual([50, 0, 0, 0, 0, 0]);
     success(h.host({ type: 'game.reset', keepRoster: true }));
-    expect(h.state.lineup.rounds.map(round => round.questions.length)).toEqual([5, 3, 6, 1]);
+    expect(h.state.lineup.rounds.map(round => round.questions.length)).toEqual(ROUNDS.map(round => round.count));
   });
 });

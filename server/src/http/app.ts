@@ -7,7 +7,8 @@ import helmet from 'helmet';
 import multer from 'multer';
 import { rateLimit } from 'express-rate-limit';
 import { z } from 'zod';
-import { dialogue } from '../../../shared/src/dialogue';
+import { canFinishAnnouncement } from '../../../shared/src/announcement';
+import { dialogue, recordedResult } from '../../../shared/src/dialogue';
 import {
   addBotsRequestSchema, createRoomRequestSchema, hostLoginRequestSchema, joinRequestSchema,
   PAGE_ROUTES, rejoinRequestSchema, REST_ROUTES, roomCodeSchema,
@@ -123,10 +124,14 @@ export function createHttpApp({ config, runtime, content, auth, bots, synthesize
     let audio = announcementAudio(config.contentDir, line);
     if (!audio?.length && synthesize) {
       audio = await synthesize(line).catch(() => null);
-      // The host may have advanced the screen during synthesis.
-      if (!audio?.length || !runtime.rooms.publicRoom(roomCode).ok) return response.status(204).end();
+      if (!runtime.rooms.publicRoom(roomCode).ok) return response.status(204).end();
       const current = runtime.rooms.project({ role: 'display', roomCode });
-      if (current.role !== 'display' || current.roomCode !== roomCode || current.version !== view.version) return response.status(204).end();
+      if (current.role !== 'display' || !canFinishAnnouncement(view, current, line)) return response.status(204).end();
+    }
+    if (!audio?.length) {
+      // A portable install may only have Ryan's original, name-only recordings.
+      const fallback = recordedResult(view);
+      if (fallback && fallback !== line) audio = announcementAudio(config.contentDir, fallback);
     }
     if (!audio?.length) return response.status(204).end();
     response.type('audio/mpeg').send(audio);

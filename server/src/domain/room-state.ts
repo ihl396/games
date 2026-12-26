@@ -72,6 +72,8 @@ export interface RoomState {
   /** Removed entities remain as tombstones for historical bid/ledger references; exclude them from roster views. */
   teams: Record<string, TeamState>; players: Record<string, PlayerState>;
   lineup: ResolvedLineup;
+  /** Original slot count, before invalidations. Older three-cart rooms omit this field. */
+  cartSlots?: 3 | 5 | undefined;
   /** Null in lobby. Zero-based indices into the current (possibly shortened) official lineup; retained during tiebreaks. After invalidation/removal, activeQuestion=null and the cursor points to the next slot; game.next reuses that slot rather than incrementing again. */
   cursor: { roundIndex: number; questionIndex: number } | null;
   activeQuestion: ActiveQuestion | null;

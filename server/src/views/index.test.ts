@@ -17,7 +17,7 @@ describe('host console', () => {
     state.players['player-2']!.rejoin = { tokenHash: 'b'.repeat(64), expiresAt: extras.serverNow + 1000 };
     poisonObjects(state);
     const view = createViews(dependencies()).projectHost(state, extras);
-    expect(view.lineup.rounds.map(round => round.questions.length)).toEqual([5, 3, 6, 1]);
+    expect(view.lineup.rounds.map(round => round.questions.length)).toEqual(ROUNDS.map(round => round.count));
     expect(view.lineup.backups).toHaveLength(4);
     expect(view.lineup.tiebreakers).toHaveLength(5);
     for (const question of allQuestions(state)) {
@@ -26,7 +26,7 @@ describe('host console', () => {
       expect(questionItems(projected)[0]!.product.model).toBe(questionItems(question)[0]!.product.model);
       expect(questionItems(projected)[0]!.product.sourceUrl).toBe(questionItems(question)[0]!.product.sourceUrl);
     }
-    expect(view.history).toHaveLength(16);
+    expect(view.history).toHaveLength(18); // 17 official questions and one tiebreak.
     expect(view.history[1]!.attempts.map(attempt => attempt.attempt)).toEqual([1, 2]);
     expect(view.auditLog.map(entry => entry.actor)).toEqual(['host', 'player:player-1', 'system']);
     expect(view.players.find(player => player.id === 'player-1')).toMatchObject({ connected: true, hasSession: true });

@@ -27,7 +27,7 @@ export function createFixtureBank(): QuestionBank {
     return id;
   }
   const single = Array.from({ length: 5 }, (_, i) => question('single', `single-${i + 1}`));
-  const cart = Array.from({ length: 3 }, (_, i) => question('cart', `cart-${i + 1}`));
+  const cart = Array.from({ length: 5 }, (_, i) => question('cart', `cart-${i + 1}`));
   const higherLower = Array.from({ length: 6 }, (_, i) => question('higher_lower', `choice-${i + 1}`));
   const showcase = [question('showcase', 'showcase')];
   const backups = (['single', 'cart', 'higher_lower', 'showcase'] as const).map(type => question(type, `backup-${type.replace('_', '-')}`));

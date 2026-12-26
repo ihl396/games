@@ -64,9 +64,11 @@ export class Traffic {
     const leaks = this.entries.slice(from).filter(entry => {
       // A bare integer in code can be a timeout or CSS constant. In executable
       // assets require a price binding/currency literal; in wire JSON inspect
-      // every exact scalar, including values in unexpected fields.
+      // every exact scalar except the state revision. It regularly reaches
+      // 99 and 399, which are also prices in cents for inexpensive products.
       const code = /javascript|css|font|image/.test(entry.mime);
-      return (code ? priceField.test(entry.text) : number.test(entry.text)) || entry.text.includes(dollar) || entry.text.includes(formatted);
+      const payload = entry.text.replace(/"version":\d+(?=,"serverNow":)/g, '"version":null');
+      return (code ? priceField.test(entry.text) : number.test(payload)) || entry.text.includes(dollar) || entry.text.includes(formatted);
     });
     expect(leaks.map(entry => ({ source: entry.source, excerpt: entry.text.slice(Math.max(0, entry.text.search(number) - 100), entry.text.search(number) + 220) })),
       `${this.role} URL ${this.page.url()} / ${question}: expected secret ${cents} cents (${formatted}) absent before reveal; actual leaks`).toEqual([]);

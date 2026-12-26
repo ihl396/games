@@ -222,14 +222,16 @@ test('a full party through host, phone and TV, with secrecy, authorization and r
     const observed = new Set<string>();
     let tvMark = 0, phoneMark = 0;
     await next('Start the show');
-    for (let index = 0; index < 15; index++) {
+    const questionCount = view().lineup.rounds.reduce((sum, round) => sum + round.questions.length, 0);
+    expect(questionCount).toBe(17);
+    for (let index = 0; index < questionCount; index++) {
       if (view().phase === 'round_intro') {
         await expect(tv.getByRole('heading', { name: view().round!.name, exact: true })).toBeVisible();
         await next('Get the first question ready');
       }
       const active = view().activeQuestion!;
       const id = active.id, type = active.type, actual = active.actualTotalCents;
-      const name = `${index + 1}/15 ${type} ${id}`;
+      const name = `${index + 1}/${questionCount} ${type} ${id}`;
       observed.add(type);
       await test.step(`${name}: product → countdown → locks → bids → price → points`, async () => {
         await stage('preview', 'Up next…');
@@ -247,14 +249,14 @@ test('a full party through host, phone and TV, with secrecy, authorization and r
         await stage('bidding', 'Make your best guess');
         await expect(tv.getByRole('timer'), `TV ${tv.url()}: ${name} must show a real countdown`).toHaveText(/^[1-6]$/);
         if (type === 'higher_lower') await phone.getByRole('button', { name: active.higherLowerAnswer === 'higher' ? '↑ Higher' : '↓ Lower', exact: true }).click();
-        else await phone.getByLabel('Official bid ($)', { exact: true }).fill('1.00');
+        else await phone.getByLabel('Official bid ($)', { exact: true }).fill('0.01');
         await phone.getByRole('button', { name: 'Review & lock', exact: true }).click();
         await phone.getByRole('dialog').getByRole('button', { name: 'Yes, lock in', exact: true }).click();
-        const lockedText = type === 'higher_lower' ? active.higherLowerAnswer === 'higher' ? 'Higher' : 'Lower' : '$1.00';
+        const lockedText = type === 'higher_lower' ? active.higherLowerAnswer === 'higher' ? 'Higher' : 'Lower' : '$0.01';
         await text(phone, `✓ Locked in · ${lockedText}`);
         await text(tv, '✓ Locked in');
         await expect.poll(() => view().activeQuestion?.lockedBids.find(bid => bid.teamId === ownTeamId)?.value,
-          { message: `${name}: host must receive the real phone's locked answer` }).toEqual(type === 'higher_lower' ? { kind: 'choice', choice: active.higherLowerAnswer } : { kind: 'price', amountCents: 100 });
+          { message: `${name}: host must receive the real phone's locked answer` }).toEqual(type === 'higher_lower' ? { kind: 'choice', choice: active.higherLowerAnswer } : { kind: 'price', amountCents: 1 });
         if (index === 0) await test.step('Pause, reload phone, go offline and recover the same locked answer, extend and resume', async () => {
           await host.getByRole('button', { name: 'Pause', exact: true }).click();
           await expect.poll(() => view().activeQuestion?.timer.status).toBe('paused');
@@ -278,11 +280,11 @@ test('a full party through host, phone and TV, with secrecy, authorization and r
           await expect.poll(() => view().activeQuestion?.stage, { message: `${name}: server countdown must close bidding automatically`, timeout: 10_000 }).toBe('closed');
         } else if (view().activeQuestion?.stage === 'bidding') await next('Close bidding');
         await stage('closed', 'Bids are in.');
-        // A $1 phone bid is always under the real retail price, so no all-over
+        // A one-cent bid is under every price in this bank, so no all-over
         // branch can steal the console's next action in this complete party.
         await next('Reveal the bids');
         await stage('bids_revealed', 'Let’s see those guesses!');
-        await text(tv, type === 'higher_lower' ? active.higherLowerAnswer === 'higher' ? '↑ Higher' : '↓ Lower' : '$1.00');
+        await text(tv, type === 'higher_lower' ? active.higherLowerAnswer === 'higher' ? '↑ Higher' : '↓ Lower' : '$0.01');
         await tvTraffic.assertSecret(actual, tvMark, name);
         await phoneTraffic.assertSecret(actual, phoneMark, name);
         const tvReveal = tvTraffic.mark(), phoneReveal = phoneTraffic.mark();
@@ -309,7 +311,7 @@ test('a full party through host, phone and TV, with secrecy, authorization and r
         const expectedPoints = type === 'higher_lower' ? view().settings.scoring.higherLowerCorrect : ownResult.rank !== null && ownResult.rank <= 3 ? scoring.places[ownResult.rank - 1] : 0;
         expect(ownResult.points, `${name}: ${teamName} expected ${expectedPoints} points; actual ${JSON.stringify(ownResult)}`).toBe(expectedPoints);
         expect(ownResult.outcome, `${name}: real phone's answer must qualify`).toBe(type === 'higher_lower' ? 'correct' : 'qualifying');
-        if (index === 14) await arrangePrizeTie(ownTeamId);
+        if (index === questionCount - 1) await arrangePrizeTie(ownTeamId);
         await settlePrizeTies(ownTeamId);
         if ((await dominant.innerText()).includes('Start the finale with shared places')) {
           await otherControls.getByRole('button', { name: 'Show the standings', exact: true }).click();
@@ -318,7 +320,7 @@ test('a full party through host, phone and TV, with secrecy, authorization and r
         await expect(tv.getByRole('heading', { name: 'Who’s sleighing it?', exact: true })).toBeVisible();
         await expect(phone.getByRole('heading', { name: 'Look at you go!', exact: true })).toBeVisible();
       });
-      if (index < 14) {
+      if (index < questionCount - 1) {
         // Mark before asking for the next question: preview and round-intro
         // snapshots are part of the secrecy window, too.
         tvMark = tvTraffic.mark(); phoneMark = phoneTraffic.mark();
@@ -399,7 +401,7 @@ test('a full party through host, phone and TV, with secrecy, authorization and r
         if (format === 'JSON') {
           const exported = JSON.parse(contents) as ExportJsonResponse;
           expect(exported.room.phase, 'Export must reflect completed game').toBe('ended');
-          expect(exported.room.history.filter(question => !question.invalidated && question.question.type !== 'tiebreaker'), 'Export must contain all 15 scored official questions').toHaveLength(15);
+          expect(exported.room.history.filter(question => !question.invalidated && question.question.type !== 'tiebreaker'), 'Export must contain every scored official question').toHaveLength(questionCount);
           expect(exported.room.history.filter(question => !question.invalidated && question.question.type === 'tiebreaker').map(question => question.question.id), 'Export must also retain every completed sudden-death question').toEqual(completedTiebreaks);
           expect(exported.room.players, 'Export keeps 22 simulated players and the real guest').toHaveLength(23);
           expect(exported.room.leaderboard, 'Downloaded final standings must match live console').toEqual(view().leaderboard);

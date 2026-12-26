@@ -19,6 +19,8 @@ Keep the private host console on the laptop and the TV page on an **extended** d
 
 Open **Questions** in the lobby. Choose a round or search for any product, including ones inside carts, showcases and backups. Open a row for prices, sources, specs, edits and swaps. On a phone, open the row to reveal the move arrows.
 
+The shipped bank has 100 products across 50 questions. Each game starts with 17 questions in play, 28 backups and five tiebreakers. For a repeat group, check the lineup against your previous game before starting. A random draw can repeat earlier questions.
+
 | Button | Result |
 | --- | --- |
 | Shuffle | Reorders the selected group. |
@@ -42,11 +44,13 @@ Choose **Enable sound** on the TV after opening or refreshing it. In **Host → 
 
 Tap a speaker icon to mute that row and **Save**. Unmuting restores its level. For a human emcee, mute **Voice**. To hear the announcer alone, mute **Music** and **Effects**.
 
-Let each call finish before advancing the show. Use spaces in unusual names to help pronunciation. Custom names and edited questions use the [local voice options](architecture.md#tv-announcer).
+**Reveal the price** announces the retail total. **Show the points** announces the winning team and its bid, or the correct higher/lower choice. You can open standings while the winner speaks. Starting another question clears the call. At the podium, the announcer reads the champions' score.
+
+Use spaces in unusual names to help pronunciation. For custom names and exact winning bids, set up the [local AI voice](architecture.md#tv-announcer). Without it, some calls use shorter recordings or an enhanced voice installed on the TV device.
 
 ## Tell guests the rules
 
-“Guess the **regular retail price — no sales, no coupons**. Prices are US dollars, before tax, shipping or delivery fees, for the package and quantity shown. The listed retailer matters. The Costco items use **Costco Same-Day** prices, not warehouse shelf prices; location and delivery channel can change prices. Tonight we use the recorded values consistently.”
+“Guess the **regular retail price** in US dollars for the package and quantity shown. Leave out sales, coupons, tax, shipping and delivery fees. Use the listed retailer. For Costco, use **Costco Same-Day** prices. For cars, use the US starting MSRP for the model year and trim shown, before destination fees or options.”
 
 Use these one-sentence answers when guests challenge the pricing:
 
@@ -57,7 +61,7 @@ Use these one-sentence answers when guests challenge the pricing:
 | “Do we add tax, shipping or delivery fees?” | No: all answers are US-dollar item prices before those charges. |
 | “Is that per item or for the whole pack?” | Use the exact package shown, multiplied by its displayed quantity; a cart or showcase bid covers the combined total. |
 | “I found a cheaper brand, size or retailer.” | We use the exact listed product, variant, package and retailer, so a different offer is not the answer. |
-| “Costco is cheaper in my warehouse.” | These five products use the recorded Costco Same-Day membership prices, not warehouse prices, and location or delivery channel can change them. |
+| “Costco is cheaper in my warehouse.” | Both Costco carts use recorded Costco Same-Day membership prices, which can differ from warehouse prices and vary by location. |
 | “The source price has changed since you checked.” | We use the room's recorded prices consistently; if the host finds a mistake during play, the current question can be invalidated for everyone. |
 | “Is the higher/lower amount a real retailer price?” | It is a game prompt to compare with the product's recorded price, not a claim that the retailer charges that amount. |
 
@@ -90,7 +94,7 @@ Use **Show**. The large button is the next suggested action; **Other show contro
 | **Show the standings** (optional) | Overall leaderboard | Leaderboard. You can also continue straight from results. |
 | **Get the next question ready** | Next preview, or next round introduction | Wait for the next product. At a round boundary choose **Get the first question ready** again. |
 
-The rounds are **Come On Down!** (5 products), **Santa's Shopping Cart** (3 carts), **Naughty or Pricey** (6 higher/lower), and **Christmas Showcase Showdown** (1 showcase).
+The 17 questions span four rounds. **Come On Down!** has five single products, **Santa's Shopping Cart** has five carts, **Naughty or Pricey** has six higher/lower questions, and **Christmas Showcase Showdown** has one showcase.
 
 After the last question, inspect prize ties. **Run tiebreaker for 1st**, **Run tiebreaker for 2nd**, or **Run tiebreaker for 3rd** appears when relevant. Only tied teams can bid on that mystery product. Present, bid, reveal and score it with the same controls. Missing bids rank last. Repeat if still tied and a spare remains (the shipped bank has five). You can also start the finale with shared places; you must decide how to distribute the physical prizes. Later score adjustments or invalidations clear tiebreak results.
 

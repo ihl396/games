@@ -1,4 +1,5 @@
 import type { DisplayView } from '../../../shared/src/views';
+import { canFinishAnnouncement } from '../../../shared/src/announcement';
 import { dialogue } from '../../../shared/src/dialogue';
 import { createRestClient } from './rest';
 import clips from './sounds/announcer.json';
@@ -47,7 +48,15 @@ export function announcement(previous: DisplayView | null, next: DisplayView): A
   return null;
 }
 
-/** One continuous music loop and one non-queuing voice, sharing the TV's unlocked context. */
+interface Call {
+  view: DisplayView;
+  text: string;
+  request: AbortController;
+  // undefined while loading, null if no recording was available.
+  clip?: AudioBuffer | null;
+}
+
+/** One voice at a time. The winning bid can load while the price is playing. */
 export class Soundtrack {
   private readonly music: GainNode;
   private readonly voice: GainNode;
@@ -55,7 +64,8 @@ export class Soundtrack {
   private loop: AudioBufferSourceNode | null = null;
   private speaking: AudioBufferSourceNode | null = null;
   private readonly rest = createRestClient();
-  private pending: AbortController | null = null;
+  private current: Call | null = null;
+  private afterPrice: Call | null = null;
   private utterance: SpeechSynthesisUtterance | null = null;
   private lines: AudioBuffer | null = null;
   private view: DisplayView | null;
@@ -64,6 +74,8 @@ export class Soundtrack {
 
   constructor(private readonly context: AudioContext, initial: DisplayView) {
     this.view = initial;
+    // Browsers can populate this list asynchronously after the first lookup.
+    window.speechSynthesis?.getVoices();
     this.music = context.createGain();
     this.voice = context.createGain();
     this.music.gain.value = this.voice.gain.value = 0;
@@ -100,7 +112,8 @@ export class Soundtrack {
     this.musicVolume = !audio || audio.music === false ? 0 : master * (audio.musicVolume ?? 1);
     this.voice.gain.setTargetAtTime(this.voiceVolume, this.context.currentTime, .015);
     if (!this.voiceVolume || view?.roomCode !== previous?.roomCode ||
-        (view?.phase === 'question' && view.activeQuestion?.stage === 'preview' && previous?.activeQuestion?.stage !== 'preview')) {
+        (view?.phase === 'question' && view.activeQuestion?.stage === 'preview' && previous?.activeQuestion?.stage !== 'preview') ||
+        (this.current && view && (view.phase === 'lobby' || (view.phase === 'leaderboard' && !view.activeQuestion)))) {
       this.stopLine();
       return;
     }
@@ -120,51 +133,77 @@ export class Soundtrack {
     if (!this.view || !this.voiceVolume ||
         this.context.state !== 'running' || this.controller.signal.aborted) return;
     // A quick click to open bidding or show standings should not cut off the item or winner.
-    if ((this.speaking || this.utterance || this.pending) && typeof line === 'string' &&
+    if ((this.speaking || this.current) && typeof line === 'string' &&
         ['open', 'bid', 'guess', 'cart', 'showcase', 'choose', 'five', 'standings'].includes(line)) return;
-    this.stopLine();
     if (typeof line === 'string') {
+      this.stopLine();
       if (this.lines) this.play(this.lines, clips[line]);
-    } else {
-      void this.describe(this.view, line.text);
+      return;
     }
+    const call: Call = { view: this.view, text: line.text, request: new AbortController() };
+    if (this.current?.view.activeQuestion?.stage === 'price_reveal' &&
+        this.view.activeQuestion?.stage === 'results' &&
+        canFinishAnnouncement(this.current.view, this.view, this.current.text)) {
+      this.afterPrice?.request.abort();
+      this.afterPrice = call;
+    } else {
+      this.stopLine();
+      this.current = call;
+    }
+    void this.describe(call);
   }
 
-  private async describe(view: DisplayView, text: string) {
-    const request = new AbortController();
-    this.pending = request;
-    const timeout = setTimeout(() => request.abort(), 5000);
-    let clip: AudioBuffer | null = null;
+  private async describe(call: Call) {
+    const { view, text, request } = call;
+    const timeout = setTimeout(() => request.abort(), 11_000);
     try {
-      const data = await this.rest.announcement(view.roomCode, view.version, request.signal);
-      if (data && !request.signal.aborted) clip = await this.context.decodeAudioData(data);
-    } catch { /* A local system voice can also read this public line. */ }
+      let data = await this.rest.announcement(view.roomCode, view.version, request.signal);
+      // An unrelated update (e.g. mixer settings) can beat the HTTP request to the server.
+      const latest = this.view;
+      if (!data && !request.signal.aborted && latest && latest.version > view.version &&
+          dialogue(latest) === text && canFinishAnnouncement(view, latest, text)) {
+        data = await this.rest.announcement(view.roomCode, latest.version, request.signal);
+      }
+      call.clip = data && !request.signal.aborted ? await this.context.decodeAudioData(data) : null;
+    } catch { call.clip = null; }
     finally { clearTimeout(timeout); }
-    if (this.pending !== request) return;
-    this.pending = null;
-    if (this.context.state !== 'running') return;
-    if (clip) this.play(clip);
-    else this.readLocally(text);
+    if (this.current === call) this.startCall(call);
+  }
+
+  private startCall(call: Call) {
+    if (call.clip === undefined) return;
+    if (!this.view || this.context.state !== 'running' || !canFinishAnnouncement(call.view, this.view, call.text)) {
+      this.finishLine();
+    } else if (call.clip) this.play(call.clip);
+    else this.readLocally(call.text);
+  }
+
+  private finishLine() {
+    this.current = this.afterPrice;
+    this.afterPrice = null;
+    this.mix();
+    if (this.current) this.startCall(this.current);
   }
 
   private readLocally(text: string) {
     const synth = window.speechSynthesis;
-    if (!synth || !window.SpeechSynthesisUtterance) return;
-    const voices = synth.getVoices().filter(v => v.localService && /^en[-_]/i.test(v.lang));
-    const score = (v: SpeechSynthesisVoice) => (/enhanced|premium|natural|neural/i.test(v.name) ? 4 : 0)
-      + (/en[-_]US/i.test(v.lang) ? 2 : 0) + Number(v.default);
+    if (!synth || !window.SpeechSynthesisUtterance) return this.finishLine();
+    // Never switch to a basic desktop voice or send team names to an online voice.
+    const voices = synth.getVoices().filter(v => v.localService && /^en[-_]/i.test(v.lang)
+      && /enhanced|premium|natural|neural|\bsiri\b/i.test(v.name));
+    const score = (v: SpeechSynthesisVoice) => (/en[-_]US/i.test(v.lang) ? 2 : 0) + Number(v.default);
     const voice = voices.sort((a, b) => score(b) - score(a))[0];
-    if (!voice) return;
+    if (!voice) return this.finishLine();
     const speech = new SpeechSynthesisUtterance(text);
     speech.voice = voice;
     speech.lang = voice.lang;
     speech.volume = this.voiceVolume;
     speech.onend = speech.onerror = () => {
-      if (this.utterance === speech) { this.utterance = null; this.mix(); }
+      if (this.utterance === speech) { this.utterance = null; this.finishLine(); }
     };
     this.utterance = speech;
     this.mix();
-    try { synth.speak(speech); } catch { this.stopLine(); }
+    try { synth.speak(speech); } catch { this.utterance = null; this.finishLine(); }
   }
 
   private play(buffer: AudioBuffer, clip?: { start: number; duration: number }) {
@@ -174,7 +213,7 @@ export class Soundtrack {
     this.speaking = source;
     source.onended = () => {
       source.disconnect();
-      if (this.speaking === source) { this.speaking = null; this.mix(); }
+      if (this.speaking === source) { this.speaking = null; this.finishLine(); }
     };
     this.mix();
     if (clip) source.start(this.context.currentTime + .03, clip.start, clip.duration);
@@ -182,10 +221,12 @@ export class Soundtrack {
   }
 
   private stopLine() {
-    this.pending?.abort();
-    this.pending = null;
-    this.speaking?.stop();
+    this.current?.request.abort();
+    this.afterPrice?.request.abort();
+    this.current = this.afterPrice = null;
+    const source = this.speaking;
     this.speaking = null;
+    source?.stop();
     if (this.utterance) {
       this.utterance = null;
       window.speechSynthesis.cancel();

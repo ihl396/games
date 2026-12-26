@@ -78,7 +78,8 @@ const bidding = catalogueView({ phase: 'question', registrationOpen: false, acti
 const pausedQuestion = catalogueQuestion('single', 'bidding');
 const results = catalogueQuestion('single', 'results');
 const noTeam = catalogueView({ ownTeam: null, players: catalogueView().players.map(player => player.id === 'jordan' ? { ...player, teamId: null } : player), teams: catalogueView().teams.map(team => team.id === 'sleighers' ? { ...team, captainId: 'alex', memberIds: ['alex'] } : team) });
-const stats = { questionsPlayed: 15, bidsPlaced: 60, exactBids: 3, overbids: 12, closestBids: [], biggestOverbids: [], higherLower: { correct: 18, submitted: 24, possible: 24, accuracy: .75 } };
+const questionsPlayed = ROUNDS.reduce((total, round) => total + round.count, 0);
+const stats = { questionsPlayed, bidsPlaced: questionsPlayed * teamIds.length, exactBids: 3, overbids: 12, closestBids: [], biggestOverbids: [], higherLower: { correct: 18, submitted: 24, possible: 24, accuracy: .75 } };
 const finalView = catalogueView({ phase: 'final', registrationOpen: false, final: { step: 'intro', awards: [
   { key: 'pricing_psychic', title: 'Pricing Psychic', teamIds: ['sleighers'], value: 2, metric: 'count' },
   { key: 'christmas_bargain_hunter', title: 'Christmas Bargain Hunter', teamIds: ['grinches'], value: 10, metric: 'count' },

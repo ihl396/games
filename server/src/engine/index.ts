@@ -1,4 +1,4 @@
-import { bidValueSchema, hostCommandSchema, normaliseRoomCode, playerCommandSchema } from '../../../shared/src/index';
+import { bidValueSchema, hostCommandSchema, normaliseRoomCode, playerCommandSchema, ROUNDS } from '../../../shared/src/index';
 import type { HostCommand, PlayerCommand } from '../../../shared/src/index';
 import type { Engine, EngineContext, EngineDependencies, TransitionResult } from '../contracts/engine';
 import type { AuditEntry, RoomState } from '../domain/room-state';
@@ -48,7 +48,7 @@ export function createEngine({ scoring }: EngineDependencies): Engine {
       return guarded(() => {
         const state: RoomState = {
           schemaVersion: 1, roomCode: normaliseRoomCode(input.roomCode), version: 1, createdAt: context.now, updatedAt: context.now, lastSavedAt: context.now,
-          scoreRevision: 0, settings: structuredClone(input.settings), registrationOpen: true, phase: 'lobby', teams: {}, players: {}, lineup: structuredClone(input.lineup),
+          scoreRevision: 0, settings: structuredClone(input.settings), registrationOpen: true, phase: 'lobby', teams: {}, players: {}, lineup: structuredClone(input.lineup), cartSlots: ROUNDS[1].count,
           cursor: null, activeQuestion: null, history: [], scoreLedger: [], tiebreakResults: [], finalStep: null, auditLog: [], commandReceipts: [],
         };
         validateSetup(state);

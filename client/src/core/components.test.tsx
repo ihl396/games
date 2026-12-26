@@ -20,7 +20,7 @@ describe('production kit', () => {
   });
   it('renders original art for all ten team icons and every product category', () => {
     const { container } = render(<ShowTheme>{TEAM_ICON_KEYS.map(icon => <TeamIcon key={icon} icon={icon} colour="blue"/>)}{PRODUCT_CATEGORIES.map(category => <CategoryIllustration key={category} category={category}/>)}</ShowTheme>);
-    expect(container.querySelectorAll('svg')).toHaveLength(21); expect(new Set([...container.querySelectorAll('svg')].slice(0, 10).map(svg => svg.innerHTML)).size).toBe(10);
+    expect(container.querySelectorAll('svg')).toHaveLength(TEAM_ICON_KEYS.length + PRODUCT_CATEGORIES.length); expect(new Set([...container.querySelectorAll('svg')].slice(0, 10).map(svg => svg.innerHTML)).size).toBe(10);
     PRODUCT_CATEGORIES.forEach(category => expect(screen.getByRole('img', { name: `${category.replaceAll('_', ' ')} illustration` })).toBeInTheDocument());
   });
   it('falls back without changing the aspect-ratio wrapper; refuses cross-origin image requests and recovers for a new image', () => {

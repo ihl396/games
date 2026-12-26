@@ -592,5 +592,311 @@
     "method": "product_page",
     "notes": "In stock on the Target US product page. Target listed $3.00 as regular and $2.10 on sale. Photo from https://target.scene7.com/is/image/Target/GUEST_f0fd41b6-fe20-45bf-b559-927f943349ff?wid=1200&hei=1200&fmt=jpeg. Source and local JPEG 1200 × 1200, 85590 bytes.",
     "frozenOn": "2026-12-21"
+  },
+  {
+    "productId": "mazda3-sedan-2-5-s-2027",
+    "sourceUrl": "https://www.mazdausa.com/vehicles/mazda3-sedan",
+    "observedPriceText": "Starting at $24,750",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "2027 Mazda3 Sedan 2.5 S. Mazda USA's 2027 trim selector and MSRP footnote confirm the base price without destination, fees or options. Unmodified 800x450 image from this trim's card at https://www.mazdausa.com/content/dam/musa/vehicle-assets/siteassets/vehicles/2026/mazda3-sedan/04-btv/001-trims/34-jellies/a-2-5-s/trims-and-specs-jellies/my26-m3s-2.5-S.png",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "mazda-mx-5-miata-sport-2027",
+    "sourceUrl": "https://www.mazdausa.com/vehicles/mx-5-miata",
+    "observedPriceText": "Starting at $30,980",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "2027 Mazda MX-5 Miata Sport. Mazda USA's 2027 trim selector and MSRP footnote confirm the base price without destination, fees or options. Unmodified 800x450 image from this trim's card at https://www.mazdausa.com/content/dam/musa/vehicle-assets/siteassets/vehicles/2027/mx-5-st/04-btv/001-trims/trims-and-specs-jellies/my26-MX5_ST_Sport.png",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "mazda-cx-90-turbo-select-2027",
+    "sourceUrl": "https://www.mazdausa.com/vehicles/cx-90",
+    "observedPriceText": "Starting at $39,700",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "2027 Mazda CX-90 3.3 Turbo Select. Mazda USA's 2027 trim selector and MSRP footnote confirm the base price without destination, fees or options. Unmodified 400x225 image from this trim's card at https://www.mazdausa.com/content/dam/musa/vehicle-assets/siteassets/vehicles/2027/cx-90/04-btv/001-trims/profile-jellies/my27-cx90-turbo-select-jet-black-profilev3.1.png",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "callaway-supersoft-white-12-pack",
+    "sourceUrl": "https://www.target.com/p/-/A-14773378",
+    "observedPriceText": "$26.99",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "The white 12-pack was in stock on Target US. Price taken from the product page. Photo from https://target.scene7.com/is/image/Target/GUEST_67701570-0fd8-4e7c-aec3-b764c48fbd8e?wid=1000&hei=1000&fmt=jpeg. Source and local JPEG 1000 × 1000, 65927 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "callaway-chev-soft-left-glove-large",
+    "sourceUrl": "https://www.target.com/p/-/A-16672701",
+    "observedPriceText": "$13.59",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Size L was selected and in stock on Target US. The page gives conflicting materials, so the description omits them. Photo from https://target.scene7.com/is/image/Target/GUEST_e8f9a551-f81c-402c-88b7-87ad2202d336?wid=1000&hei=1000&fmt=jpeg. Source and local JPEG 1000 × 1000, 102702 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "izzo-ultra-lite-stand-bag-black",
+    "sourceUrl": "https://www.target.com/p/-/A-87675949",
+    "observedPriceText": "$160.75",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "The black bag was in stock on Target US, sold and shipped by Forza Sports. Photo from https://target.scene7.com/is/image/Target/GUEST_5b8a2a23-62bb-4f25-b802-428a5e887a9c?wid=1000&hei=1000&fmt=jpeg. Source and local JPEG 1000 × 1000, 196810 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "gosports-classic-putter-right-35-in",
+    "sourceUrl": "https://www.target.com/p/-/A-89142716",
+    "observedPriceText": "$37.99",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "The 35-inch right-handed putter was in stock on Target US, sold and shipped by GoSports. Photo from https://target.scene7.com/is/image/Target/GUEST_d8b9cf98-fe0b-44eb-ac28-dcf8ac3cde33?wid=1000&hei=1000&fmt=jpeg. Source and local JPEG 1000 × 1000, 86113 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "goodfellow-every-wear-tee-black",
+    "sourceUrl": "https://www.target.com/p/-/A-95216446",
+    "observedPriceText": "$10.00",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Selected variant shown in stock on Target US. Photo from https://target.scene7.com/is/image/Target/GUEST_7f9d79c5-8622-435c-ae7e-4debf8f1262b?wid=900&hei=900&fmt=jpeg. Source and local JPEG 900 × 900, 69818 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "levis-straight-jeans-dark-wash",
+    "sourceUrl": "https://www.target.com/p/-/A-81782307",
+    "observedPriceText": "$51.99 reg $64.99",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Selected variant shown in stock on Target US. Use the regular price before the temporary discount. Photo from https://target.scene7.com/is/image/Target/GUEST_d39f390d-1928-4858-917e-5c40515a049c?wid=900&hei=900&fmt=jpeg. Source and local JPEG 900 × 900, 85964 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "33-degrees-holiday-sweater-red",
+    "sourceUrl": "https://www.target.com/p/-/A-1011226955",
+    "observedPriceText": "$35.00",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Selected variant shown in stock on Target US. Photo from https://target.scene7.com/is/image/Target/GUEST_d9612393-ee33-4b59-886c-722ed81211e3?wid=900&hei=900&fmt=jpeg. Source and local JPEG 900 × 900, 170097 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "anna-kaci-star-beanie-red",
+    "sourceUrl": "https://www.target.com/p/-/A-1014104208",
+    "observedPriceText": "$19.99 reg $26.99",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Selected variant shown in stock on Target US. Sold by Anna-Kaci on Target. Use the regular price before the temporary discount. Photo from https://target.scene7.com/is/image/Target/GUEST_595f54e5-630d-4a2a-ba9f-8e69966bed3f?wid=900&hei=900&fmt=jpeg. Source and local JPEG 900 × 900, 155193 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "wondershop-red-reindeer-socks",
+    "sourceUrl": "https://www.target.com/p/-/A-1011089768",
+    "observedPriceText": "$5.00",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Red Reindeer variant in stock on Target US. Photo from https://target.scene7.com/is/image/Target/GUEST_29229b55-b7ea-47a0-b3a8-5c62784abec3?wid=900&hei=900&fmt=jpeg. Source and local JPEG 900 × 900, 72113 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "krusteaz-complete-buttermilk-10-lb",
+    "sourceUrl": "https://sameday.costco.com/store/costco/products/31878-krusteaz-light-fluffy-buttermilk-complete-pancake-mix-4-53-kg",
+    "observedPriceText": "$9.07",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Costco Same-Day listed price without a delivery ZIP. Original 600 × 600 photo from https://www.instacart.com/assets/domains/product-image/file/large_3803f345-e994-4796-9380-da8644f37acb.jpg",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "kirkland-organic-maple-syrup-1-l",
+    "sourceUrl": "https://sameday.costco.com/store/costco/products/19231204-kirkland-signature-organic-maple-syrup-1-l-1-l",
+    "observedPriceText": "$14.74",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Costco Same-Day listed price without a delivery ZIP. Original 600 × 600 photo from https://www.instacart.com/assets/domains/product-image/file/large_d80d3634-e3ed-4988-b0f5-4be1df9b819e.jpg",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "kirkland-cooked-bacon-hickory-1-lb",
+    "sourceUrl": "https://sameday.costco.com/store/costco/products/27213793-kirkland-signature-hickory-wood-smoked-fully-cooked-bacon-16-oz",
+    "observedPriceText": "$10.20",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Costco Same-Day listed price without a delivery ZIP. Original 600 × 600 photo from https://www.instacart.com/assets/domains/product-image/file/large_9569eee7-dc43-43c1-9c0e-feabcaea28d5.jpg",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "kirkland-ancient-grain-granola-35-3-oz",
+    "sourceUrl": "https://sameday.costco.com/store/costco/products/20991482-kirkland-signature-organic-ancient-grain-granola-35-3-oz",
+    "observedPriceText": "$10.09",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Costco Same-Day listed price without a delivery ZIP. Original 600 × 600 photo from https://www.instacart.com/assets/domains/product-image/file/large_46b96cbb-37dc-4328-9ba9-2716401c8415.jpg",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "tropicana-pure-premium-46-oz-3-pack",
+    "sourceUrl": "https://sameday.costco.com/store/costco/products/60486270-tropicana-pure-premium-orange-juice-46-oz-3count",
+    "observedPriceText": "$9.07",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Costco Same-Day listed price without a delivery ZIP. Original 600 × 600 photo from https://www.instacart.com/assets/domains/product-image/file/large_05661deb-e1ad-4c37-be27-ac983724f4d3.jpg",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "doritos-nacho-cheese-9-25-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-14930889",
+    "observedPriceText": "$4.59 ($0.50/ounce)",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Target TCIN 14930889 in stock. Single package price, excluding any multi-buy offer. Main product photo from https://target.scene7.com/is/image/Target/GUEST_bf0ff5de-e003-4c8b-840f-85d39cb32575?wid=900&hei=900&fmt=jpeg",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "haribo-goldbears-5-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-90632097",
+    "observedPriceText": "$1.79 ($0.36/ounce)",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Target TCIN 90632097 in stock. Single package price, excluding any multi-buy offer. Main product photo from https://target.scene7.com/is/image/Target/GUEST_c1fb22fe-51b8-4fb4-b588-543fb2e506e2?wid=900&hei=900&fmt=jpeg",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "gatorade-cool-blue-28-fl-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-84932422",
+    "observedPriceText": "$1.99 ($0.07/fluid ounce)",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Target TCIN 84932422 in stock. Single package price, excluding any multi-buy offer. Main product photo from https://target.scene7.com/is/image/Target/GUEST_ce69300f-a8ca-4cfb-9188-c659bf8eb146?wid=900&hei=900&fmt=jpeg",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "jack-links-original-jerky-2-6-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-13203978",
+    "observedPriceText": "$5.19 ($2.00/ounce)",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Target TCIN 13203978 in stock. Single package price, excluding any multi-buy offer. Main product photo from https://target.scene7.com/is/image/Target/GUEST_d6ced452-c907-4bbd-8aa5-e768075254f1?wid=900&hei=900&fmt=jpeg",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "cheez-it-original-12-4-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-13009781",
+    "observedPriceText": "$4.19 ($0.34/ounce)",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Target TCIN 13009781 in stock. Single package price, excluding any multi-buy offer. Main product photo from https://target.scene7.com/is/image/Target/GUEST_cd80a2d0-439f-4f7c-97cb-11c1ac07c377?wid=900&hei=900&fmt=jpeg",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "nintendo-switch-2-console",
+    "sourceUrl": "https://www.target.com/p/-/A-94693225",
+    "observedPriceText": "$499.99",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Target TCIN 94693225 in stock. Selected standard console with no game or protection plan. Main product photo from https://target.scene7.com/is/image/Target/GUEST_16ab4c0b-af09-4d3e-b1db-5822164fe385?wid=900&hei=900&fmt=jpeg",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "aim-gray-rubber-yoga-mat",
+    "sourceUrl": "https://www.target.com/p/-/A-94409155",
+    "observedPriceText": "$35.00",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Selected variant shown in stock at Target US. Photo from https://target.scene7.com/is/image/Target/GUEST_83cb8844-65ae-49c3-9295-0b38a5bf1816?wid=900&hei=900&fmt=jpeg. Source and local JPEG 900 × 900, 107960 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "aim-gray-dumbbell-12-lb",
+    "sourceUrl": "https://www.target.com/p/-/A-77459818",
+    "observedPriceText": "$18.00",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Selected variant shown in stock at Target US. Photo from https://target.scene7.com/is/image/Target/GUEST_0cfe1be1-bdf7-4b5a-b160-f8552879bd20?wid=900&hei=900&fmt=jpeg. Source and local JPEG 900 × 900, 53655 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "aim-black-segmented-jump-rope",
+    "sourceUrl": "https://www.target.com/p/-/A-90364294",
+    "observedPriceText": "$11.00",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Selected variant shown in stock at Target US. Photo from https://target.scene7.com/is/image/Target/GUEST_3a4f5ac7-c841-46cd-adc8-39cf285ebc64?wid=900&hei=900&fmt=jpeg. Source and local JPEG 900 × 900, 57652 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "aim-navy-foam-roller",
+    "sourceUrl": "https://www.target.com/p/-/A-90364297",
+    "observedPriceText": "$20.00",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Selected variant shown in stock at Target US. Photo from https://target.scene7.com/is/image/Target/GUEST_53fa7fe8-9237-489c-ba56-a5ec07c66b50?wid=900&hei=900&fmt=jpeg. Source and local JPEG 900 × 900, 100528 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "owala-freesip-read-my-lips-24-oz",
+    "sourceUrl": "https://www.target.com/p/-/A-94894803",
+    "observedPriceText": "$29.99",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Selected variant shown in stock at Target US. Photo from https://target.scene7.com/is/image/Target/GUEST_dd13eaca-bd07-4d39-bd4d-3878aee0360d?wid=900&hei=900&fmt=jpeg. Source and local JPEG 900 × 900, 34100 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "bose-soundlink-micro-gen-two-black",
+    "sourceUrl": "https://www.target.com/p/-/A-94735772",
+    "observedPriceText": "$79.99 reg $129.99",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "Selected variant shown in stock at Target US. Use the regular price before the temporary discount. Photo from https://target.scene7.com/is/image/Target/GUEST_5c4d33c8-14d6-4377-914d-062c2e03fef8?wid=900&hei=900&fmt=jpeg. Source and local JPEG 900 × 900, 65952 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "roku-streaming-stick-hd-2025",
+    "sourceUrl": "https://www.target.com/p/-/A-94570936",
+    "observedPriceText": "$19.99 reg $39.99",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Target listed $39.99 as regular and $19.99 on sale. Photo from https://target.scene7.com/is/image/Target/GUEST_32a7573b-94cf-4e70-8f37-798e08b7948d?wid=1000&hei=1000&fmt=jpeg. Source and local JPEG 1000 × 1000, 111319 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "ti-84-plus-ce-black",
+    "sourceUrl": "https://www.target.com/p/-/A-82545755",
+    "observedPriceText": "$110.44",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Photo from https://target.scene7.com/is/image/Target/GUEST_4e3e9c1a-de32-4b29-a0e4-b72175784a43?wid=1000&hei=1000&fmt=jpeg. Source and local JPEG 1000 × 1000, 87275 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "apple-airtag-second-gen-single",
+    "sourceUrl": "https://www.target.com/p/-/A-85990992",
+    "observedPriceText": "$24.99 reg $29.99",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Target listed $29.99 as regular and $24.99 on sale. Photo from https://target.scene7.com/is/image/Target/GUEST_20ed1850-f057-4cf2-8eff-196bfa4a9dfb?wid=1000&hei=1000&fmt=jpeg. Source and local JPEG 1000 × 1000, 67651 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "beats-solo-buds-matte-black",
+    "sourceUrl": "https://www.target.com/p/-/A-92146817",
+    "observedPriceText": "$69.99 reg $79.99",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Target listed $79.99 as regular and $69.99 on sale. Photo from https://target.scene7.com/is/image/Target/GUEST_4c9ad2a5-f3cb-46c1-97f4-cb5af248b57a?wid=1000&hei=1000&fmt=jpeg. Source and local JPEG 1000 × 1000, 29729 bytes.",
+    "frozenOn": "2026-12-25"
+  },
+  {
+    "productId": "anker-dual-port-charger-20w-black",
+    "sourceUrl": "https://www.target.com/p/-/A-95051935",
+    "observedPriceText": "$12.99",
+    "observedAt": "2026-12-25",
+    "method": "product_page",
+    "notes": "In stock on the Target US product page. Photo from https://target.scene7.com/is/image/Target/GUEST_6832b1b6-8607-4092-91a4-572c1deef8da?wid=1000&hei=1000&fmt=jpeg. Source and local JPEG 1000 × 1000, 76624 bytes.",
+    "frozenOn": "2026-12-25"
   }
 ]

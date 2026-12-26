@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedOn": "2026-12-21",
+  "generatedOn": "2026-12-25",
   "products": [
     {
       "id": "tide-original-he-158-fl-oz-126-loads",
@@ -1548,6 +1548,775 @@
       "imageCredit": "target.scene7.com",
       "category": "christmas_decor",
       "difficulty": 2
+    },
+    {
+      "id": "mazda3-sedan-2-5-s-2027",
+      "name": "2027 Mazda3 Sedan 2.5 S",
+      "brand": "Mazda",
+      "model": "Mazda3 Sedan 2.5 S",
+      "description": "A compact sedan with a four-cylinder engine.",
+      "packageSize": "US base MSRP · no destination fee or options",
+      "specs": [
+        "186 hp · 2.5 L",
+        "Blind spot monitoring"
+      ],
+      "priceCents": 2475000,
+      "retailer": "Mazda USA",
+      "sourceUrl": "https://www.mazdausa.com/vehicles/mazda3-sedan",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": "US starting MSRP for the 2027 base trim. Excludes destination, tax, title, license and optional equipment.",
+      "needsRecheck": false,
+      "image": "mazda3-sedan-2-5-s-2027.png",
+      "imageCredit": "www.mazdausa.com",
+      "category": "cars",
+      "difficulty": 3
+    },
+    {
+      "id": "mazda-mx-5-miata-sport-2027",
+      "name": "2027 Mazda MX-5 Miata Sport",
+      "brand": "Mazda",
+      "model": "MX-5 Miata Sport",
+      "description": "A two-seat convertible with a manual transmission.",
+      "packageSize": "US base MSRP · no destination fee or options",
+      "specs": [
+        "Soft top",
+        "16-inch alloy wheels"
+      ],
+      "priceCents": 3098000,
+      "retailer": "Mazda USA",
+      "sourceUrl": "https://www.mazdausa.com/vehicles/mx-5-miata",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": "US starting MSRP for the 2027 base trim. Excludes destination, tax, title, license and optional equipment.",
+      "needsRecheck": false,
+      "image": "mazda-mx-5-miata-sport-2027.png",
+      "imageCredit": "www.mazdausa.com",
+      "category": "cars",
+      "difficulty": 4
+    },
+    {
+      "id": "mazda-cx-90-turbo-select-2027",
+      "name": "2027 Mazda CX-90 3.3 Turbo Select",
+      "brand": "Mazda",
+      "model": "CX-90 3.3 Turbo Select",
+      "description": "A three-row SUV with a turbocharged inline-six engine.",
+      "packageSize": "US base MSRP · no destination fee or options",
+      "specs": [
+        "280 hp · all-wheel drive",
+        "Seats up to eight"
+      ],
+      "priceCents": 3970000,
+      "retailer": "Mazda USA",
+      "sourceUrl": "https://www.mazdausa.com/vehicles/cx-90",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": "US starting MSRP for the 2027 base trim. Excludes destination, tax, title, license and optional equipment.",
+      "needsRecheck": false,
+      "image": "mazda-cx-90-turbo-select-2027.png",
+      "imageCredit": "www.mazdausa.com",
+      "category": "cars",
+      "difficulty": 4
+    },
+    {
+      "id": "callaway-supersoft-white-12-pack",
+      "name": "Callaway Supersoft Golf Balls — White, 12 pack",
+      "brand": "Callaway",
+      "model": "14773378",
+      "description": "A dozen soft-feel golf balls with a low-compression core.",
+      "packageSize": "12 white golf balls",
+      "specs": [
+        "Two-piece construction",
+        "Ionomer cover"
+      ],
+      "priceCents": 2699,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-14773378",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "callaway-supersoft-white-12-pack.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "golf",
+      "difficulty": 2
+    },
+    {
+      "id": "callaway-chev-soft-left-glove-large",
+      "name": "Callaway Chev Soft Golf Glove — Left Hand, Large",
+      "brand": "Callaway",
+      "model": "16672701",
+      "description": "A white golf glove with an adjustable wrist strap.",
+      "packageSize": "1 left-hand glove, size L",
+      "specs": [
+        "Perforated palm and fingers",
+        "Hook-and-loop closure"
+      ],
+      "priceCents": 1359,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-16672701",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "callaway-chev-soft-left-glove-large.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "golf",
+      "difficulty": 2
+    },
+    {
+      "id": "izzo-ultra-lite-stand-bag-black",
+      "name": "Izzo Ultra-Lite Golf Stand Bag — Black",
+      "brand": "Izzo Golf",
+      "model": "87675949",
+      "description": "A golf bag with folding legs and two shoulder straps.",
+      "packageSize": "1 black stand bag",
+      "specs": [
+        "Four-way club divider",
+        "Waterproof pocket for valuables"
+      ],
+      "priceCents": 16075,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-87675949",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "izzo-ultra-lite-stand-bag-black.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "golf",
+      "difficulty": 4
+    },
+    {
+      "id": "gosports-classic-putter-right-35-in",
+      "name": "GoSports Classic Golf Putter — Right-Handed, 35 in",
+      "brand": "GoSports",
+      "model": "89142716",
+      "description": "A right-handed blade putter with a textured grip.",
+      "packageSize": "1 putter, 35 in",
+      "specs": [
+        "Milled metal face",
+        "Adult length"
+      ],
+      "priceCents": 3799,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-89142716",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "gosports-classic-putter-right-35-in.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "golf",
+      "difficulty": 3
+    },
+    {
+      "id": "goodfellow-every-wear-tee-black",
+      "name": "Goodfellow Every Wear T-Shirt — Black",
+      "brand": "Goodfellow & Co",
+      "model": "TCIN 95216446",
+      "description": "A short-sleeve crewneck in black cotton jersey.",
+      "packageSize": "1 men's T-shirt, size S",
+      "specs": [
+        "100% cotton",
+        "Standard fit"
+      ],
+      "priceCents": 1000,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-95216446",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "goodfellow-every-wear-tee-black.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "clothing",
+      "difficulty": 1
+    },
+    {
+      "id": "levis-straight-jeans-dark-wash",
+      "name": "Levi’s 505 Straight-Leg Jeans — Dark Wash",
+      "brand": "Levi’s",
+      "model": "TCIN 81782307",
+      "description": "Regular-fit jeans with a straight leg and room through the thigh.",
+      "packageSize": "1 pair of men's jeans, 33 × 30",
+      "specs": [
+        "Zip fly",
+        "Five pockets"
+      ],
+      "priceCents": 6499,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-81782307",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": "Use the regular price before the temporary discount.",
+      "needsRecheck": false,
+      "image": "levis-straight-jeans-dark-wash.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "clothing",
+      "difficulty": 3
+    },
+    {
+      "id": "33-degrees-holiday-sweater-red",
+      "name": "33 Degrees Christmas Sweater — Dark Red",
+      "brand": "33 Degrees",
+      "model": "TCIN 1011226955",
+      "description": "A red pullover with embroidered holiday greetings.",
+      "packageSize": "1 women’s sweater, size XXS",
+      "specs": [
+        "Mock neck",
+        "Acrylic knit",
+        "Ribbed cuffs"
+      ],
+      "priceCents": 3500,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-1011226955",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "33-degrees-holiday-sweater-red.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "clothing",
+      "difficulty": 2
+    },
+    {
+      "id": "anna-kaci-star-beanie-red",
+      "name": "Anna-Kaci Star Beanie — Red",
+      "brand": "Anna-Kaci",
+      "model": "TCIN 1014104208",
+      "description": "A ribbed winter hat with gold-colored star studs.",
+      "packageSize": "1 women’s beanie",
+      "specs": [
+        "Folded cuff",
+        "About 9 inches tall"
+      ],
+      "priceCents": 2699,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-1014104208",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": "Sold by Anna-Kaci on Target. Use the regular price before the temporary discount.",
+      "needsRecheck": false,
+      "image": "anna-kaci-star-beanie-red.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "clothing",
+      "difficulty": 3
+    },
+    {
+      "id": "wondershop-red-reindeer-socks",
+      "name": "Wondershop Reindeer Crew Socks — Red",
+      "brand": "Wondershop",
+      "model": "TCIN 1011089768",
+      "description": "A pair of red crew socks with white reindeer and snowflakes.",
+      "packageSize": "1 pair of men’s socks, size 6–12",
+      "specs": [
+        "Stretch knit",
+        "Banded cuffs",
+        "Machine washable"
+      ],
+      "priceCents": 500,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-1011089768",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "wondershop-red-reindeer-socks.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "clothing",
+      "difficulty": 1
+    },
+    {
+      "id": "krusteaz-complete-buttermilk-10-lb",
+      "name": "Krusteaz Complete Buttermilk Pancake Mix — 10 lb",
+      "brand": "Krusteaz",
+      "model": "7874",
+      "description": "Complete mix for buttermilk pancakes.",
+      "packageSize": "10 lb",
+      "specs": [
+        "Just add water",
+        "Family-size bag"
+      ],
+      "priceCents": 907,
+      "retailer": "Costco Same-Day",
+      "sourceUrl": "https://sameday.costco.com/store/costco/products/31878-krusteaz-light-fluffy-buttermilk-complete-pancake-mix-4-53-kg",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": true,
+      "priceNote": "Costco Same-Day via Instacart. Membership pricing varies by location and can differ from warehouse prices.",
+      "needsRecheck": false,
+      "image": "krusteaz-complete-buttermilk-10-lb.jpg",
+      "imageCredit": "www.instacart.com",
+      "category": "grocery",
+      "difficulty": 3
+    },
+    {
+      "id": "kirkland-organic-maple-syrup-1-l",
+      "name": "Kirkland Organic Pure Maple Syrup — 33.8 oz",
+      "brand": "Kirkland Signature",
+      "model": "679131",
+      "description": "Pure organic maple syrup.",
+      "packageSize": "1 L (33.8 fl oz)",
+      "specs": [
+        "Grade A",
+        "Amber color"
+      ],
+      "priceCents": 1474,
+      "retailer": "Costco Same-Day",
+      "sourceUrl": "https://sameday.costco.com/store/costco/products/19231204-kirkland-signature-organic-maple-syrup-1-l-1-l",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": true,
+      "priceNote": "Costco Same-Day via Instacart. Membership pricing varies by location and can differ from warehouse prices.",
+      "needsRecheck": false,
+      "image": "kirkland-organic-maple-syrup-1-l.jpg",
+      "imageCredit": "www.instacart.com",
+      "category": "grocery",
+      "difficulty": 3
+    },
+    {
+      "id": "kirkland-cooked-bacon-hickory-1-lb",
+      "name": "Kirkland Fully Cooked Bacon — 1 lb",
+      "brand": "Kirkland Signature",
+      "model": "1601187",
+      "description": "Hickory wood smoked bacon.",
+      "packageSize": "1 lb",
+      "specs": [
+        "Fully cooked",
+        "Sliced bacon"
+      ],
+      "priceCents": 1020,
+      "retailer": "Costco Same-Day",
+      "sourceUrl": "https://sameday.costco.com/store/costco/products/27213793-kirkland-signature-hickory-wood-smoked-fully-cooked-bacon-16-oz",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": true,
+      "priceNote": "Costco Same-Day via Instacart. Membership pricing varies by location and can differ from warehouse prices.",
+      "needsRecheck": false,
+      "image": "kirkland-cooked-bacon-hickory-1-lb.jpg",
+      "imageCredit": "www.instacart.com",
+      "category": "grocery",
+      "difficulty": 3
+    },
+    {
+      "id": "kirkland-ancient-grain-granola-35-3-oz",
+      "name": "Kirkland Organic Ancient Grain Granola — 35.3 oz",
+      "brand": "Kirkland Signature",
+      "model": "2222019",
+      "description": "Organic granola made with ancient grains.",
+      "packageSize": "35.3 oz",
+      "specs": [
+        "Organic",
+        "Ready to eat"
+      ],
+      "priceCents": 1009,
+      "retailer": "Costco Same-Day",
+      "sourceUrl": "https://sameday.costco.com/store/costco/products/20991482-kirkland-signature-organic-ancient-grain-granola-35-3-oz",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": true,
+      "priceNote": "Costco Same-Day via Instacart. Membership pricing varies by location and can differ from warehouse prices.",
+      "needsRecheck": false,
+      "image": "kirkland-ancient-grain-granola-35-3-oz.jpg",
+      "imageCredit": "www.instacart.com",
+      "category": "grocery",
+      "difficulty": 3
+    },
+    {
+      "id": "tropicana-pure-premium-46-oz-3-pack",
+      "name": "Tropicana Pure Premium Orange Juice — 3 × 46 oz",
+      "brand": "Tropicana",
+      "model": "1731084",
+      "description": "A three-pack of Pure Premium orange juice.",
+      "packageSize": "3 × 46 fl oz",
+      "specs": [
+        "Three bottles",
+        "138 fl oz total"
+      ],
+      "priceCents": 907,
+      "retailer": "Costco Same-Day",
+      "sourceUrl": "https://sameday.costco.com/store/costco/products/60486270-tropicana-pure-premium-orange-juice-46-oz-3count",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": true,
+      "priceNote": "Costco Same-Day via Instacart. Membership pricing varies by location and can differ from warehouse prices.",
+      "needsRecheck": false,
+      "image": "tropicana-pure-premium-46-oz-3-pack.jpg",
+      "imageCredit": "www.instacart.com",
+      "category": "grocery",
+      "difficulty": 3
+    },
+    {
+      "id": "doritos-nacho-cheese-9-25-oz",
+      "name": "Doritos Nacho Cheese Chips — 9.25 oz",
+      "brand": "Doritos",
+      "model": null,
+      "description": "A bag of nacho cheese tortilla chips.",
+      "packageSize": "9.25 oz bag",
+      "specs": [],
+      "priceCents": 459,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-14930889",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": "Price for one package. Multi-buy offers excluded.",
+      "needsRecheck": false,
+      "image": "doritos-nacho-cheese-9-25-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 2
+    },
+    {
+      "id": "haribo-goldbears-5-oz",
+      "name": "Haribo Goldbears — 5 oz",
+      "brand": "Haribo",
+      "model": null,
+      "description": "A bag of assorted fruit-flavored gummy bears.",
+      "packageSize": "5 oz bag",
+      "specs": [],
+      "priceCents": 179,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-90632097",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "haribo-goldbears-5-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 2
+    },
+    {
+      "id": "gatorade-cool-blue-28-fl-oz",
+      "name": "Gatorade Cool Blue — 28 fl oz",
+      "brand": "Gatorade",
+      "model": null,
+      "description": "One bottle of Cool Blue sports drink.",
+      "packageSize": "28 fl oz bottle",
+      "specs": [],
+      "priceCents": 199,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-84932422",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "gatorade-cool-blue-28-fl-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 2
+    },
+    {
+      "id": "jack-links-original-jerky-2-6-oz",
+      "name": "Jack Link’s Original Beef Jerky — 2.6 oz",
+      "brand": "Jack Link’s",
+      "model": null,
+      "description": "A bag of smoked beef jerky in the original flavor.",
+      "packageSize": "2.6 oz bag",
+      "specs": [],
+      "priceCents": 519,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-13203978",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "jack-links-original-jerky-2-6-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 3
+    },
+    {
+      "id": "cheez-it-original-12-4-oz",
+      "name": "Cheez-It Original Crackers — 12.4 oz",
+      "brand": "Cheez-It",
+      "model": null,
+      "description": "A box of square baked cheese crackers.",
+      "packageSize": "12.4 oz box",
+      "specs": [],
+      "priceCents": 419,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-13009781",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": "Price for one package. Multi-buy offers excluded.",
+      "needsRecheck": false,
+      "image": "cheez-it-original-12-4-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "grocery",
+      "difficulty": 2
+    },
+    {
+      "id": "nintendo-switch-2-console",
+      "name": "Nintendo Switch 2 Console",
+      "brand": "Nintendo",
+      "model": "Switch 2",
+      "description": "The standard handheld and TV console with magnetic Joy-Con 2 controllers.",
+      "packageSize": "1 console · 256 GB",
+      "specs": [
+        "Joy-Con 2 controllers",
+        "No game bundle"
+      ],
+      "priceCents": 49999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-94693225",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "nintendo-switch-2-console.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "electronics",
+      "difficulty": 3
+    },
+    {
+      "id": "aim-gray-rubber-yoga-mat",
+      "name": "All in Motion Rubber Yoga Mat — Gray",
+      "brand": "All in Motion",
+      "model": "TCIN 94409155",
+      "description": "A foldable gray mat for yoga and floor exercises.",
+      "packageSize": "1 mat, 68 × 26 inches",
+      "specs": [
+        "Natural rubber",
+        "5 mm thick"
+      ],
+      "priceCents": 3500,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-94409155",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "aim-gray-rubber-yoga-mat.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "household",
+      "difficulty": 2
+    },
+    {
+      "id": "aim-gray-dumbbell-12-lb",
+      "name": "All in Motion Dumbbell — 12 lb",
+      "brand": "All in Motion",
+      "model": "TCIN 77459818",
+      "description": "One gray dumbbell with an iron core and flat-sided ends.",
+      "packageSize": "1 dumbbell, 12 lb",
+      "specs": [
+        "PVC coating",
+        "Sold individually"
+      ],
+      "priceCents": 1800,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-77459818",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "aim-gray-dumbbell-12-lb.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "household",
+      "difficulty": 2
+    },
+    {
+      "id": "aim-black-segmented-jump-rope",
+      "name": "All in Motion Segmented Jump Rope",
+      "brand": "All in Motion",
+      "model": "TCIN 90364294",
+      "description": "A black jump rope with short plastic segments.",
+      "packageSize": "1 rope, 9 feet",
+      "specs": [
+        "Plastic handles",
+        "Black finish"
+      ],
+      "priceCents": 1100,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-90364294",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "aim-black-segmented-jump-rope.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "household",
+      "difficulty": 2
+    },
+    {
+      "id": "aim-navy-foam-roller",
+      "name": "All in Motion Foam Roller — Navy",
+      "brand": "All in Motion",
+      "model": "TCIN 90364297",
+      "description": "A navy roller with a raised pattern for post-workout massage.",
+      "packageSize": "1 roller, 18 inches",
+      "specs": [
+        "Medium-firm foam",
+        "Textured surface"
+      ],
+      "priceCents": 2000,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-90364297",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "aim-navy-foam-roller.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "household",
+      "difficulty": 2
+    },
+    {
+      "id": "owala-freesip-read-my-lips-24-oz",
+      "name": "Owala FreeSip Water Bottle — 24 fl oz",
+      "brand": "Owala",
+      "model": "TCIN 94894803",
+      "description": "An insulated steel bottle in the Read My Lips color.",
+      "packageSize": "1 bottle, 24 fl oz",
+      "specs": [
+        "Built-in straw",
+        "Carry handle"
+      ],
+      "priceCents": 2999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-94894803",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "owala-freesip-read-my-lips-24-oz.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "household",
+      "difficulty": 2
+    },
+    {
+      "id": "bose-soundlink-micro-gen-two-black",
+      "name": "Bose SoundLink Micro — 2nd Gen",
+      "brand": "Bose",
+      "model": "TCIN 94735772",
+      "description": "A palm-sized black Bluetooth speaker with a carrying strap.",
+      "packageSize": "1 portable speaker",
+      "specs": [
+        "IP67 water and dust resistance",
+        "About 4 inches wide"
+      ],
+      "priceCents": 12999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-94735772",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": "Use the regular price before the temporary discount.",
+      "needsRecheck": false,
+      "image": "bose-soundlink-micro-gen-two-black.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "electronics",
+      "difficulty": 3
+    },
+    {
+      "id": "roku-streaming-stick-hd-2025",
+      "name": "Roku Streaming Stick HD — 2025",
+      "brand": "Roku",
+      "model": "94570936",
+      "description": "A pocket-sized streaming player that plugs into a TV.",
+      "packageSize": "1 HD stick and voice remote",
+      "specs": [
+        "1080p video",
+        "HDMI connection"
+      ],
+      "priceCents": 3999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-94570936",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": "Target listed $39.99 as regular and $19.99 on sale.",
+      "needsRecheck": false,
+      "image": "roku-streaming-stick-hd-2025.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "electronics",
+      "difficulty": 2
+    },
+    {
+      "id": "ti-84-plus-ce-black",
+      "name": "TI-84 Plus CE Graphing Calculator — Black",
+      "brand": "Texas Instruments",
+      "model": "82545755",
+      "description": "A handheld calculator with a full-color graphing screen.",
+      "packageSize": "1 black calculator",
+      "specs": [
+        "Rechargeable battery",
+        "Built-in programming tools"
+      ],
+      "priceCents": 11044,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-82545755",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "ti-84-plus-ce-black.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "electronics",
+      "difficulty": 4
+    },
+    {
+      "id": "apple-airtag-second-gen-single",
+      "name": "Apple AirTag — 2nd Generation",
+      "brand": "Apple",
+      "model": "85990992",
+      "description": "A small tracker for finding misplaced items with the Find My app.",
+      "packageSize": "1 AirTag",
+      "specs": [
+        "Bluetooth and Ultra Wideband",
+        "Replaceable battery"
+      ],
+      "priceCents": 2999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-85990992",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": "Target listed $29.99 as regular and $24.99 on sale.",
+      "needsRecheck": false,
+      "image": "apple-airtag-second-gen-single.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "electronics",
+      "difficulty": 2
+    },
+    {
+      "id": "beats-solo-buds-matte-black",
+      "name": "Beats Solo Buds — Matte Black",
+      "brand": "Beats",
+      "model": "92146817",
+      "description": "Wireless earbuds in a compact carrying case.",
+      "packageSize": "1 pair of earbuds with case",
+      "specs": [
+        "Four ear tip sizes",
+        "Up to 18 hours of listening"
+      ],
+      "priceCents": 7999,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-92146817",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": "Target listed $79.99 as regular and $69.99 on sale.",
+      "needsRecheck": false,
+      "image": "beats-solo-buds-matte-black.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "electronics",
+      "difficulty": 3
+    },
+    {
+      "id": "anker-dual-port-charger-20w-black",
+      "name": "Anker 20W Dual-Port Charger — Black",
+      "brand": "Anker",
+      "model": "95051935",
+      "description": "A plug-in wall charger with two ports and a cable.",
+      "packageSize": "1 charger and 1 USB-C cable",
+      "specs": [
+        "USB-A and USB-C ports",
+        "20 watts maximum output"
+      ],
+      "priceCents": 1299,
+      "retailer": "Target",
+      "sourceUrl": "https://www.target.com/p/-/A-95051935",
+      "verifiedOn": "2026-12-25",
+      "membershipPricing": false,
+      "priceNote": null,
+      "needsRecheck": false,
+      "image": "anker-dual-port-charger-20w-black.jpg",
+      "imageCredit": "target.scene7.com",
+      "category": "electronics",
+      "difficulty": 3
     }
   ],
   "questions": [
@@ -1916,6 +2685,198 @@
           "quantity": 1
         }
       ]
+    },
+    {
+      "id": "single-mazda3-sedan-2-5-s-2027",
+      "type": "single",
+      "productId": "mazda3-sedan-2-5-s-2027"
+    },
+    {
+      "id": "cart-christmas-wardrobe",
+      "type": "cart",
+      "title": "The Christmas Wardrobe",
+      "subtitle": "Five pieces from Target, from beanie to socks",
+      "items": [
+        {
+          "productId": "goodfellow-every-wear-tee-black",
+          "quantity": 1
+        },
+        {
+          "productId": "levis-straight-jeans-dark-wash",
+          "quantity": 1
+        },
+        {
+          "productId": "33-degrees-holiday-sweater-red",
+          "quantity": 1
+        },
+        {
+          "productId": "anna-kaci-star-beanie-red",
+          "quantity": 1
+        },
+        {
+          "productId": "wondershop-red-reindeer-socks",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "higher-lower-callaway-chev-soft-left-glove-large",
+      "type": "higher_lower",
+      "productId": "callaway-chev-soft-left-glove-large",
+      "proposedPriceCents": 1699
+    },
+    {
+      "id": "higher-lower-mazda-mx-5-miata-sport-2027",
+      "type": "higher_lower",
+      "productId": "mazda-mx-5-miata-sport-2027",
+      "proposedPriceCents": 2499500
+    },
+    {
+      "id": "showcase-golf-getaway",
+      "type": "showcase",
+      "title": "The Golf Getaway",
+      "subtitle": "Golf balls, a putter, a stand bag and a brand-new SUV at base MSRP",
+      "items": [
+        {
+          "productId": "callaway-supersoft-white-12-pack",
+          "quantity": 1
+        },
+        {
+          "productId": "gosports-classic-putter-right-35-in",
+          "quantity": 1
+        },
+        {
+          "productId": "izzo-ultra-lite-stand-bag-black",
+          "quantity": 1
+        },
+        {
+          "productId": "mazda-cx-90-turbo-select-2027",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "single-nintendo-switch-2-console",
+      "type": "single",
+      "productId": "nintendo-switch-2-console"
+    },
+    {
+      "id": "cart-road-trip-snacks",
+      "type": "cart",
+      "title": "Road Trip Snacks",
+      "subtitle": "Five snacks and drinks from Target",
+      "items": [
+        {
+          "productId": "doritos-nacho-cheese-9-25-oz",
+          "quantity": 1
+        },
+        {
+          "productId": "haribo-goldbears-5-oz",
+          "quantity": 1
+        },
+        {
+          "productId": "gatorade-cool-blue-28-fl-oz",
+          "quantity": 1
+        },
+        {
+          "productId": "jack-links-original-jerky-2-6-oz",
+          "quantity": 1
+        },
+        {
+          "productId": "cheez-it-original-12-4-oz",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "cart-home-gym",
+      "type": "cart",
+      "title": "Home Gym Starter Kit",
+      "subtitle": "Five workout essentials from Target, including one dumbbell",
+      "items": [
+        {
+          "productId": "aim-gray-rubber-yoga-mat",
+          "quantity": 1
+        },
+        {
+          "productId": "aim-gray-dumbbell-12-lb",
+          "quantity": 1
+        },
+        {
+          "productId": "aim-black-segmented-jump-rope",
+          "quantity": 1
+        },
+        {
+          "productId": "aim-navy-foam-roller",
+          "quantity": 1
+        },
+        {
+          "productId": "owala-freesip-read-my-lips-24-oz",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "cart-tech-gifts",
+      "type": "cart",
+      "title": "Tech Gifts",
+      "subtitle": "Five gadgets from Target",
+      "items": [
+        {
+          "productId": "roku-streaming-stick-hd-2025",
+          "quantity": 1
+        },
+        {
+          "productId": "ti-84-plus-ce-black",
+          "quantity": 1
+        },
+        {
+          "productId": "apple-airtag-second-gen-single",
+          "quantity": 1
+        },
+        {
+          "productId": "beats-solo-buds-matte-black",
+          "quantity": 1
+        },
+        {
+          "productId": "anker-dual-port-charger-20w-black",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "cart-costco-breakfast",
+      "type": "cart",
+      "title": "Costco Christmas Breakfast",
+      "subtitle": "Costco Same-Day membership prices via Instacart",
+      "items": [
+        {
+          "productId": "krusteaz-complete-buttermilk-10-lb",
+          "quantity": 1
+        },
+        {
+          "productId": "kirkland-organic-maple-syrup-1-l",
+          "quantity": 1
+        },
+        {
+          "productId": "kirkland-cooked-bacon-hickory-1-lb",
+          "quantity": 1
+        },
+        {
+          "productId": "kirkland-ancient-grain-granola-35-3-oz",
+          "quantity": 1
+        },
+        {
+          "productId": "tropicana-pure-premium-46-oz-3-pack",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "id": "higher-lower-bose-soundlink-micro-gen-two-black",
+      "type": "higher_lower",
+      "productId": "bose-soundlink-micro-gen-two-black",
+      "proposedPriceCents": 15999
     }
   ],
   "lineup": {
@@ -1924,57 +2885,68 @@
         "id": "round1",
         "type": "single",
         "questionIds": [
-          "single-tide-original-he-158-fl-oz-126-loads",
-          "single-dawn-powerwash-fresh-16-fl-oz",
-          "single-kerrygold-salted-foil-8-oz",
-          "single-purina-one-chicken-rice-31-1-lb",
-          "single-oral-b-pro-1000-black"
+          "single-theragun-mini-gen-3-black",
+          "single-ikea-frakta-large-blue-bag-19-gal",
+          "single-nintendo-switch-2-console",
+          "single-fujifilm-instax-mini-12-mint",
+          "single-mazda3-sedan-2-5-s-2027"
         ]
       },
       {
         "id": "round2",
         "type": "cart",
         "questionIds": [
-          "cart-christmas-dinner",
-          "cart-party-supplies",
-          "cart-costco-haul"
+          "cart-christmas-wardrobe",
+          "cart-home-gym",
+          "cart-tech-gifts",
+          "cart-costco-breakfast",
+          "cart-road-trip-snacks"
         ]
       },
       {
         "id": "round3",
         "type": "higher_lower",
         "questionIds": [
-          "higher-lower-le-creuset-dutch-5-5-qt-cerise",
-          "higher-lower-simplehuman-step-45-l-brushed",
-          "higher-lower-yeti-tundra-45-white",
-          "higher-lower-plufl-human-bed-blush-xl",
-          "higher-lower-revolution-r180-connect-toastie-black",
-          "higher-lower-melissa-doug-giant-lion"
+          "higher-lower-ikea-produkt-milk-frother-black",
+          "higher-lower-bose-soundlink-micro-gen-two-black",
+          "higher-lower-callaway-chev-soft-left-glove-large",
+          "higher-lower-ikea-upphetta-french-press-off-white-34-oz",
+          "higher-lower-mazda-mx-5-miata-sport-2027",
+          "higher-lower-alessi-merdolino-brown"
         ]
       },
       {
         "id": "round4",
         "type": "showcase",
         "questionIds": [
-          "showcase-christmas-home-upgrade"
+          "showcase-golf-getaway"
         ]
       }
     ],
     "backups": [
+      "single-tide-original-he-158-fl-oz-126-loads",
+      "single-dawn-powerwash-fresh-16-fl-oz",
+      "single-kerrygold-salted-foil-8-oz",
+      "single-purina-one-chicken-rice-31-1-lb",
+      "single-oral-b-pro-1000-black",
       "single-cascade-platinum-plus-fresh-19-count",
       "single-graza-drizzle-finishing-500-ml",
       "single-ninja-pro-air-fryer-5-qt-bone",
+      "cart-christmas-dinner",
+      "cart-party-supplies",
+      "cart-costco-haul",
       "cart-christmas-movie-night",
-      "higher-lower-alessi-merdolino-brown",
+      "higher-lower-le-creuset-dutch-5-5-qt-cerise",
+      "higher-lower-simplehuman-step-45-l-brushed",
+      "higher-lower-yeti-tundra-45-white",
+      "higher-lower-plufl-human-bed-blush-xl",
+      "higher-lower-revolution-r180-connect-toastie-black",
+      "higher-lower-melissa-doug-giant-lion",
       "higher-lower-shun-classic-chef-knife-8-in-ebony",
-      "single-ikea-frakta-large-blue-bag-19-gal",
-      "single-fujifilm-instax-mini-12-mint",
+      "showcase-christmas-home-upgrade",
       "single-ikea-vinterfint-santa-jar-red-34-oz",
-      "single-theragun-mini-gen-3-black",
       "single-ikea-raskog-cart-beige-yellow-24-in",
       "cart-stocking-stuffers",
-      "higher-lower-ikea-upphetta-french-press-off-white-34-oz",
-      "higher-lower-ikea-produkt-milk-frother-black",
       "higher-lower-ikea-vinterfint-santa-decoration-red-29-in",
       "higher-lower-ikea-vappeby-speaker-waterproof-pink",
       "higher-lower-sony-wh-ch520-black",
@@ -1982,11 +2954,11 @@
       "showcase-reading-nook"
     ],
     "tiebreakers": [
-      "tiebreaker-simplehuman-pet-can-medium-brushed",
+      "tiebreaker-ember-mug-3-black-14-oz",
+      "tiebreaker-lego-botanical-wreath-10340",
       "tiebreaker-alessi-juicy-salif-polished",
       "tiebreaker-dyson-nural-plum-copper",
-      "tiebreaker-lego-botanical-wreath-10340",
-      "tiebreaker-ember-mug-3-black-14-oz"
+      "tiebreaker-simplehuman-pet-can-medium-brushed"
     ]
   }
 }

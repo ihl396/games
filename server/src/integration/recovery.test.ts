@@ -181,7 +181,8 @@ it('restarts mid-bidding with the same credentials and a paused countdown, prese
     await game.command({ type: 'timer.resume' });
     success(await captains[1]!.player({ type: 'bid.submit', value: { kind: 'price', amountCents: 900 } }));
     await reveal(game);
-    for (let index = 1; index < 15; index++) {
+    const questionCount = before.room.lineup.rounds.reduce((sum, round) => sum + round.questions.length, 0);
+    for (let index = 1; index < questionCount; index++) {
       await game.command({ type: 'game.next' });
       if (game.host.view.phase === 'round_intro') await game.command({ type: 'round.begin' });
       await present(game);
@@ -195,7 +196,7 @@ it('restarts mid-bidding with the same credentials and a paused countdown, prese
     await game.command({ type: 'game.end' });
     const finished = await game.export();
     expect(finished.room.phase).toBe('ended');
-    expect(finished.room.history).toHaveLength(15);
+    expect(finished.room.history).toHaveLength(questionCount);
     for (const team of finished.room.teams) expect(team.totalPoints).toBe(finished.scoreLedger.filter(event => !event.void && event.teamId === team.id).reduce((sum, event) => sum + event.points, 0));
     for (const captain of captains) expect((captain.view as PlayerView).phase).toBe('ended');
     assertWireSecrecy(game);

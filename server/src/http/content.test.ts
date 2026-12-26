@@ -22,11 +22,11 @@ describe('question bank repository', () => {
     const shipped = JSON.parse(readFileSync(path.join(config.contentDir, 'bank.json'), 'utf8'));
     expect(validateBank(shipped)).toMatchObject({ ok: true });
     expect(content.loadBank()).toEqual(shipped);
-    expect(content.loadBank().products).toHaveLength(66);
-    expect(content.loadBank().questions).toHaveLength(39);
+    expect(content.loadBank().products).toHaveLength(100);
+    expect(content.loadBank().questions).toHaveLength(50);
     expect(content.resolveLineup().backups.map(q => q.type)).toEqual(
       expect.arrayContaining(['single', 'cart', 'higher_lower', 'showcase']));
-    expect(content.resolveLineup().rounds.map(round => round.questions.length)).toEqual([5, 3, 6, 1]);
+    expect(content.resolveLineup().rounds.map(round => round.questions.length)).toEqual([5, 5, 6, 1]);
   });
   it('prefers persisted edits across restart, rejects every validation issue without saving, and resets', () => {
     const { content, config, store, directory } = setup();

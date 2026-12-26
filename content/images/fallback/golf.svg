@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+<title id="title">Golf category illustration</title>
+<desc id="desc">Category illustration for golf.</desc>
+<rect width="1280" height="800" rx="40" fill="#102E24"/>
+<rect x="22" y="22" width="1236" height="756" rx="30" fill="none" stroke="#D4AF37" stroke-width="8"/>
+<ellipse cx="640" cy="375" rx="410" ry="310" fill="#FFF6E5"/>
+<g fill="#FFF6E5"><circle cx="125" cy="155" r="9"/><circle cx="1120" cy="240" r="11"/><circle cx="175" cy="540" r="10"/><circle cx="1095" cy="565" r="8"/></g>
+<g transform="translate(254 39) scale(4.8)" fill="none" stroke="#B8202E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="83" cy="98" rx="50" ry="18"/><path d="M78 97V21l43 16-43 16M67 97h22"/><circle cx="44" cy="66" r="12"/></g>
+<text x="640" y="740" fill="#FFF6E5" font-family="Arial, sans-serif" font-size="48" font-weight="700" text-anchor="middle">GOLF</text>
+</svg>

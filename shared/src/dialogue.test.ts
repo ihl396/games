@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { dialogue, presentLine, priceLine, winnerLine } from './dialogue';
+import { dialogue, presentLine, priceLine, recordedResult, winnerLine } from './dialogue';
 import { defaultGameSettings } from './settings';
 import type { TeamQuestionResult, TiebreakResult } from './results';
-import type { DisplayView, PublicActiveQuestion, PublicProduct, PublicQuestion } from './views';
+import type { DisplayView, LockedAnswer, PublicActiveQuestion, PublicProduct, PublicQuestion } from './views';
 
 const product: PublicProduct = {
   id: 'lamp', name: 'Snowman Lamp V800 — White', brand: '', description: 'A little light',
@@ -32,13 +32,26 @@ function team(teamId: string, outcome: TeamQuestionResult['outcome'], rank: numb
   return { teamId, outcome, rank, points: 0, differenceCents: null };
 }
 
+function bid(teamId: string, amountCents: number): LockedAnswer {
+  return { teamId, value: { kind: 'price', amountCents } };
+}
+
 describe('public announcer lines', () => {
   it('uses the current product name, skipping long model numbers and packaging', () => {
     const current = screen({ ...presented, stage: 'presenting' });
     expect(dialogue(current)).toMatch(/Snowman Lamp!$/);
+    expect(recordedResult(current)).toBeNull();
     expect(presentLine({ ...presented.question, product: { ...product, name: 'Le Creuset Dutch Oven' } }))
       .toMatch(/Luh Kroo Zay Dutch Oven!/);
     expect(dialogue({ ...current, phase: 'leaderboard' })).toBeNull();
+  });
+
+  it.each([
+    ['2027 Mazda3 Sedan 2.5 S', 'Mazda three sedan, two point five S'],
+    ['2027 Mazda MX-5 Miata Sport', 'Mazda M X five Miata Sport'],
+    ['2027 Mazda CX-90 3.3 Turbo Select', 'Mazda C X ninety, three point three Turbo Select'],
+  ])('keeps the model and trim audible for %s', (name, spoken) => {
+    expect(presentLine({ ...presented.question, product: { ...product, name } })).toContain(spoken + '!');
   });
 
   it('introduces only the current showcase item, then the entire package or cart', () => {
@@ -82,6 +95,40 @@ describe('public announcer lines', () => {
     expect(call(team('b', 'over'), team('a', 'missing'))).toBe('No winning bid this time.');
   });
 
+  it('separates the price reveal from the first-place bid and ignores the answer order', () => {
+    const answers = [bid('a', 12_346), bid('b', 10_000), bid('c', 12_001)];
+    const price = screen({ ...bids, answers, stage: 'price_reveal', revealedPrices });
+    expect(recordedResult(price)).toBeNull();
+    expect(dialogue(price)).toBe('The actual price is one hundred twenty-three dollars and forty-five cents!');
+    const view = screen({
+      ...results, answers, results: [team('b', 'qualifying', 2), team('c', 'qualifying', 1), team('a', 'over')],
+    });
+    expect(dialogue(view)).toBe('The Slayers won with a bid of one hundred twenty dollars and one cent!');
+    expect(recordedResult(view)).toBe('This round goes to The Slayers!');
+  });
+
+  it.each(['cart', 'showcase'] as const)('announces the winning %s bid only once for shared first place', type => {
+    const question = { id: 'q', type, title: 'Lights', subtitle: null, items: [{ product, quantity: 2 }] };
+    const view = screen({
+      ...results, type, question, answers: [bid('c', 12_345), bid('a', 12_345), bid('b', 11_111)],
+      results: [team('a', 'exact', 1), team('c', 'exact', 1), team('b', 'qualifying', 3)],
+    });
+    expect(dialogue(view)).toBe("It's a tie! Red Robins and The Slayers each bid one hundred twenty-three dollars and forty-five cents!");
+    expect(recordedResult(view)).toBe("It's a tie! Red Robins and The Slayers!");
+  });
+
+  it('never substitutes a losing answer or retail price for a missing bid', () => {
+    const view = screen({
+      ...results, answers: [bid('c', 99_999)], results: [team('c', 'over'), team('b', 'missing')],
+    });
+    expect(dialogue(view)).toBe('No winning bid this time.');
+    expect(recordedResult(view)).toBe(dialogue(view));
+    const missing = screen({
+      ...results, answers: [bid('b', 123)], results: [team('a', 'qualifying', 1), team('b', 'qualifying', 2)],
+    });
+    expect(dialogue(missing)).toBe('This round goes to Red Robins!');
+  });
+
   it('recognizes every correct higher/lower choice even without ranks', () => {
     const question = { ...presented.question, type: 'higher_lower' as const, proposedPriceCents: 999 };
     expect(dialogue(screen({
@@ -89,9 +136,26 @@ describe('public announcer lines', () => {
     }))).toBe('You got it, Red Robins and The Slayers!');
   });
 
+  it.each(['higher', 'lower'] as const)('speaks the correct %s choice without inventing a price bid', choice => {
+    const question = { ...presented.question, type: 'higher_lower' as const, proposedPriceCents: choice === 'higher' ? 999 : 19_999 };
+    const view = screen({
+      ...results, type: question.type, question, revealedPrices: { ...revealedPrices, higherLowerAnswer: choice },
+      answers: [
+        { teamId: 'b', value: { kind: 'choice', choice: choice === 'higher' ? 'lower' : 'higher' } },
+        { teamId: 'c', value: { kind: 'choice', choice } }, { teamId: 'a', value: { kind: 'choice', choice } },
+      ],
+      results: [team('a', 'correct'), team('b', 'incorrect'), team('c', 'correct')],
+    });
+    expect(dialogue(view)).toBe(`Red Robins and The Slayers picked ${choice} and nailed it!`);
+    expect(recordedResult(view)).toBe('You got it, Red Robins and The Slayers!');
+  });
+
   it('uses the current tiebreak result only, ignoring rank one for a missing bid', () => {
     const question = { ...presented.question, type: 'tiebreaker' as const };
-    const view = screen({ ...results, type: question.type, question, attempt: 2 });
+    const view = screen({
+      ...results, type: question.type, question, attempt: 2,
+      answers: [bid('c', 12_395), bid('b', 11_999), bid('a', 12_295)],
+    });
     const old: TiebreakResult = {
       id: 'old', attempt: 1, questionId: 'q', scoreRevision: 1, place: 2, teamIds: ['a', 'b', 'c'], completedAt: 1,
       entries: [{ teamId: 'b', differenceCents: 1, rank: 1 }],
@@ -100,9 +164,11 @@ describe('public announcer lines', () => {
     expect(dialogue(view)).toBeNull();
     const current = { ...old, attempt: 2, entries: [{ teamId: 'a', differenceCents: 50, rank: 1 }] };
     view.tiebreakResults.push(current);
-    expect(dialogue(view)).toBe('The tiebreaker goes to Red Robins!');
+    expect(dialogue(view)).toBe('Red Robins won the tiebreaker with a bid of one hundred twenty-two dollars and ninety-five cents!');
+    expect(recordedResult(view)).toBe('The tiebreaker goes to Red Robins!');
     current.entries.push({ teamId: 'c', differenceCents: 50, rank: 1 });
-    expect(dialogue(view)).toBe('Still tied! Red Robins and The Slayers!');
+    expect(dialogue(view)).toBe('Still tied! Red Robins bid one hundred twenty-two dollars and ninety-five cents! The Slayers bid one hundred twenty-three dollars and ninety-five cents!');
+    expect(recordedResult(view)).toBe('Still tied! Red Robins and The Slayers!');
     view.tiebreakResults = [{ ...current, entries: [{ teamId: 'a', differenceCents: null, rank: 1 }] }];
     expect(dialogue(view)).toBe('No winning bid this time.');
   });
@@ -126,12 +192,26 @@ describe('public announcer lines', () => {
     view.final.step = 'second';
     expect(dialogue(view)).toBeNull();
     view.final.step = 'first';
-    expect(dialogue(view)).toContain('our champions, The Slayers and Red Robins!');
+    expect(dialogue(view)).toBe('With ten points, give it up for our champions, The Slayers and Red Robins!');
+    expect(recordedResult(view)).toBe('Give it up for our champions, The Slayers and Red Robins!');
+    view.leaderboard = [{ teamId: 'a', rank: 1, totalPoints: 1 }];
+    expect(dialogue(view)).toBe('With one point, give it up for our champions, Red Robins!');
+    view.leaderboard[0]!.totalPoints = 0;
+    expect(dialogue(view)).toContain('With zero points,');
+    view.leaderboard[0]!.totalPoints = -25;
+    expect(dialogue(view)).toContain('With minus twenty-five points,');
   });
 
   it('makes custom names easier to speak without changing the display', () => {
     expect(winnerLine(['❄️TeamUSA_07 & Co'], 'single')).toContain('Team U S A zero seven and Co!');
     expect(winnerLine(['JoséAndAna42'], 'single')).toContain('José And Ana forty-two!');
     expect(winnerLine(['❤️'], 'single')).toContain('our mystery team!');
+  });
+
+  it('keeps long numerical team ties concise while retaining every name', () => {
+    const names = ['Pines', 'Bells', 'Cookies', 'Holly', 'Snow'].map(name => `${name}_1234567890`);
+    const line = winnerLine(names, 'single', names.map(() => ({ kind: 'price', amountCents: 3_050 })));
+    for (const name of names) expect(line).toContain(name.replace('_', ' '));
+    expect(line).toContain('each bid thirty dollars and fifty cents!');
   });
 });

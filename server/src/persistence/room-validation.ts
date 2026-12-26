@@ -49,6 +49,7 @@ const roomSchema: z.ZodType<RoomState> = z.object({
     joinedAt: z.number(), teamJoinedAt: z.number().nullable(), teamId: z.string().nullable(), isBot: z.boolean(),
     rejoin: z.object({ tokenHash: z.string(), expiresAt: z.number() }).nullable(),
   })),
+  cartSlots: z.union([z.literal(3), z.literal(5)]).optional(),
   lineup: z.object({
     bankGeneratedOn: z.string(),
     rounds: z.tuple([

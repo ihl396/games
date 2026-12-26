@@ -32,7 +32,7 @@ describe('real composition', () => {
       expect((await game.json<ListRoomsResponse>('GET', '/api/rooms', undefined, game.hostToken)).rooms).toEqual([
         expect.objectContaining({ roomCode: game.roomCode, phase: 'lobby', playerCount: 0, teamCount: 0 }),
       ]);
-      expect(game.host.view.lineup.rounds.map(round => round.questions.length)).toEqual([5, 3, 6, 1]);
+      expect(game.host.view.lineup.rounds.map(round => round.questions.length)).toEqual([5, 5, 6, 1]);
       for (const route of ['/api/missing', '/assets/missing.js', '/missing']) expect((await game.response('GET', route)).response.status).toBe(404);
       expect((await game.response('POST', '/api/rooms', {})).response.status).toBe(401);
     } finally { await game.close(); }

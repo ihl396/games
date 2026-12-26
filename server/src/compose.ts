@@ -19,7 +19,7 @@ export function createApp(config: AppConfig, overrides: AppOverrides = {}): Comp
   config = { ...config };
   const store = overrides.store ?? createPersistenceStore({ dataDir: config.dataDir });
   let runtime: Runtime | undefined;
-  let announcer: ReturnType<typeof createAnnouncer>;
+  let announcer: ReturnType<typeof createAnnouncer> | undefined;
   try {
     const scoring = overrides.scoring ?? createScoring();
     const awards = overrides.awards ?? createAwards();

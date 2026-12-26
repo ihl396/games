@@ -4,7 +4,7 @@ import path from 'node:path';
 import request from 'supertest';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { ERROR_CODES, REST_ROUTES } from '../../../shared/src/index';
-import { dialogue } from '../../../shared/src/dialogue';
+import { dialogue, recordedResult } from '../../../shared/src/dialogue';
 import type { Ack, DisplayView, JoinResponse } from '../../../shared/src/index';
 import { createFixtureBank } from '../../../shared/src/testing/index';
 import { createBiddingFixture, createLobbyFixture, createResultsFixture } from '../testing/fixtures';
@@ -212,6 +212,42 @@ describe('public TV announcements', () => {
     writeFileSync(clip(view), 'cached');
     expect((await request(app).get(route).expect(200)).body).toEqual(Buffer.from('cached'));
     expect(synthesize).toHaveBeenCalledTimes(4);
+  });
+
+  it('keeps the same winning bid through a mixer update or standings, but rejects a changed winner or question', async () => {
+    const synthesize = vi.fn(async (_line: string) => Buffer.from('winner'));
+    const app = createHttpApp({ ...fixture, synthesize });
+    const view = views.projectDisplay(createResultsFixture(), extras);
+    const project = vi.mocked(fixture.runtime.rooms.project);
+    const current = structuredClone(view);
+    current.version++;
+    current.settings.audio.volume = .5;
+    for (const phase of ['question', 'leaderboard'] as const) {
+      project.mockReturnValueOnce(view).mockReturnValueOnce({ ...current, phase });
+      await request(app).get(route).query({ version: view.version }).expect(200);
+      expect(synthesize).toHaveBeenLastCalledWith(expect.stringContaining('with a bid of'));
+    }
+    const other = structuredClone(current);
+    other.activeQuestion!.id = 'different';
+    project.mockReturnValueOnce(view).mockReturnValueOnce(other);
+    await request(app).get(route).expect(204);
+    current.teams.forEach(team => { team.name = 'Different name'; });
+    project.mockReturnValueOnce(view).mockReturnValueOnce(current);
+    await request(app).get(route).expect(204);
+  });
+
+  it('prefers a live winning bid over the matching name-only recording, keeping it for outages', async () => {
+    const results = views.projectDisplay(createResultsFixture(), extras);
+    vi.mocked(fixture.runtime.rooms.project).mockReturnValue(results);
+    const name = recordedResult(results)!;
+    expect(name).not.toBe(dialogue(results));
+    writeFileSync(path.join(fixture.directory, 'announcer', createHash('sha256').update(name).digest('hex') + '.mp3'), 'name');
+    const synthesize = vi.fn(async (_line: string): Promise<Buffer | null> => Buffer.from('name and bid'));
+    const app = createHttpApp({ ...fixture, synthesize });
+    expect((await request(app).get(route).expect(200)).body).toEqual(Buffer.from('name and bid'));
+    synthesize.mockResolvedValueOnce(null);
+    expect((await request(app).get(route).expect(200)).body).toEqual(Buffer.from('name'));
+    expect((await request(fixture.app).get(route).expect(200)).body).toEqual(Buffer.from('name'));
   });
 });
 

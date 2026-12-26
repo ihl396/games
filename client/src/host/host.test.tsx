@@ -314,6 +314,8 @@ describe('settings and question bank', () => {
     const send = commandSpy(props);
     renderHost(props);
     chooseGroup('Carts');
+    expect(screen.getAllByRole('article')).toHaveLength(5);
+    expect(screen.getByText(/17 in play/)).toBeVisible();
     fireEvent.click(screen.getByRole('button', { name: action }));
     await waitFor(() => expect(screen.getByRole('button', { name: action })).toBeEnabled());
     expect(send).toHaveBeenCalledTimes(1);
@@ -322,16 +324,21 @@ describe('settings and question bank', () => {
     const before = lineupOrder(view.lineup).questionIds;
     const ids = order.questionIds;
     expect([...ids].sort()).toEqual([...before].sort());
-    expect(ids.slice(5, 8)).not.toEqual(before.slice(5, 8));
-    if (action === 'Draw') expect(ids.slice(5, 8)).toContain('spare-cart');
-    if (action === 'Shuffle') expect(ids.slice(5, 8).sort()).toEqual(before.slice(5, 8).sort());
+    const { rounds, tiebreakers } = view.lineup;
+    const cartStart = rounds[0].questions.length;
+    const cartEnd = cartStart + rounds[1].questions.length;
+    const officialEnd = rounds.reduce((total, round) => total + round.questions.length, 0);
+    const carts = ids.slice(cartStart, cartEnd);
+    expect(carts).not.toEqual(before.slice(cartStart, cartEnd));
+    if (action === 'Draw') expect(carts).toContain('spare-cart');
+    if (action === 'Shuffle') expect(carts.sort()).toEqual(before.slice(cartStart, cartEnd).sort());
     if (action === 'Shuffle all') {
-      expect(ids.slice(0, 5)).not.toEqual(before.slice(0, 5));
-      expect(ids.slice(-5)).not.toEqual(before.slice(-5));
+      expect(ids.slice(0, cartStart)).not.toEqual(before.slice(0, cartStart));
+      expect(ids.slice(-tiebreakers.length)).not.toEqual(before.slice(-tiebreakers.length));
     } else {
-      expect(ids.slice(0, 5)).toEqual(before.slice(0, 5));
-      expect(ids.slice(8, 15)).toEqual(before.slice(8, 15));
-      expect(ids.slice(-5)).toEqual(before.slice(-5));
+      expect(ids.slice(0, cartStart)).toEqual(before.slice(0, cartStart));
+      expect(ids.slice(cartEnd, officialEnd)).toEqual(before.slice(cartEnd, officialEnd));
+      expect(ids.slice(-tiebreakers.length)).toEqual(before.slice(-tiebreakers.length));
     }
   });
   it('offers undo only on the acknowledged new lineup and restores all previous IDs', async () => {

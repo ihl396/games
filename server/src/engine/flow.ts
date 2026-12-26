@@ -1,5 +1,6 @@
 import { FINAL_STEPS, ROUNDS } from '../../../shared/src/index';
 import type { HostCommand, ResolvedQuestion } from '../../../shared/src/index';
+import { savedCartSlots } from '../domain/invariants';
 import type { ActiveQuestion, QuestionHistory, RoomState } from '../domain/room-state';
 import { actualPrice, attempt, audit, currentQuestion, getTeam, leaderboard, liveTeams, notice, priceBids, questionNotice, requireRule, reviseScores } from './common';
 import type { Transition } from './common';
@@ -91,6 +92,7 @@ function invalidate(tx: Transition, replaceWithBackup: boolean): void {
   notice(tx, { type: 'leaderboard.shown' });
   if (question.type === 'tiebreaker') { clearTiebreak(state); return; }
   const round = state.lineup.rounds[state.cursor!.roundIndex]!;
+  if (round.type === 'cart') state.cartSlots ??= savedCartSlots(state);
   round.questions.splice(state.cursor!.questionIndex, 1);
   const backupIndex = replaceWithBackup ? state.lineup.backups.findIndex(backup => backup.type === question.type) : -1;
   if (backupIndex >= 0) {
@@ -108,7 +110,8 @@ function reset(tx: Transition, keepRoster: boolean): void {
   for (const [index, round] of state.lineup.rounds.entries()) {
     const removed = state.history.filter(history => history.invalidated && history.roundId === round.id && !round.questions.some(question => question.id === history.questionId)).map(history => history.question);
     const list: ResolvedQuestion[] = round.questions;
-    while (list.length < ROUNDS[index]!.count) {
+    const count = round.type === 'cart' ? savedCartSlots(state) : ROUNDS[index]!.count;
+    while (list.length < count) {
       const restored = removed.shift();
       requireRule(restored, 'CONFLICT', 'The lineup cannot be restored; reload it before playing again.');
       list.push(structuredClone(restored));
